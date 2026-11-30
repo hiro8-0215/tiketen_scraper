@@ -1,5 +1,5 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2026-11,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,1982,200,200,335,1811,1559,3518,15991.449494949495,300,198000,50,121,15966.861875637105,200,198000
+2026-11,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,1980,200,200,335,1809,1557,3520,15991.449494949495,300,198000,50,121,15971.164795918367,200,198000
 2026-11,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,1983,144,144,230,1803,1616,2649,12844.735714285714,500,80000,53,127,13768.573762123533,500,80000
 2026-11,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,1921,127,127,199,1757,1596,2074,15144.056451612903,1900,45000,40,124,15280.774159103043,1900,50000
 2026-11,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,1810,126,126,208,1696,1545,1814,14889.674603174602,2500,50000,33,81,15351.076794657763,2500,50000
