@@ -1,6 +1,6 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
 2026-11,acchikocchi-ae-kanshasai,2027-01-28,14:00,大阪国際会議場グランキューブ大阪 メインホール,15,7,7,9,12,3,37,128333.16666666667,99999,180000,3,0,109571.35714285714,50000,180000
-2026-11,acchikocchi-ae-kanshasai,2027-01-28,18:00,大阪国際会議場グランキューブ大阪 メインホール,30,8,8,10,30,22,24,145000.0,100000,250000,0,0,143666.66666666666,100000,250000
+2026-11,acchikocchi-ae-kanshasai,2027-01-28,18:00,大阪国際会議場グランキューブ大阪 メインホール,28,8,8,10,28,20,26,145000.0,100000,250000,0,0,143214.2857142857,100000,250000
 2026-11,kamigata-expo-park-fes-2026,2026-11-01,,[大阪府] 万博記念公園,88,0,0,0,65,58,2,0.0,0,0,10,13,19889.383720930233,1000,50000
 2026-11,kimino-hanashi-kokai-kinen-butaisaisatsu,2026-11-29,09:00,丸の内ピカデリー,37,0,0,0,14,13,4,0.0,0,0,7,16,32581.08108108108,2000,155500
 2026-11,kimino-hanashi-kokai-kinen-butaisaisatsu,2026-11-29,10:20,丸の内ピカデリー,58,0,0,0,32,26,3,0.0,0,0,9,17,33434.48275862069,2000,180000
