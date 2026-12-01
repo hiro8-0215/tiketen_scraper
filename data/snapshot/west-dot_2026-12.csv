@@ -1,0 +1,6 @@
+﻿ticket_id,created_at_unix,event_id,perf_date,perf_time,venue,ticket_type,name_type,delivery_method,seller_name,seller_rating,order_num,ticket_tags,first_observed_at,first_observed_source,last_observed_at,sold_at,sold_at_source,status,quantity,price,raw_description,details_fetched,canonical_ticket_id,identity_first_observed_at,observation_state,state_checked_at,absence_first_observed_at,status_source,is_price_on_request,price_source,public_ticket_status,api_description,description_source,description_checked_at,description_is_full,content_checked_at,public_event_id,seat_type,year_month
+kydnudmpxf,,rocknroll-stage-2026,2026-12-03,13:00,東京建物 ぴあ シアター,paper,female,当日手渡し,,,,,2026-12-01 00:02:28,scrape_observed,2026-12-01 00:02:28,,,listing,1,8000,"公演当日の開演1時間〜30前に会場付近で手渡しいたします。
+チケットお渡しの際に当方の目の前で受取通知お願いいたします。
+プライベート出品およびプラベルへの変更...",False,kydnudmpxf,2026-12-01 00:02:28,active,2026-12-01 00:02:28,,event_api,,event_api,,"公演当日の開演1時間〜30前に会場付近で手渡しいたします。
+チケットお渡しの際に当方の目の前で受取通知お願いいたします。
+プライベート出品およびプラベルへの変更...",event_api_preview,,False,,CUEVME9ZXlwEiKO3d74l,"{""isSpecified"": true, ""value"": ""S\u5e2dO\u301cP\u5217\u4e0b\u624b\u307e\u305f\u306f\u4e0a\u624b""}",2026-12

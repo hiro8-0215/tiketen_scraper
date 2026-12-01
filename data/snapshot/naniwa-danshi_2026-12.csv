@@ -1,0 +1,9 @@
+﻿ticket_id,created_at_unix,event_id,perf_date,perf_time,venue,ticket_type,name_type,delivery_method,seller_name,seller_rating,order_num,ticket_tags,first_observed_at,first_observed_source,last_observed_at,sold_at,sold_at_source,status,quantity,price,raw_description,details_fetched,canonical_ticket_id,identity_first_observed_at,observation_state,state_checked_at,absence_first_observed_at,status_source,is_price_on_request,price_source,public_ticket_status,api_description,description_source,description_checked_at,description_is_full,content_checked_at,public_event_id,seat_type,year_month
+revo5xc45v,,naniwadanshi-dome-live-nd5-plus,2027-01-01,18:00,京セラドーム大阪,electronic,female,手渡し,,,,ランダム,2026-12-01 00:03:30,scrape_observed,2026-12-01 00:03:30,,,listing,2,11000,"ランダム配布
+
+ランダム配布をご理解の上こちらの指示に従っていただけて日本語でスムーズにやり取りできる方のみご購入お願いします。
+日本人女性以外は事前にお申し出...",False,revo5xc45v,2026-12-01 00:03:30,active,2026-12-01 00:03:30,,event_api,,event_api,,"ランダム配布
+
+ランダム配布をご理解の上こちらの指示に従っていただけて日本語でスムーズにやり取りできる方のみご購入お願いします。
+日本人女性以外は事前にお申し出...",event_api_preview,,False,,JTfN6Zoui7mfMu9pyhPm,,2026-12
+1lwwqwqlgq,,naniwadanshi-dome-live-nd5-plus,2027-01-16,17:00,東京ドーム,electronic,female,同行,,,,番手,2026-12-01 00:03:30,scrape_observed,2026-12-01 00:03:30,,,listing,2,27000,3名義中2番手,False,1lwwqwqlgq,2026-12-01 00:03:30,active,2026-12-01 00:03:30,,event_api,,event_api,,3名義中2番手,event_api_preview,,False,,JTfN6Zoui7mfMu9pyhPm,,2026-12

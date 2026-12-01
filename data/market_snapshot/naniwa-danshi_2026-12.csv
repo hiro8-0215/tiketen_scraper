@@ -1,0 +1,3 @@
+﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
+2026-12,naniwadanshi-dome-live-nd5-plus,2027-01-01,18:00,京セラドーム大阪,1,1,1,2,1,0,0,11000.0,11000,11000,0,0,11000.0,11000,11000
+2026-12,naniwadanshi-dome-live-nd5-plus,2027-01-16,17:00,東京ドーム,1,1,1,2,1,0,0,27000.0,27000,27000,0,0,27000.0,27000,27000
