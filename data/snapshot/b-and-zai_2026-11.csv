@@ -49108,7 +49108,7 @@ rglyx16g3o,,bokunodoragon-gohan-tabenai,2026-12-02,13:00,サンケイホール�
 
 QRコードごとのお取引となります。
 
-発券後の座席に関するクレ...",False,rglyx16g3o,2026-11-29 09:02:54,absent_unverified,2026-11-30 00:02:37,2026-11-30 01:02:25,event_api,,event_api,,"QR毎／初期当選／非該当名義／有効期限切れ
+発券後の座席に関するクレ...",False,rglyx16g3o,2026-11-29 09:02:54,absent_unknown,2026-12-01 10:05:52,2026-11-30 01:02:25,event_api,,event_api,,"QR毎／初期当選／非該当名義／有効期限切れ
 
 公演当日0時までにログイン情報を共有いたします。
 
@@ -49201,8 +49201,8 @@ lelcwmdvsj,,bokunodoragon-gohan-tabenai,2026-11-30,18:00,サンケイホール�
 ご購入頂いた時点で以下全てにご同意頂いたこととみなします。
 
 ・集合時間は開場10分前を予定しています。※必ず時間厳守でお願い致します。詳...",public_detail,2026-11-29 15:05:30,True,2026-11-29 15:05:30,wemk3Jr5XUFtKFYLs7Zx,"{""isSpecified"": false, ""value"": """"}",2026-11
-mkva1nm6bt,,bokunodoragon-gohan-tabenai,2026-12-05,12:00,サンケイホールブリーゼ,paper,female,"11/30夜公演,12/2昼公演の前後でお手渡し",,,,,2026-11-29 16:02:23,scrape_observed,2026-12-01 09:03:14,,,listing,1,2500,"行けなくなってしまったため出品しました。初出品で不慣れではございますが、ご理解いただけると幸いです。
-12/1も大阪に滞在しておりますので、状況次第でお渡し可能...",False,mkva1nm6bt,2026-11-29 16:02:23,active,2026-12-01 09:03:14,,event_api,,event_api,,"行けなくなってしまったため出品しました。初出品で不慣れではございますが、ご理解いただけると幸いです。
+mkva1nm6bt,,bokunodoragon-gohan-tabenai,2026-12-05,12:00,サンケイホールブリーゼ,paper,female,"11/30夜公演,12/2昼公演の前後でお手渡し",,,,,2026-11-29 16:02:23,scrape_observed,2026-12-01 10:03:12,,,listing,1,2500,"行けなくなってしまったため出品しました。初出品で不慣れではございますが、ご理解いただけると幸いです。
+12/1も大阪に滞在しておりますので、状況次第でお渡し可能...",False,mkva1nm6bt,2026-11-29 16:02:23,active,2026-12-01 10:03:12,,event_api,,event_api,,"行けなくなってしまったため出品しました。初出品で不慣れではございますが、ご理解いただけると幸いです。
 12/1も大阪に滞在しておりますので、状況次第でお渡し可能...",event_api_preview,,False,,wemk3Jr5XUFtKFYLs7Zx,"{""isSpecified"": true, ""value"": ""\u767a\u5238\u6b21\u7b2c\u8ffd\u8a18\u4e88\u5b9a""}",2026-11
 kp5tecw8nj,,bokunodoragon-gohan-tabenai,2026-12-05,12:00,サンケイホールブリーゼ,electronic,female,2名義中2番手,,,,番手,2026-11-29 16:02:23,scrape_observed,2026-11-30 00:02:37,,,listing,1,8000,"2名義中2番手2連のうちの1枚
 全て期限内/該当/初期/変ボ有/すり替え無し/下3桁提示可
@@ -50998,7 +50998,7 @@ g8gxx3yddc,,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-31,17:00,[東�
 公演中止以外での返金不可です。 中止の際は...",False,xu2bpp20p6,2026-11-30 10:02:54,alias,2026-12-01 09:06:41,2026-12-01 01:02:54,event_api,,event_api,,"入金後1週間以内手渡しまたは郵送
 詳しい待ち合わせ時間・場所等は、ご入金後にマイページの連絡ボードでお知らせします。
 公演中止以外での返金不可です。 中止の際は...",event_api_preview,,False,,RgljEPWKAlVU7EFIpgeR,"{""isSpecified"": true, ""value"": ""S\u5e2dG\uff5eJ\u52171\uff5e10\u756a""}",2026-11
-d2gi2sj0iy,,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-06,12:00,[東京都] THEATER MILANO-Za,paper,female,入金後24時間以内に郵送,,,,,2026-11-30 12:03:10,scrape_observed,2026-12-01 00:02:50,,,listing,2,15000,公演中止以外いかなるの場合でも返金できかねます。,False,d2gi2sj0iy,2026-11-30 12:03:10,absent_unverified,2026-12-01 00:02:50,2026-12-01 01:02:54,event_api,,event_api,,公演中止以外いかなるの場合でも返金できかねます。,event_api_preview,,False,,RgljEPWKAlVU7EFIpgeR,"{""isSpecified"": true, ""value"": ""2\u968eC\u521715-25\u756a""}",2026-11
+d2gi2sj0iy,,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-06,12:00,[東京都] THEATER MILANO-Za,paper,female,入金後24時間以内に郵送,,,,,2026-11-30 12:03:10,scrape_observed,2026-12-01 00:02:50,,,listing,2,15000,公演中止以外いかなるの場合でも返金できかねます。,False,qurddhgf08,2026-11-30 12:03:10,alias,2026-12-01 10:05:48,2026-12-01 01:02:54,event_api,,event_api,,公演中止以外いかなるの場合でも返金できかねます。,event_api_preview,,False,,RgljEPWKAlVU7EFIpgeR,"{""isSpecified"": true, ""value"": ""2\u968eC\u521715-25\u756a""}",2026-11
 ht527tcp6b,,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-06,12:00,[東京都] THEATER MILANO-Za,paper,female,入金後2日以内に郵送,,,,,2026-11-30 12:03:10,scrape_observed,2026-12-01 00:02:50,,,listing,2,22000,"郵送予定ですが、都内手渡しも対応可能です。
 郵送以外をご希望の方は購入前にお問い合わせください。
 
