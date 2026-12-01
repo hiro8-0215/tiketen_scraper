@@ -1,16 +1,1900 @@
 ﻿ticket_id,created_at_unix,event_id,perf_date,perf_time,venue,ticket_type,name_type,delivery_method,seller_name,seller_rating,order_num,ticket_tags,first_observed_at,first_observed_source,last_observed_at,sold_at,sold_at_source,status,quantity,price,raw_description,details_fetched,canonical_ticket_id,identity_first_observed_at,observation_state,state_checked_at,absence_first_observed_at,status_source,is_price_on_request,price_source,public_ticket_status,api_description,description_source,description_checked_at,description_is_full,content_checked_at,public_event_id,seat_type,year_month
 vfcsi2jgh6,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,none,ランダム配布,,,,ランダム,2026-12-01 00:02:41,scrape_observed,2026-12-01 00:02:41,,,listing,2,2500,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
 外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。
-代...",False,vfcsi2jgh6,2026-12-01 00:02:41,active,2026-12-01 00:02:41,,event_api,,event_api,,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
+代...",False,vfcsi2jgh6,2026-12-01 00:02:41,absent_unverified,2026-12-01 00:02:41,2026-12-01 01:02:46,event_api,,event_api,,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
 外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。
 代...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
 ikm0rxsttq,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,none,ランダム配布,,,,ランダム,2026-12-01 00:02:41,scrape_observed,2026-12-01 00:02:41,,,listing,1,1000,"
 お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
-外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。...",False,ikm0rxsttq,2026-12-01 00:02:41,active,2026-12-01 00:02:41,,event_api,,event_api,,"
+外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。...",False,ikm0rxsttq,2026-12-01 00:02:41,absent_unverified,2026-12-01 00:02:41,2026-12-01 01:02:46,event_api,,event_api,,"
 お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
 外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
 4fuhuixsco,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,none,ランダム配布,,,,ランダム,2026-12-01 00:02:41,scrape_observed,2026-12-01 00:02:41,,,listing,1,500,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
 外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。
-代...",False,4fuhuixsco,2026-12-01 00:02:41,active,2026-12-01 00:02:41,,event_api,,event_api,,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
+代...",False,4fuhuixsco,2026-12-01 00:02:41,absent_unverified,2026-12-01 00:02:41,2026-12-01 01:02:46,event_api,,event_api,,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
 外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。
 代...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+hyiasddktx,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,ゆ,5.0,,番手,2026-12-01 01:02:46,public_alias_observed,2026-12-01 01:02:46,,,listing,2,12500,"2名義中2番手/開演1時間半前渡し/初期当選/有効期限内名義
+
+・座席は落札者様自身で選択できません。
+・当日会場付近にて開場15〜20分前にお待ち合わせし、同時入場致します。
+・入場後は一度チケットを回収し、当方にて座席決定次第チケットをお渡しさせていただきます。開演1時間半前にはお渡しします。
+　・当日は時間厳守で集合をお願いいたします。ご購入者様の遅刻は到着を待たずに入場させていただきます。お時間に余裕を持ってお越しください。
+・公演中止以外の出演者変更、入場時のランダムエラー、本人確認、交通機関の遅延、体調不良、座席などへのクレーム等如何なる理由での返金は一切致しかねます。
+・チケット持ち逃げ防止のため一時的に身分証をお預かりさせていただきます。入場後、チケットをお渡し頂くタイミングにて、速やかに身分証を返却いたします。
+・トラブル防止のため代理購入不可
+必ず当日いらっしゃる方が落札をお願いいたします。
+・トラブル防止のため日本語の理解できる日本人女性のみご購入ください。
+",True,hyiasddktx,2026-11-29 01:02:58,active,2026-12-01 01:04:19,,public_detail,False,public_detail,active,"2名義中2番手/開演1時間半前渡し/初期当選/有効期限内名義
+
+・座席は落札者様自身で選択できません。
+・当日会場付近にて開場15〜20分前にお待ち合わせし、同...",public_detail,2026-12-01 01:04:19,True,2026-12-01 01:04:19,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": false, ""value"": """"}",2026-12
+bqwnw08aft,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,13000,"※ 全て指定席少人数ランダムでのお渡し 
+※有効期限内名義/ 復活当選 制作開放席 一般などは含みません。
+※Pay-easyでの支払い(クレカ払いなし)
+
+【...",False,bqwnw08aft,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"※ 全て指定席少人数ランダムでのお渡し 
+※有効期限内名義/ 復活当選 制作開放席 一般などは含みません。
+※Pay-easyでの支払い(クレカ払いなし)
+
+【...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+s51d1artgv,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"FC先行、有効期限内の4名義中2番手のお譲りです。すり替えはなく、下3桁の提示も可能です。
+
+当日は会場付近で集合し、同時入場していただきます。集合時間は厳守を...",False,s51d1artgv,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行、有効期限内の4名義中2番手のお譲りです。すり替えはなく、下3桁の提示も可能です。
+
+当日は会場付近で集合し、同時入場していただきます。集合時間は厳守を...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7ii2dnpkng,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,0,"専用出品に切り替えますのでご申請お願いいたします。
+
+以下、ご理解の上ご申請ください。
+
+入場の際、QRコード表示の為ご購入者様の端末をお借りする可能性がござい...",False,7ii2dnpkng,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,True,on_request,,"専用出品に切り替えますのでご申請お願いいたします。
+
+以下、ご理解の上ご申請ください。
+
+入場の際、QRコード表示の為ご購入者様の端末をお借りする可能性がござい...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+1f7ahlx8sg,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,🌷少人数のランダム配布🌷必ず開演前にお渡しします！,,,,同行 / 番手 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,1000,"・複数所持しているため、ランダムにてチケットをお渡し致します。(全て有効期限内名義・初期当選のみ・Pay-easy支払い済)
+
+・チケットは一度回収し、当方が座...",False,1f7ahlx8sg,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"・複数所持しているため、ランダムにてチケットをお渡し致します。(全て有効期限内名義・初期当選のみ・Pay-easy支払い済)
+
+・チケットは一度回収し、当方が座...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+yusnt0qvj2,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"✨️8名義中8番手✨️/下三桁提示可能/すり替え無し/有効期限内/女性名義
+
+当日当方が指定した集合時間・集合場所にてお待ち合わせ後、同時入場していただきます。...",False,yusnt0qvj2,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"✨️8名義中8番手✨️/下三桁提示可能/すり替え無し/有効期限内/女性名義
+
+当日当方が指定した集合時間・集合場所にてお待ち合わせ後、同時入場していただきます。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+8yhexzzlsw,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,500,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",False,8yhexzzlsw,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+8nek7jvaae,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,1000,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",False,8nek7jvaae,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+1joje8g6wq,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"✨️8名義中7番手✨️/下三桁提示可能/すり替え無し/有効期限内/女性名義
+
+当日当方が指定した集合時間・集合場所にてお待ち合わせ後、同時入場していただきます。...",False,1joje8g6wq,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"✨️8名義中7番手✨️/下三桁提示可能/すり替え無し/有効期限内/女性名義
+
+当日当方が指定した集合時間・集合場所にてお待ち合わせ後、同時入場していただきます。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+i10jtl7udv,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同時入場,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,18000,"2名義中2番手/初期当選のみ/下3桁提示可/有効期限内
+S say →天井・スタンド名義
+
+・当方が指定するお時間に集合していただき、同時入場していただきます。...",False,i10jtl7udv,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手/初期当選のみ/下3桁提示可/有効期限内
+S say →天井・スタンド名義
+
+・当方が指定するお時間に集合していただき、同時入場していただきます。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ocapebcxmj,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,公演日前日にQRコード共有,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,37000,"FC先行 初期当選 QR毎 有効期限内  座席未定 下3桁提示可 前回スタンド
+
+公演日前日にログイン情報をお伝えします。
+
+入場後は速やかにログアウト、受取評...",False,ocapebcxmj,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行 初期当選 QR毎 有効期限内  座席未定 下3桁提示可 前回スタンド
+
+公演日前日にログイン情報をお伝えします。
+
+入場後は速やかにログアウト、受取評...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+v8yhvv8azq,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,2000,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",False,v8yhvv8azq,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+fzz4aoch6l,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,ランダム / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,500,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",False,fzz4aoch6l,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7ukh007e29,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,2名義中2番手/すり替えなし/下3桁提示可能/有効期限内/着ブロなし,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11800,"2枚ご購入の場合、同時入場の際に同行者様と分かれて入場していただく場合がございますが、必ず連番のチケットをお渡しいたします。
+ 入場の際に端末を借りる場合がござ...",False,7ukh007e29,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2枚ご購入の場合、同時入場の際に同行者様と分かれて入場していただく場合がございますが、必ず連番のチケットをお渡しいたします。
+ 入場の際に端末を借りる場合がござ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ytl1eilirf,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,手渡し,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,2500,"【条件あり】ランダム配布
+購入の際は必ず最後までお読みください。
+
+こちらが指定した時間、場所に集合して頂き、同時入場して頂きます。必ず開演時間の2時間15分前...",False,ytl1eilirf,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【条件あり】ランダム配布
+購入の際は必ず最後までお読みください。
+
+こちらが指定した時間、場所に集合して頂き、同時入場して頂きます。必ず開演時間の2時間15分前...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+aw0qg6n9g8,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,none,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,2500,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
+外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。
+代...",False,aw0qg6n9g8,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
+外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。
+代...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+opgnz2b1pj,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,🧡少人数のランダム配布🧡必ず開演前にお渡しします！,,,,同行 / 番手 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,1000,"・複数所持しているため、ランダムにてチケットをお渡し致します。(全て有効期限内名義・初期当選のみ・Pay-easy支払い済)
+
+・チケットは一度回収し、当方が座...",False,opgnz2b1pj,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"・複数所持しているため、ランダムにてチケットをお渡し致します。(全て有効期限内名義・初期当選のみ・Pay-easy支払い済)
+
+・チケットは一度回収し、当方が座...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7n1t7nr2g0,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,当日手渡し,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,17000,"4名義中2番手 初期当選 すり替えなし 下3桁表示可
+開場15分前頃会場付近にて待ち合わせ、同時入場します。指定した時間を大幅に遅れた場合、待たずに入場いたしま...",False,7n1t7nr2g0,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"4名義中2番手 初期当選 すり替えなし 下3桁表示可
+開場15分前頃会場付近にて待ち合わせ、同時入場します。指定した時間を大幅に遅れた場合、待たずに入場いたしま...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+e8liu1a69v,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"FC先行、有効期限内の4名義中3番手のお譲りです。すり替えはなく、下3桁の提示も可能です。
+
+当日は同時入場し、入場後に一度チケットを回収させていただきます。座...",False,e8liu1a69v,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行、有効期限内の4名義中3番手のお譲りです。すり替えはなく、下3桁の提示も可能です。
+
+当日は同時入場し、入場後に一度チケットを回収させていただきます。座...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+jx9bp2flyv,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,7500,"★3名義中3番手★
+
+初期当選/女性名義/すり替えなし/下3桁提示可能/有効期限内/過去エラー歴なし
+
+【入場】
+・公演当日、当方が指定する場所時間にて待ち合わ...",False,jx9bp2flyv,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"★3名義中3番手★
+
+初期当選/女性名義/すり替えなし/下3桁提示可能/有効期限内/過去エラー歴なし
+
+【入場】
+・公演当日、当方が指定する場所時間にて待ち合わ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7p9jk30zg4,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,🩷2名義中2番手🩷,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15800,"2名義中2番手／有効期限内／すり替えなし／下3桁提示/サイチェン可
+
+開〇請〇回避のため、専用取引可能です。
+
+*  当日会場付近にてお待ち合わせし、同時入場を...",False,7p9jk30zg4,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手／有効期限内／すり替えなし／下3桁提示/サイチェン可
+
+開〇請〇回避のため、専用取引可能です。
+
+*  当日会場付近にてお待ち合わせし、同時入場を...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+b29nw0fp5t,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,none,すり替えなし ランダム,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,6999,"すり替えなしのランダム配布
+プライベート出品変更可能
+
+集合時に【下3桁】をお伝え可能です。
+開場30分前15:30頃に集合を予定しておりますが、前後する場合が...",False,b29nw0fp5t,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"すり替えなしのランダム配布
+プライベート出品変更可能
+
+集合時に【下3桁】をお伝え可能です。
+開場30分前15:30頃に集合を予定しておりますが、前後する場合が...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+v77l0ho2bp,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,QR / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,6700,"
+⭐️ 5名義中4番手 ⭐️
+▶︎▶︎  他サイト移動可
+
+5名義全て初期当選  /  有効期限内日本人成人女性名義
+すり替え無し  /  下3桁提示可能  /...",False,v77l0ho2bp,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"
+⭐️ 5名義中4番手 ⭐️
+▶︎▶︎  他サイト移動可
+
+5名義全て初期当選  /  有効期限内日本人成人女性名義
+すり替え無し  /  下3桁提示可能  /...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+zc6lkk4fe5,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,2000,"【コメント不要で即購入可能です】
+公演当日はこちらが指定する場所に集合し同時入場していただきます。その後発券されたチケットを一旦回収し、こちらが先に座席を選んだ...",False,zc6lkk4fe5,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【コメント不要で即購入可能です】
+公演当日はこちらが指定する場所に集合し同時入場していただきます。その後発券されたチケットを一旦回収し、こちらが先に座席を選んだ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+yevxmhomzr,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"✨️8名義中5番手✨️/下三桁提示可能/すり替え無し/有効期限内/女性名義
+
+当日当方が指定した集合時間・集合場所にてお待ち合わせ後、同時入場していただきます。...",False,yevxmhomzr,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"✨️8名義中5番手✨️/下三桁提示可能/すり替え無し/有効期限内/女性名義
+
+当日当方が指定した集合時間・集合場所にてお待ち合わせ後、同時入場していただきます。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+c43coa7mls,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,1000,"【ランダム配布/開演15分前までにお渡し予定】
+
+公演日当日、開演2時間20分前(15時40分)に会場付近でお待ち合わせになります。詳しいお待ち合わせ場所等は公...",False,c43coa7mls,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【ランダム配布/開演15分前までにお渡し予定】
+
+公演日当日、開演2時間20分前(15時40分)に会場付近でお待ち合わせになります。詳しいお待ち合わせ場所等は公...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+y57njqkzla,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,開演1時間前渡しランダム配布/プラベル移行可能,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,6000,"開演1時間前渡しランダム配布/プラベル移行可能
+* ランダム配布となるため同時入場後チケットを一度回収させて頂き、当方が選び終えてからのお渡しとなります。
+*...",False,y57njqkzla,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"開演1時間前渡しランダム配布/プラベル移行可能
+* ランダム配布となるため同時入場後チケットを一度回収させて頂き、当方が選び終えてからのお渡しとなります。
+*...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+cy8lv9zh9q,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,980,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",False,cy8lv9zh9q,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+8zxys0j4uj,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,1600,"少人数ランダム配布。
+こちらで座席選択後ご購入者様にチケットをお渡し致します。
+
+ランダム配布の為ご購入者様に座席選択権はございません。
+全て当日発券のチケット...",False,8zxys0j4uj,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"少人数ランダム配布。
+こちらで座席選択後ご購入者様にチケットをお渡し致します。
+
+ランダム配布の為ご購入者様に座席選択権はございません。
+全て当日発券のチケット...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+aeme532967,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,500,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",False,aeme532967,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ghd14yknr1,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,1000,複数名義での当選になりますので同時入場後一旦全てのチケットを回収し、こちらで座席を選択後ランダムに配布いたします。お席はお選びいただけません。 入場後座席選択に...,False,ghd14yknr1,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,複数名義での当選になりますので同時入場後一旦全てのチケットを回収し、こちらで座席を選択後ランダムに配布いたします。お席はお選びいただけません。 入場後座席選択に...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+jn5zfxhx8l,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,5000,"小規模ランダム/同時入場
+専用出品にするため申請ください。
+
+入場の際、QRコード表示の為ご購入者様の端末をお借りする可能性がございます。その場合ログイン、ログ...",False,jn5zfxhx8l,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"小規模ランダム/同時入場
+専用出品にするため申請ください。
+
+入場の際、QRコード表示の為ご購入者様の端末をお借りする可能性がございます。その場合ログイン、ログ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+4n0qlhb8oq,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,23000,"✨️8名義中6番手✨️/下三桁提示可能/すり替え無し/有効期限内/女性名義
+
+当日当方が指定した集合時間・集合場所にてお待ち合わせ後、同時入場していただきます。...",False,4n0qlhb8oq,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"✨️8名義中6番手✨️/下三桁提示可能/すり替え無し/有効期限内/女性名義
+
+当日当方が指定した集合時間・集合場所にてお待ち合わせ後、同時入場していただきます。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ahz2brndjm,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,pickup_number,female,入金確認次第払込番号お伝え,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,5000,"一般指定席1名券
+払込番号でのお譲り。
+別途定価+手数料をセブンにて支払い、セブンにて発券できましたら受け取り評価（入場通知）をお願いします。
+払込番号でのお取...",False,ahz2brndjm,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"一般指定席1名券
+払込番号でのお譲り。
+別途定価+手数料をセブンにて支払い、セブンにて発券できましたら受け取り評価（入場通知）をお願いします。
+払込番号でのお取...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+4ng0l1oq1h,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,14500,"2名義中2番手　初期当選　すり替えなし　下三桁提示可 座席未定
+
+
+・公演当日、会場付近にて待ち合わせし、同時入場していただきます。詳しい待ち合わせ時間・場所等...",False,4ng0l1oq1h,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手　初期当選　すり替えなし　下三桁提示可 座席未定
+
+
+・公演当日、会場付近にて待ち合わせし、同時入場していただきます。詳しい待ち合わせ時間・場所等...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+wzc0lti70r,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,10500,"2名義中2番手の内1枚になります。
+初期当選/下3桁提示可能
+
+開場30分前を目安に、会場付近で待ち合わせし、同時入場になります。
+
+座席に関してのクレームは一...",False,wzc0lti70r,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手の内1枚になります。
+初期当選/下3桁提示可能
+
+開場30分前を目安に、会場付近で待ち合わせし、同時入場になります。
+
+座席に関してのクレームは一...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+07q754lmor,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,1000,複数名義での当選になりますので同時入場後一旦全てのチケットを回収し、こちらで座席を選択後ランダムに配布いたします。お席はお選びいただけません。 入場後座席選択に...,False,07q754lmor,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,複数名義での当選になりますので同時入場後一旦全てのチケットを回収し、こちらで座席を選択後ランダムに配布いたします。お席はお選びいただけません。 入場後座席選択に...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+e5xyaufln0,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,8000,"初期当選/有効期限内/過去エラー歴なし
+⭐︎少人数ランダム⭐︎
+こちらで選択後チケットをランダムに配布させていただきます。
+チケットは開演5分前までにお渡ししま...",False,e5xyaufln0,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/有効期限内/過去エラー歴なし
+⭐︎少人数ランダム⭐︎
+こちらで選択後チケットをランダムに配布させていただきます。
+チケットは開演5分前までにお渡ししま...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+xgeoeimq57,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"4名義中4番手のお譲りです。FC先行の有効期限内名義で、すり替えはありません。下3桁の提示も可能です。
+
+集合の詳細は後日ご連絡いたしますので、集合時間は厳守で...",False,xgeoeimq57,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"4名義中4番手のお譲りです。FC先行の有効期限内名義で、すり替えはありません。下3桁の提示も可能です。
+
+集合の詳細は後日ご連絡いたしますので、集合時間は厳守で...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+eclifcfrkv,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,QRコード表示後すぐ共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,40000,"こちら一名義のみになります。
+質問等お気軽にどうぞ。",False,eclifcfrkv,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"こちら一名義のみになります。
+質問等お気軽にどうぞ。",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+md3poasm3n,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,none,💛アリーナ/下段確約ランダム💛,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,18000,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",False,md3poasm3n,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+mmebnb329l,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,2000,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",False,mmebnb329l,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+45za6ylb2y,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,6000,"初期当選/有効期限内
+⭐︎3名義以下少人数ランダム⭐︎
+こちらで選択後チケットをランダムに配布させていただきます。
+チケットは開演5分前までにお渡しします。お席...",False,45za6ylb2y,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/有効期限内
+⭐︎3名義以下少人数ランダム⭐︎
+こちらで選択後チケットをランダムに配布させていただきます。
+チケットは開演5分前までにお渡しします。お席...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+9bjy38rscc,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"初期当選 有効期限内 3名義中3番手のお譲り
+入場後30分以内にチケットをお渡しいたします。
+決済会員番号下3桁お伝え可能 すり替えなし 
+【取引方法の説明】...",False,9bjy38rscc,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選 有効期限内 3名義中3番手のお譲り
+入場後30分以内にチケットをお渡しいたします。
+決済会員番号下3桁お伝え可能 すり替えなし 
+【取引方法の説明】...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+qw5qphas92,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,5000,"【すり替えなし、早渡し希望の方は上乗せで対応可能です◎メッセージまでお願いします◎】
+
+・複数当選したので当日は同時入場後座席をこちらで選ばせていただきます
+・...",False,qw5qphas92,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【すり替えなし、早渡し希望の方は上乗せで対応可能です◎メッセージまでお願いします◎】
+
+・複数当選したので当日は同時入場後座席をこちらで選ばせていただきます
+・...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+gflhn1aes2,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,8000,"
+💛アリーナorスタンド30列以内確約💛
+⚠️ランダム配布⚠️時間指定❌
+【以下ご確認ください】
+・チケットは全て初期当選です。
+・座席は選べません。こちら...",False,gflhn1aes2,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"
+💛アリーナorスタンド30列以内確約💛
+⚠️ランダム配布⚠️時間指定❌
+【以下ご確認ください】
+・チケットは全て初期当選です。
+・座席は選べません。こちら...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u30a2\u30ea\u30fc\u30caor\u30b9\u30bf\u30f3\u30c930\u5217\u4ee5\u5185\u78ba\u7d04""}",2026-12
+z6n7dxawkr,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,male,公演日7日前までにQRコード共有,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,198000,"ご覧いただきありがとうございます。
+FC先行のチケットをQRごとお譲りいたします。過去エラーはなく、会員番号の下3桁も提示可能です。
+
+ご購入後のキャンセルはお...",False,z6n7dxawkr,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ご覧いただきありがとうございます。
+FC先行のチケットをQRごとお譲りいたします。過去エラーはなく、会員番号の下3桁も提示可能です。
+
+ご購入後のキャンセルはお...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+0z1wc13ac8,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,ランダム,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,300,"必ず指定席のお渡しになります。お取引に慣れてない方も全て説明させていただきますので事前にお知らせください。
+当日は15:20に会場に集合です。
+複数当選のため同...",False,0z1wc13ac8,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"必ず指定席のお渡しになります。お取引に慣れてない方も全て説明させていただきますので事前にお知らせください。
+当日は15:20に会場に集合です。
+複数当選のため同...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+yoppxv7clm,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,3名義中3番手,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"
+3名義中3番手のお譲り
+すり替えなし　下3桁掲示可
+FC先行　初期当選　全て有効期限内
+
+・ご希望があれば下3桁提示可
+
+・当日会場付近で待ち合わせをし同時入...",False,yoppxv7clm,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"
+3名義中3番手のお譲り
+すり替えなし　下3桁掲示可
+FC先行　初期当選　全て有効期限内
+
+・ご希望があれば下3桁提示可
+
+・当日会場付近で待ち合わせをし同時入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+6i2mh85lx1,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11800,"2名義中2番手
+
+すり替えなし、ご購入後下3桁提示可能、初期当選、有効期限内
+
+【集合.入場】
+集合は開場時間の15分前を予定しております。''時間厳守でお願い...",False,6i2mh85lx1,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手
+
+すり替えなし、ご購入後下3桁提示可能、初期当選、有効期限内
+
+【集合.入場】
+集合は開場時間の15分前を予定しております。''時間厳守でお願い...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+mly8z9orro,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,QR / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,4500,"
+⭐️ 5名義中5番手 ⭐️
+▶︎▶︎  他サイト移動可
+
+5名義全て初期当選  /  有効期限内日本人成人女性名義
+すり替え無し  /  下3桁提示可能  /...",False,mly8z9orro,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"
+⭐️ 5名義中5番手 ⭐️
+▶︎▶︎  他サイト移動可
+
+5名義全て初期当選  /  有効期限内日本人成人女性名義
+すり替え無し  /  下3桁提示可能  /...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+fdg5cg7kxd,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,📍開演45分前までにお渡し致します,,,,ランダム / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11800,"✨️【開演45分前にお渡しします】✨️
+上乗せにより番手可能✨️
+公演日当日、15時30分頃に会場付近でお待ち合わせになります。詳しいお待ち合わせ場所等は公演日...",False,fdg5cg7kxd,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"✨️【開演45分前にお渡しします】✨️
+上乗せにより番手可能✨️
+公演日当日、15時30分頃に会場付近でお待ち合わせになります。詳しいお待ち合わせ場所等は公演日...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+qzqc0cplrq,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,none,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,1000,"
+お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
+外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。...",False,qzqc0cplrq,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"
+お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
+外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+4qel74m1le,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,2000,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",False,4qel74m1le,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+hxrpu1158c,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-12,18:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,5000,"⭐️開演1時間前までのお渡し⭐️
+
+全て有効期限内
+
+複数名義所持のため同時入場後一度回収し、ランダム配布させていただきます。
+
+購入後、当日連絡がつくお電話番...",False,hxrpu1158c,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️開演1時間前までのお渡し⭐️
+
+全て有効期限内
+
+複数名義所持のため同時入場後一度回収し、ランダム配布させていただきます。
+
+購入後、当日連絡がつくお電話番...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+zuhhi9jc2b,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,2名義中2番手　,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,0,"初期当選/2名義中2番手/下3桁提示可/すり替えなし/同一住所なし/着ブロなし 
+
+公演当日､会場付近にて集合し同時入場していただきます。
+詳しい時間､服装､待...",False,zuhhi9jc2b,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,True,on_request,,"初期当選/2名義中2番手/下3桁提示可/すり替えなし/同一住所なし/着ブロなし 
+
+公演当日､会場付近にて集合し同時入場していただきます。
+詳しい時間､服装､待...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+f0sbhvfo3z,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,male,前日QR共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"QR毎/男性名義fc初期当選/有効期限内/発送物戻りなし/下3桁提示可能/過去当選歴:なし/着ブロ希望なし
+
+同意チェック・同行者登録は買い手様自身でご対応いた...",False,f0sbhvfo3z,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"QR毎/男性名義fc初期当選/有効期限内/発送物戻りなし/下3桁提示可能/過去当選歴:なし/着ブロ希望なし
+
+同意チェック・同行者登録は買い手様自身でご対応いた...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+wmocbwde44,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,900,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",False,wmocbwde44,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+6owdqz2xe1,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,13000,"【3名義中3番手】/FC先行/初期当選/すり替えなし/下3桁提示可/有効期限内/該当名義
+
+・当日は、会場付近にて当方の指定する時間および場所にて待ち合わせとな...",False,6owdqz2xe1,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【3名義中3番手】/FC先行/初期当選/すり替えなし/下3桁提示可/有効期限内/該当名義
+
+・当日は、会場付近にて当方の指定する時間および場所にて待ち合わせとな...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+y6zl9j241m,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,none,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,500,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
+外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。
+代...",False,y6zl9j241m,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
+外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。
+代...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+uuu95nklej,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,none,すり替えなし ランダム,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,6999,"すり替えなしのランダム配布
+プライベート出品変更可能
+
+集合時に【下3桁】をお伝え可能です。
+開場30分前12:30頃に集合を予定しておりますが、前後する場合が...",False,uuu95nklej,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"すり替えなしのランダム配布
+プライベート出品変更可能
+
+集合時に【下3桁】をお伝え可能です。
+開場30分前12:30頃に集合を予定しておりますが、前後する場合が...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+b7ysp751q7,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行、ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"FC先行 座席未定 初期当選 有効期限内 少人数ランダム
+【下記注意事項全て確認の上、ご購入をお願いいたします。】
+・重複当選のため、同時入場後チケットを回収し...",False,b7ysp751q7,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行 座席未定 初期当選 有効期限内 少人数ランダム
+【下記注意事項全て確認の上、ご購入をお願いいたします。】
+・重複当選のため、同時入場後チケットを回収し...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+rc1zbz47tf,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,900,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",False,rc1zbz47tf,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+znxtjrxz8b,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"【3名義中2番手】/FC先行/初期当選/すり替えなし/下3桁提示可/有効期限内/該当名義
+
+・当日は、会場付近にて当方の指定する時間および場所にて待ち合わせとな...",False,znxtjrxz8b,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【3名義中2番手】/FC先行/初期当選/すり替えなし/下3桁提示可/有効期限内/該当名義
+
+・当日は、会場付近にて当方の指定する時間および場所にて待ち合わせとな...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+q4wq3c7jo6,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,当日ランダムにお渡し,,,,ランダム / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,5000,"ご覧いただきありがとうございます！
+こちらはランダムでのチケット配布になります。
+同じタイミングで入場していただき1度チケット回収させていただきます。
+遅くても...",False,q4wq3c7jo6,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ご覧いただきありがとうございます！
+こちらはランダムでのチケット配布になります。
+同じタイミングで入場していただき1度チケット回収させていただきます。
+遅くても...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+lcc6eiajt8,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"2名義中2番手/下3桁提示可能すり替えなし/全て初期当選/有効期限内名義/コンビニ又はpay-easy決済のみ
+
+プラベル移行可能です
+
+
+・公演当日は開演2時...",False,lcc6eiajt8,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手/下3桁提示可能すり替えなし/全て初期当選/有効期限内名義/コンビニ又はpay-easy決済のみ
+
+プラベル移行可能です
+
+
+・公演当日は開演2時...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7thf2myaxc,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"少数ランダム、上乗せで早渡し可能、メッセージください  FC先行 初期当選 有効期限内 全てコンビニ決済 サイチェン可能 
+
+入場まで座席は不明のため、当日のク...",False,7thf2myaxc,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"少数ランダム、上乗せで早渡し可能、メッセージください  FC先行 初期当選 有効期限内 全てコンビニ決済 サイチェン可能 
+
+入場まで座席は不明のため、当日のク...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+1jhhgbcikg,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,14000,"
+FC先行、有効期限内の2名義中2番手のお譲りです。すり替えはございません。
+
+当日は同時入場し、座席選択後にチケットをお渡しいたします。集合の詳細は後日ご連絡...",False,1jhhgbcikg,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"
+FC先行、有効期限内の2名義中2番手のお譲りです。すり替えはございません。
+
+当日は同時入場し、座席選択後にチケットをお渡しいたします。集合の詳細は後日ご連絡...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+utektal13e,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,20000,すり替え重複なし,False,utektal13e,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,すり替え重複なし,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+4iks9djj6e,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,500,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",False,4iks9djj6e,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+nafvw2fhg8,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,500,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",False,nafvw2fhg8,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+gwgtspadnt,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,6000,"初期当選/有効期限内/過去エラー歴なし
+⭐︎少人数ランダム⭐︎
+こちらで選択後チケットをランダムに配布させていただきます。
+チケットは開演5分前までにお渡ししま...",False,gwgtspadnt,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/有効期限内/過去エラー歴なし
+⭐︎少人数ランダム⭐︎
+こちらで選択後チケットをランダムに配布させていただきます。
+チケットは開演5分前までにお渡ししま...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+d1zoenbm4f,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,none,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,9000,"5名義中5番手/下3桁提示可能/すり替えなし/全て初期当選/有効期限内名義
+
+✨️プラベルへ移行させていただきます✨️
+
+入場から1時間までにお渡しします。...",False,d1zoenbm4f,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"5名義中5番手/下3桁提示可能/すり替えなし/全て初期当選/有効期限内名義
+
+✨️プラベルへ移行させていただきます✨️
+
+入場から1時間までにお渡しします。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5e2d\u7a2e\u672a\u5b9a""}",2026-12
+x9qz7k4lkh,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,3名義中3番手,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"3名義中3番手のお譲り
+すり替えなし　下3桁掲示可
+FC先行　初期当選　全て有効期限内
+
+・ご希望があれば下3桁提示可
+
+・当日会場付近で待ち合わせをし同時入場...",False,x9qz7k4lkh,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中3番手のお譲り
+すり替えなし　下3桁掲示可
+FC先行　初期当選　全て有効期限内
+
+・ご希望があれば下3桁提示可
+
+・当日会場付近で待ち合わせをし同時入場...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+vro1837nne,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"3名義中3番手　初期当選　すり替えなし　下三桁提示可 座席未定
+
+
+・公演当日、最寄駅または会場付近にて待ち合わせし、同時入場していただきます。詳しい待ち合わせ...",False,vro1837nne,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中3番手　初期当選　すり替えなし　下三桁提示可 座席未定
+
+
+・公演当日、最寄駅または会場付近にて待ち合わせし、同時入場していただきます。詳しい待ち合わせ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+3ic8yxugaa,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,male,前日までにQR共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"QR毎/男性名義fc初期当選/有効期限内/発送物戻りなし/下3桁提示可能/過去当選歴:なし/着ブロなし
+
+同意チェック・同行者登録は買い手様自身でご対応いただけ...",False,3ic8yxugaa,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"QR毎/男性名義fc初期当選/有効期限内/発送物戻りなし/下3桁提示可能/過去当選歴:なし/着ブロなし
+
+同意チェック・同行者登録は買い手様自身でご対応いただけ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+513sawxro3,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,11000,"2名義中2番手の内1枚になります。
+初期当選/下3桁提示可能
+
+開場30分前を目安に、会場付近で待ち合わせし、同時入場になります。
+
+座席に関してのクレームは一...",False,513sawxro3,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手の内1枚になります。
+初期当選/下3桁提示可能
+
+開場30分前を目安に、会場付近で待ち合わせし、同時入場になります。
+
+座席に関してのクレームは一...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+xa8hawouw9,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,3名義中2番手,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,15000,"3名義中2番手のお譲り(知念担不可)
+すり替えなし　下3桁掲示可
+FC先行　初期当選　全て有効期限内
+
+・ご希望があれば下3桁提示可
+
+・当日会場付近で待ち合わ...",False,xa8hawouw9,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中2番手のお譲り(知念担不可)
+すり替えなし　下3桁掲示可
+FC先行　初期当選　全て有効期限内
+
+・ご希望があれば下3桁提示可
+
+・当日会場付近で待ち合わ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+dlcz4q7k3m,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,2999,"以下全てご理解いただける方のみご購入ください。
+
+・こちらが当日指定致します会場付近の集合場所にお越しいただき同時入場となります。お時間厳守、余裕を持って会場に...",False,dlcz4q7k3m,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"以下全てご理解いただける方のみご購入ください。
+
+・こちらが当日指定致します会場付近の集合場所にお越しいただき同時入場となります。お時間厳守、余裕を持って会場に...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+p0qrxlneo3,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,none,同行,,,,QR / 同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,2000,"
+ランダム配布
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていただき一度チケットを回収いたします。再度集合していただきチケットをお渡しい...",False,p0qrxlneo3,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"
+ランダム配布
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていただき一度チケットを回収いたします。再度集合していただきチケットをお渡しい...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7hiq8rg0ll,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"2名義中2番手／2連番／すり替えなし／初期当選／下3桁提示可能
+
+公演当日、指定のお時間・場所に集合していただき、同時入場をお願いいたします。
+
+入場後、当方が...",False,7hiq8rg0ll,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手／2連番／すり替えなし／初期当選／下3桁提示可能
+
+公演当日、指定のお時間・場所に集合していただき、同時入場をお願いいたします。
+
+入場後、当方が...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+1d8hs6unuw,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,前日までにログイン情報,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,0,"QR毎/初期当選/下3桁提示可/有効期限内/すり替えなし
+
+・8月頃に作った名義になり、この名義では初当選になります。
+・複数他サイトでも出品している為、早い者...",False,1d8hs6unuw,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,True,on_request,,"QR毎/初期当選/下3桁提示可/有効期限内/すり替えなし
+
+・8月頃に作った名義になり、この名義では初当選になります。
+・複数他サイトでも出品している為、早い者...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+vmcjmz599c,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,少数ランダム、上乗せで早渡し可能、メッセージください  FC先行 初期当選 有効期限内 全てコンビニ決済 サイチェン可能 発送物戻りなし 過去誓約書記入等なし...,False,vmcjmz599c,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,少数ランダム、上乗せで早渡し可能、メッセージください  FC先行 初期当選 有効期限内 全てコンビニ決済 サイチェン可能 発送物戻りなし 過去誓約書記入等なし...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+hcllcpsotr,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,公演日前日にログイン情報共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,27000,"2連QR毎のお譲り
+初期当選/前回スタンド/有効期限内/過去エラーや発送戻り等不備なし/同一クレカ決済なし/下3桁提示、代表者チェック可能
+
+公演日前日にログイ...",False,hcllcpsotr,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2連QR毎のお譲り
+初期当選/前回スタンド/有効期限内/過去エラーや発送戻り等不備なし/同一クレカ決済なし/下3桁提示、代表者チェック可能
+
+公演日前日にログイ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u672a\u5b9a""}",2026-12
+wbg6u9ez4g,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,0,"日本語のわかる成人女性のみ購入可
+初期当選/有効期限内/下3桁提示可能/名義不備なし
+
+複数名義当選なため、定価➕手数料にてランダム、上乗せにて番手、すり替えな...",False,wbg6u9ez4g,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,True,on_request,,"日本語のわかる成人女性のみ購入可
+初期当選/有効期限内/下3桁提示可能/名義不備なし
+
+複数名義当選なため、定価➕手数料にてランダム、上乗せにて番手、すり替えな...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+g9erjm0f01,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,none,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,1000,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
+外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。
+代...",False,g9erjm0f01,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"お取引に慣れていない方でも最後まで対応させていただきますのでご安心ください。
+外国人、男性、未成年の方の購入も可能ですが購入後メッセージでお知らせください。
+代...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+msujo8ci3h,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,2000,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",False,msujo8ci3h,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+r4k3r6omuf,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,none,ランダム配布,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,4200,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",False,r4k3r6omuf,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ixkkyijak1,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,26000,"ドーム2連続スタンド名義（山田ソロ合わせ4連続スタンド、購入後証明提示可）
+本人確認対応、同行者登録可能
+当方との同行/初期当選/下3桁提示可能/すり替えなし/...",False,ixkkyijak1,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ドーム2連続スタンド名義（山田ソロ合わせ4連続スタンド、購入後証明提示可）
+本人確認対応、同行者登録可能
+当方との同行/初期当選/下3桁提示可能/すり替えなし/...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+br1w6c7myu,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,none,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,16000,"5名義中3番手/下3桁提示可能/すり替えなし/全て初期当選/有効期限内名義
+
+✨️プラベルへ移行させていただきます✨️
+
+☆事前にメッセージをいただければ、開演...",False,br1w6c7myu,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"5名義中3番手/下3桁提示可能/すり替えなし/全て初期当選/有効期限内名義
+
+✨️プラベルへ移行させていただきます✨️
+
+☆事前にメッセージをいただければ、開演...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5e2d\u7a2e\u672a\u5b9a""}",2026-12
+oznx2clq34,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,ランダム配布,,,,同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,2000,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",False,oznx2clq34,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"どなたでもご購入いただけます。最後まで丁寧なお取引をさせていただきますので安心してご購入ください
+
+FC先行 初期当選 有効期限内 サイチェン可能
+複数名義当選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+wdttvhe7o6,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,前日までにログイン情報,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,30000,"QR毎/初期当選/下3桁提示可/有効期限内/すり替えなし
+
+・8月頃に作った名義になり、この名義では初当選になります。
+・複数他サイトでも出品している為、早い者...",False,wdttvhe7o6,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"QR毎/初期当選/下3桁提示可/有効期限内/すり替えなし
+
+・8月頃に作った名義になり、この名義では初当選になります。
+・複数他サイトでも出品している為、早い者...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+bez1gjpt1f,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,13000,"取引方法
+少人数ランダム配布
+
+※ 全て指定席でのお渡し 
+※有効期限内名義/ 復活当選 制作開放席 一般などは含みません。
+※Pay-easyでの支払い(クレ...",False,bez1gjpt1f,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"取引方法
+少人数ランダム配布
+
+※ 全て指定席でのお渡し 
+※有効期限内名義/ 復活当選 制作開放席 一般などは含みません。
+※Pay-easyでの支払い(クレ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+f6kk3q99xe,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,none,ランダム配布,,,,ランダム / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,1999,"ランダム配布
+プライベート出品変更可能
+即決額決めてからの中相場買取可能
+
+開場30分前12:30頃に集合を予定しておりますが、前後する場合がございます。
+
+集...",False,f6kk3q99xe,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布
+プライベート出品変更可能
+即決額決めてからの中相場買取可能
+
+開場30分前12:30頃に集合を予定しておりますが、前後する場合がございます。
+
+集...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ft2j29xy7v,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,none,💛アリーナ/下段確約ランダム💛,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,18000,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",False,ft2j29xy7v,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+wrr6jz7j7w,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,800,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",False,wrr6jz7j7w,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7mhauv4hwf,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手 / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,30000,"3名義中2番手　初期当選　すり替えなし　下三桁提示可　本人確認対応可
+
+
+・公演当日、最寄駅または会場付近にて待ち合わせし、同時入場していただきます。詳しい待ち...",False,7mhauv4hwf,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中2番手　初期当選　すり替えなし　下三桁提示可　本人確認対応可
+
+
+・公演当日、最寄駅または会場付近にて待ち合わせし、同時入場していただきます。詳しい待ち...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+dzajyr8ct0,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,40000,FC先行/知念担不可/2年連続スタンド名義/座席未定/初期当選/有効期限内/2連中1枚/当方と同行/サイチェン可/重複すり替えなし/着ブロなし/下3桁提示可能/...,False,dzajyr8ct0,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,FC先行/知念担不可/2年連続スタンド名義/座席未定/初期当選/有効期限内/2連中1枚/当方と同行/サイチェン可/重複すり替えなし/着ブロなし/下3桁提示可能/...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+3aipz3tr53,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-13,15:00,みずほPayPayドーム福岡,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"3名義中2番手【すり替え無し/下3桁提示可/座席履歴開示】
+
+①Ssayスタンド 横アリ3階スタンド
+②カウコン天井 Ssay落選 横アリ2階最後列
+③RED制...",False,3aipz3tr53,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中2番手【すり替え無し/下3桁提示可/座席履歴開示】
+
+①Ssayスタンド 横アリ3階スタンド
+②カウコン天井 Ssay落選 横アリ2階最後列
+③RED制...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ljjcyg9hzq,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,3500,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",False,ljjcyg9hzq,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+jri92dcoi3,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,17000,"2名義中2番手/すり替えなし/下3桁提示可/有効期限内/着ブロ指定なし/発送物戻りなし
+
+当日15時頃会場付近で待ち合わせをし、同時入場して頂きます。お時間は多...",False,jri92dcoi3,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手/すり替えなし/下3桁提示可/有効期限内/着ブロ指定なし/発送物戻りなし
+
+当日15時頃会場付近で待ち合わせをし、同時入場して頂きます。お時間は多...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+r8egjvyb4j,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,14000,"2名義以内のランダム配布 ⭐️15〜30前早渡し可
+公演当日、開場20分前を目処に会場付近にて待ち合わせし同時入場して頂きます。時間厳守でお願いします。万が一遅...",False,r8egjvyb4j,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義以内のランダム配布 ⭐️15〜30前早渡し可
+公演当日、開場20分前を目処に会場付近にて待ち合わせし同時入場して頂きます。時間厳守でお願いします。万が一遅...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+tgx4jzcgwc,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,3800,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",False,tgx4jzcgwc,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+sn3sm1cz5o,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",False,sn3sm1cz5o,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+nk7nu2xer2,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,公演日前日までにQRコード共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,24000,"FC先行 復活当選 座席未定 QR 重複すり替えなし 発送物戻りなし 過去エラーなし 有効期限内 下3桁提示可 着ブロなし pay-easy決済
+
+前日に必要な...",False,nk7nu2xer2,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行 復活当選 座席未定 QR 重複すり替えなし 発送物戻りなし 過去エラーなし 有効期限内 下3桁提示可 着ブロなし pay-easy決済
+
+前日に必要な...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+61fo2qnuox,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,3000,"複数名義所持しておりますため、同時入場しこちらで落札者様にお渡しする座席を選択させていただきます。
+
+当日は指定する会場付近の場所にお集まりください。
+時間は開...",False,61fo2qnuox,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"複数名義所持しておりますため、同時入場しこちらで落札者様にお渡しする座席を選択させていただきます。
+
+当日は指定する会場付近の場所にお集まりください。
+時間は開...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+fouljf9wr5,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,公演前日にログイン情報お渡し,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,38000,"※プラベル出品に切り替えますので、購入前にコメントお願いいたします。
+
+FC先行/初期当選/有効期限内/コンビニ決済/重複すり替えなし/下3桁提示可能/他FC含...",False,fouljf9wr5,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"※プラベル出品に切り替えますので、購入前にコメントお願いいたします。
+
+FC先行/初期当選/有効期限内/コンビニ決済/重複すり替えなし/下3桁提示可能/他FC含...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+94fbr1yfwe,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,25000,"同行 / 初期当選 / すり替えなし / 着ブロ希望なし
+
+有岡担購入不可
+
+＊当日15時頃を目安に会場付近で待ち合わせし、同時入場していただきます。
+詳しい場...",False,94fbr1yfwe,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"同行 / 初期当選 / すり替えなし / 着ブロ希望なし
+
+有岡担購入不可
+
+＊当日15時頃を目安に会場付近で待ち合わせし、同時入場していただきます。
+詳しい場...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+li98cqwzo1,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,23000,"1名義のみ同行/下3桁提示可能/重複すり替えなし/全て初期当選/有効期限内名義/コンビニ又はpay-easy決済のみ
+
+入場しお席確認後すぐにチケットお渡しいた...",False,li98cqwzo1,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"1名義のみ同行/下3桁提示可能/重複すり替えなし/全て初期当選/有効期限内名義/コンビニ又はpay-easy決済のみ
+
+入場しお席確認後すぐにチケットお渡しいた...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+rtn2n007zs,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,4500,"複数名義所持しておりますため、同時入場しこちらで落札者様にお渡しする座席を選択させていただきます。
+
+当日は指定する会場付近の場所にお集まりください。
+時間は開...",False,rtn2n007zs,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"複数名義所持しておりますため、同時入場しこちらで落札者様にお渡しする座席を選択させていただきます。
+
+当日は指定する会場付近の場所にお集まりください。
+時間は開...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a/\u30e9\u30f3\u30c0\u30e0\u914d\u5e03""}",2026-12
+4s5fu86ujz,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,3名義以下少人数ランダム,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,5500,"【下記内容を必ずご確認の上ご購入お願いいたします】
+少人数ランダム配布/全て有効期限内/過去エラー等無し
+※国籍性別問いませんが日本語で意思疎通が出来る方のみご...",False,4s5fu86ujz,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【下記内容を必ずご確認の上ご購入お願いいたします】
+少人数ランダム配布/全て有効期限内/過去エラー等無し
+※国籍性別問いませんが日本語で意思疎通が出来る方のみご...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+9rp86pkrxr,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,ランダム配布,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,13000,"⭐️2名義のみ ランダム配布
+
+所持名義全て
+FC先行/初期当選/有効期限内/クレカ支払いなし/過去発送物戻り、エラーなし
+
+
+・座席によっては早めにお渡し致し...",False,9rp86pkrxr,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️2名義のみ ランダム配布
+
+所持名義全て
+FC先行/初期当選/有効期限内/クレカ支払いなし/過去発送物戻り、エラーなし
+
+
+・座席によっては早めにお渡し致し...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+zymv7nengc,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,入金後24時間以内にQRコード共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,30000,"プラベル移行可/初期当選/下3桁掲示可/重複なし/同行者登録可/有効期限内名義/着ブロなし/同一クレカ決済なし
+
+チケホル登録ありません。
+Ssay落選、15t...",False,zymv7nengc,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"プラベル移行可/初期当選/下3桁掲示可/重複なし/同行者登録可/有効期限内名義/着ブロなし/同一クレカ決済なし
+
+チケホル登録ありません。
+Ssay落選、15t...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+qth9yn2s0q,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,プラベルにて全額または一部プラベル残り当日手渡し,,,,番手 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"2名義中2番手即2.0
+ランダムの場合即1.8",False,qth9yn2s0q,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手即2.0
+ランダムの場合即1.8",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ab43rshghf,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,none,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,16000,"2名義中2番手/下3桁提示可能/全て初期当選/有効期限内名義/コンビニ又はpay-easy決済のみ
+
+プラベル移行可能です
+
+
+・公演当日は開演2時間30分前頃...",False,ab43rshghf,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手/下3桁提示可能/全て初期当選/有効期限内名義/コンビニ又はpay-easy決済のみ
+
+プラベル移行可能です
+
+
+・公演当日は開演2時間30分前頃...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""FC\u5148\u884c""}",2026-12
+c7gqyukc0g,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,19000,✨3名義中3番手✨,False,c7gqyukc0g,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,✨3名義中3番手✨,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+3tphu09jnx,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,none,同時入場,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,1900,"上乗せで 早渡し 中相場買取 
+
+・意思疎通がきちんとできるようであれば性別、年齢、国籍問いません
+・複数名義所持の為、同時入場後チケットを一旦回収し当方が座席...",False,3tphu09jnx,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"上乗せで 早渡し 中相場買取 
+
+・意思疎通がきちんとできるようであれば性別、年齢、国籍問いません
+・複数名義所持の為、同時入場後チケットを一旦回収し当方が座席...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+yc1fusr80a,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,27000,"3名義中2番手/FC先行／初期当選/下3桁提示可能/すり替えなし/座席未定/有効期限内/過去エラーなし/着ブロ指定なし
+
+【入場・お取引について】
+・開場15分...",False,yc1fusr80a,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中2番手/FC先行／初期当選/下3桁提示可能/すり替えなし/座席未定/有効期限内/過去エラーなし/着ブロ指定なし
+
+【入場・お取引について】
+・開場15分...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+jitiypjisc,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,当日,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,23000,"2名義中1番手/当方と同行/FC先行/有効期限名義/下3桁提示可能/すり替えなし/重複無し
+
+当方山田担です。拒否はないですが20歳以上の方とのお取引を希望して...",False,jitiypjisc,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中1番手/当方と同行/FC先行/有効期限名義/下3桁提示可能/すり替えなし/重複無し
+
+当方山田担です。拒否はないですが20歳以上の方とのお取引を希望して...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+w4s9p9fzft,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,前日迄にログイン情報お伝えします。,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,30000,"FC先行/初期当選/有効期限内/重複すり替えなし/下3桁提示可能/着ブロ希望なし/同行者登録可能
+
+・当日はご自身の端末にてログインの上、入場お願いいたします。...",False,w4s9p9fzft,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行/初期当選/有効期限内/重複すり替えなし/下3桁提示可能/着ブロ希望なし/同行者登録可能
+
+・当日はご自身の端末にてログインの上、入場お願いいたします。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+bxnfujc1lz,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,QR / 同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,3000,"複数当選のためランダムにてお譲りします。当日15時会場付近集合予定、時間厳守です。
+同時入場していただき、一旦チケットを回収させていただきます。
+こちらが座席を...",False,bxnfujc1lz,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"複数当選のためランダムにてお譲りします。当日15時会場付近集合予定、時間厳守です。
+同時入場していただき、一旦チケットを回収させていただきます。
+こちらが座席を...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7hvmos9cb3,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,male,2名義中2番手,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,0,"初期当選/2名義中2番手/下3桁提示可/すり替えなし/同一住所なし/着ブロなし /女性名義/男性名義
+
+こちらは連番と単番のチケット計3枚から当方が先にチケット...",False,7hvmos9cb3,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,True,on_request,,"初期当選/2名義中2番手/下3桁提示可/すり替えなし/同一住所なし/着ブロなし /女性名義/男性名義
+
+こちらは連番と単番のチケット計3枚から当方が先にチケット...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+g171vpwi9d,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行、少人数ランダム配布,,,,ランダム / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,11000,"⭐️少人数ランダム配布⭐️
+
+・当日当方が指定した会場付近にてお待ち合わせ後、同時入場して頂きます。集合時間、場所につきましては公演前日に連絡ボードにてお伝え致...",False,g171vpwi9d,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️少人数ランダム配布⭐️
+
+・当日当方が指定した会場付近にてお待ち合わせ後、同時入場して頂きます。集合時間、場所につきましては公演前日に連絡ボードにてお伝え致...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+z5nab82d6n,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,paper,female,QRごと,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,28000,"QR毎/初期当選/初当選/有効期限内/重複当選なし/会員番号下3桁お伝え可/買い手で同行者登録/着席ブロック対象外
+
+座席に関してのご質問はお控えください。...",False,z5nab82d6n,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"QR毎/初期当選/初当選/有効期限内/重複当選なし/会員番号下3桁お伝え可/買い手で同行者登録/着席ブロック対象外
+
+座席に関してのご質問はお控えください。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+nzomi6bz4n,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"天井引いた場合いくらか返金
+2名義中2番手
+すり替えなし/下3桁提示可/有効期限内/発送物戻りなし
+
+
+・当日は当方が指定する時間に集合していただき、同時入場し...",False,nzomi6bz4n,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"天井引いた場合いくらか返金
+2名義中2番手
+すり替えなし/下3桁提示可/有効期限内/発送物戻りなし
+
+
+・当日は当方が指定する時間に集合していただき、同時入場し...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+tjjtcktt56,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-19,17:00,バンテリンドーム ナゴヤ,electronic,none,ランダム配布,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,8300,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",False,tjjtcktt56,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+1t48ytmpr5,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,none,ランダム,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,7300,"初期当選/ランダム/座席未定
+
+・公演当日、開場時間の30分前(前後する場合あり)にこちらが指定した場所に集まっていただき同時入場します。大幅に遅刻される場合は...",False,1t48ytmpr5,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/ランダム/座席未定
+
+・公演当日、開場時間の30分前(前後する場合あり)にこちらが指定した場所に集まっていただき同時入場します。大幅に遅刻される場合は...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+xlh4aw9sr3,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,35000,"FC先行/座席未定/着ブロ指定/初期当選/コンビニ支払い/有効期限内/重複すり替えなし/下3桁提示可/1名義のみ同行募集/同行者登録可/有岡担不可
+
+会場付近に...",False,xlh4aw9sr3,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行/座席未定/着ブロ指定/初期当選/コンビニ支払い/有効期限内/重複すり替えなし/下3桁提示可/1名義のみ同行募集/同行者登録可/有岡担不可
+
+会場付近に...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+1wcntn3m7z,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,23000,"2名義中2番手/下3桁提示可能/すり替えなし/全て初期当選/有効期限内名義/コンビニ又はpay-easy決済のみ
+
+プラベル移行可能です
+
+
+・公演当日は開演2...",False,1wcntn3m7z,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手/下3桁提示可能/すり替えなし/全て初期当選/有効期限内名義/コンビニ又はpay-easy決済のみ
+
+プラベル移行可能です
+
+
+・公演当日は開演2...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+pk6332134l,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,4500,複数名義での当選になりますので同時入場後一旦全てのチケットを回収し、こちらで座席を選択後ランダムに配布いたします。お席はお選びいただけません。 入場後座席選択に...,False,pk6332134l,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,複数名義での当選になりますので同時入場後一旦全てのチケットを回収し、こちらで座席を選択後ランダムに配布いたします。お席はお選びいただけません。 入場後座席選択に...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+hnmfdyyeb8,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,入金後24時間以内にQRコード共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,38000,"プラベル移行可/初期当選/下3桁掲示可/重複なし/同行者登録可/有効期限内名義/着ブロなし/同一クレカ決済なし
+
+当選履歴なし
+
+12月19日も出品しております...",False,hnmfdyyeb8,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"プラベル移行可/初期当選/下3桁掲示可/重複なし/同行者登録可/有効期限内名義/着ブロなし/同一クレカ決済なし
+
+当選履歴なし
+
+12月19日も出品しております...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+9skbwbi3v9,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,番手 / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"2名義中2番手。
+すり替えなし、下3桁提示可、有効期限内、郵送物戻りなし、サイチェン不可
+
+開場の15分前には指定の場所にお集まりお願いいたします。
+入場の際に...",False,9skbwbi3v9,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手。
+すり替えなし、下3桁提示可、有効期限内、郵送物戻りなし、サイチェン不可
+
+開場の15分前には指定の場所にお集まりお願いいたします。
+入場の際に...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+yhhcmqrdeb,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,21000,"初期当選/2名義中2番手/すり替えなし
+下3桁提示可/前回天井名義×2
+
+一部チケテン通し＋残り当日手渡しなど対応できますので、購入希望の方はお気軽にコメントく...",False,yhhcmqrdeb,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/2名義中2番手/すり替えなし
+下3桁提示可/前回天井名義×2
+
+一部チケテン通し＋残り当日手渡しなど対応できますので、購入希望の方はお気軽にコメントく...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+v5pt591u9u,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11400,"6名義中5番手/下3桁提示可能/すり替えなし/全て初期当選/有効期限内名義/エラー歴なし
+
+【プラベルへ移行させていただきます】
+
+・公演当日は開演2時間30分...",False,v5pt591u9u,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"6名義中5番手/下3桁提示可能/すり替えなし/全て初期当選/有効期限内名義/エラー歴なし
+
+【プラベルへ移行させていただきます】
+
+・公演当日は開演2時間30分...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""FC\u5148\u884c""}",2026-12
+kocsv1zqnt,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,番手 / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,22000,"天井引いた場合その場でいくらか返金
+2名義中2番手
+すり替えなし/下3桁提示可/有効期限内/発送物戻りなし
+
+
+・当日は当方が指定する時間に集合していただき、同...",False,kocsv1zqnt,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"天井引いた場合その場でいくらか返金
+2名義中2番手
+すり替えなし/下3桁提示可/有効期限内/発送物戻りなし
+
+
+・当日は当方が指定する時間に集合していただき、同...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+eexv2rv4bl,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,当日手渡し,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"⭐️少数ランダム⭐️   FC先行  有効期限内 
+
+入場まで座席は不明のため、当日のクレーム等はご遠慮ください。クレーム返金対応は致しかねます。入場後、一旦チ...",False,eexv2rv4bl,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️少数ランダム⭐️   FC先行  有効期限内 
+
+入場まで座席は不明のため、当日のクレーム等はご遠慮ください。クレーム返金対応は致しかねます。入場後、一旦チ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+nz6s0naeqb,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,none,ランダム配布,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,8300,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",False,nz6s0naeqb,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+238qws908t,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行 ランダム配布,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,4500,"複数名義所持しておりますため、同時入場しこちらで落札者様にお渡しする座席を選択させていただきます。
+
+当日は指定する会場付近の場所にお集まりください。
+時間は開...",False,238qws908t,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"複数名義所持しておりますため、同時入場しこちらで落札者様にお渡しする座席を選択させていただきます。
+
+当日は指定する会場付近の場所にお集まりください。
+時間は開...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+saq9e3cbsk,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,none,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10400,"6名義中6番手/下3桁提示可能/すり替えなし/全て初期当選/有効期限内名義/エラー歴なし
+
+【プラベルへ移行させていただきます】
+
+・公演当日は開演2時間30分...",False,saq9e3cbsk,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"6名義中6番手/下3桁提示可能/すり替えなし/全て初期当選/有効期限内名義/エラー歴なし
+
+【プラベルへ移行させていただきます】
+
+・公演当日は開演2時間30分...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""FC\u5148\u884c""}",2026-12
+ohzlv2893i,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,公演日前日にログイン情報共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,50000,重複なし/QR毎/FC先行/有効期限名義/下3桁提示可能/入場後速やかにログアウトしていただき受け取り完了お願いいたします。体調不良等や交通機関の遅延等入場出来...,False,ohzlv2893i,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,重複なし/QR毎/FC先行/有効期限名義/下3桁提示可能/入場後速やかにログアウトしていただき受け取り完了お願いいたします。体調不良等や交通機関の遅延等入場出来...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+u2n2t0dh0i,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",False,u2n2t0dh0i,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+4ruax7nwof,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11400,"実質5名義中5番手2連
+即定価手数料
+番手購入後に復活当選した為、実質五番手として出品させて頂きます。
+お気軽にDM、コメントお待ちしております。
+当日こちらが...",False,4ruax7nwof,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"実質5名義中5番手2連
+即定価手数料
+番手購入後に復活当選した為、実質五番手として出品させて頂きます。
+お気軽にDM、コメントお待ちしております。
+当日こちらが...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+l9nrnoskvi,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,3800,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",False,l9nrnoskvi,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"公演当日、会場付近で待ち合わせをし同時入場していただきます。
+同時入場後、1度チケットを全て回収し、こちらで選択後にランダムにチケットをお渡し致します。座席選択...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+2kip3irqoj,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,5800,"☆ランダム配布☆
+
+・意思疎通がきちんとできるようであれば性別、年齢、国籍問いません
+・複数名義所持の為、同時入場後チケットを一旦回収し当方が座席選択後チケット...",False,2kip3irqoj,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"☆ランダム配布☆
+
+・意思疎通がきちんとできるようであれば性別、年齢、国籍問いません
+・複数名義所持の為、同時入場後チケットを一旦回収し当方が座席選択後チケット...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+g9gfilkwov,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,35000,"4名義中2番手/FC先行／初期当選/下3桁提示可能/すり替えなし/座席未定/有効期限内/過去エラーなし/着ブロ指定なし
+
+【入場・お取引について】
+・開場15分...",False,g9gfilkwov,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"4名義中2番手/FC先行／初期当選/下3桁提示可能/すり替えなし/座席未定/有効期限内/過去エラーなし/着ブロ指定なし
+
+【入場・お取引について】
+・開場15分...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+9h039b6lrz,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,当日手渡し,,,,番手 / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,21000,"2名義中2番手
+座席未定/初期当選/下3桁提示可/すり替えなし
+
+
+・発券後一旦チケットを回収し、当方が選んだ後にチケットをお渡しします。
+・座席に関するクレー...",False,9h039b6lrz,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手
+座席未定/初期当選/下3桁提示可/すり替えなし
+
+
+・発券後一旦チケットを回収し、当方が選んだ後にチケットをお渡しします。
+・座席に関するクレー...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+u0gowid1wz,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行、5名義中５番手,,,,QR / 同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"5名義中5番手のお渡しになります。
+
+お取引方法はプラベルへの変更も可能ですのでお気軽にご相談ください。
+
+当日こちらが指定致します場所に集合して頂き、同時入場...",False,u0gowid1wz,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"5名義中5番手のお渡しになります。
+
+お取引方法はプラベルへの変更も可能ですのでお気軽にご相談ください。
+
+当日こちらが指定致します場所に集合して頂き、同時入場...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+j79nc594i8,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,ランダム,,,,同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,9800,"初期当選/有効期限内名義/ランダム配布
+入場時、QRコードの表示のため端末をお借りする場合がございます。その際身分証をお預かりする可能性がございますが入場後速や...",False,j79nc594i8,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/有効期限内名義/ランダム配布
+入場時、QRコードの表示のため端末をお借りする場合がございます。その際身分証をお預かりする可能性がございますが入場後速や...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+e2659fgaya,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,none,ランダム,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,7300,"初期当選/ランダム/座席未定
+
+すり替えなし▶︎2.0/枚
+上記内容でのお取引も可能ですので、ご希望の方は購入前にご連絡ください。
+通常ランダムの場合は、そのま...",False,e2659fgaya,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/ランダム/座席未定
+
+すり替えなし▶︎2.0/枚
+上記内容でのお取引も可能ですので、ご希望の方は購入前にご連絡ください。
+通常ランダムの場合は、そのま...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+f2f3lklnmb,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,少人数ランダム,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,5000,"【下記内容を必ずご確認の上ご購入お願いいたします】
+少人数ランダム配布/全て有効期限内/過去エラー等無し
+※国籍性別問いませんが日本語で意思疎通が出来る方のみご...",False,f2f3lklnmb,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【下記内容を必ずご確認の上ご購入お願いいたします】
+少人数ランダム配布/全て有効期限内/過去エラー等無し
+※国籍性別問いませんが日本語で意思疎通が出来る方のみご...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+fy00c47w2p,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,前日にログイン情報共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,36500,"初期当選/QR毎/2連/有効期限内/下3桁提示可/重複すり替えなし/着ブロ指定なし
+
+・12/19手渡しも可能です。その場合、一部先払い残り前日手渡しや3.5/...",False,fy00c47w2p,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/QR毎/2連/有効期限内/下3桁提示可/重複すり替えなし/着ブロ指定なし
+
+・12/19手渡しも可能です。その場合、一部先払い残り前日手渡しや3.5/...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+1u2cl5fame,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,同行 / QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,40000,"同行募集
+スムーズなお取引のため、日本人女性の方のみご購入をお願いします。
+
+2枚中1枚、当方との同行になります。
+ご希望があれば会員番号下3桁お伝え可能です。...",False,1u2cl5fame,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"同行募集
+スムーズなお取引のため、日本人女性の方のみご購入をお願いします。
+
+2枚中1枚、当方との同行になります。
+ご希望があれば会員番号下3桁お伝え可能です。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+tbotjn3z9r,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,none,同行,,,,QR / 同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,2500,"
+ランダム配布
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていただき一度チケットを回収いたします。再度集合していただきチケットをお渡しい...",False,tbotjn3z9r,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"
+ランダム配布
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていただき一度チケットを回収いたします。再度集合していただきチケットをお渡しい...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+zfss0r6kn0,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同時入場,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"2名義中2番手
+初期当選/有効期限内/すり替えなし/下3桁提示可
+
+【ご購入希望の方はプライベート出品に切り替えますので、ご連絡ください】
+
+事前に以下の項目を...",False,zfss0r6kn0,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手
+初期当選/有効期限内/すり替えなし/下3桁提示可
+
+【ご購入希望の方はプライベート出品に切り替えますので、ご連絡ください】
+
+事前に以下の項目を...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ttrfgg68pc,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,17000,"★4名義中3番手★
+有効期限内／すり替え無し/下3桁提示可能
+
+当日は指定時間、場所にて集合をお願い致します。同時入場後、一度チケットを回収致します。
+回収後、...",False,ttrfgg68pc,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"★4名義中3番手★
+有効期限内／すり替え無し/下3桁提示可能
+
+当日は指定時間、場所にて集合をお願い致します。同時入場後、一度チケットを回収致します。
+回収後、...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""4\u540d\u7fa9\u4e2d3\u756a\u624b""}",2026-12
+zy61xywzg7,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-20,15:00,バンテリンドームナゴヤ,electronic,female,同行,,,,QR / 番手 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,5000,"複数当選のためランダムにてお譲りします。当日13時会場付近集合予定、時間厳守です。
+同時入場していただき、一旦チケットを回収させていただきます。
+こちらが座席を...",False,zy61xywzg7,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"複数当選のためランダムにてお譲りします。当日13時会場付近集合予定、時間厳守です。
+同時入場していただき、一旦チケットを回収させていただきます。
+こちらが座席を...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+604blsshwn,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,2名義中2番手,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"初期当選/2名義中2番手/すり替えなし/下3桁提示可能/有効期限内/本人確認対応不可
+
+【プライベート出品に切り替えますので、購入希望の方はコメントをお願いいた...",False,604blsshwn,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/2名義中2番手/すり替えなし/下3桁提示可能/有効期限内/本人確認対応不可
+
+【プライベート出品に切り替えますので、購入希望の方はコメントをお願いいた...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+g00w7nzbth,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,QR / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"入場後即渡し
+入場後15分以内にチケットをランダム(すり替えあり)にお渡しいたします。
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていた...",False,g00w7nzbth,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"入場後即渡し
+入場後15分以内にチケットをランダム(すり替えあり)にお渡しいたします。
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていた...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+32lriap5ly,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11000,"
+・当日会場付近にてお待ち合わせし、同時入場をお願いいたします。
+お待ち合せ時間/お待ち合せ場所の詳細は公演当日までに取引メッセージにてご連絡させていただきます...",False,32lriap5ly,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"
+・当日会場付近にてお待ち合わせし、同時入場をお願いいたします。
+お待ち合せ時間/お待ち合せ場所の詳細は公演当日までに取引メッセージにてご連絡させていただきます...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+g5rlksk1h5,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,前日,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,30000,"ご覧いただきありがとうございます。
+
+FC先行/初期当選/有効期限内/下3桁提示可能/QR事/初当選
+
+同行者登録と同意チェックは、買い手様ご自身でお願いいたし...",False,g5rlksk1h5,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ご覧いただきありがとうございます。
+
+FC先行/初期当選/有効期限内/下3桁提示可能/QR事/初当選
+
+同行者登録と同意チェックは、買い手様ご自身でお願いいたし...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+nnt7nntv3s,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"4名義中3番手のチケットです。
+すり替えなし/下３桁提示可能
+
+・当日は会場付近に指定した時間と場所に集合していただきます。詳細は連絡ボードにてお伝えします。...",False,nnt7nntv3s,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"4名義中3番手のチケットです。
+すり替えなし/下３桁提示可能
+
+・当日は会場付近に指定した時間と場所に集合していただきます。詳細は連絡ボードにてお伝えします。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+tf1x4d1rqt,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,21000,"2連中1枚 当方と同行になります。
+重複すり替えなし 下3桁提示可 初期当選 有効期限内
+当方20代／山田担です。（同担可）
+
+*  当方と同時入場となります。...",False,tf1x4d1rqt,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2連中1枚 当方と同行になります。
+重複すり替えなし 下3桁提示可 初期当選 有効期限内
+当方20代／山田担です。（同担可）
+
+*  当方と同時入場となります。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ne0na1bplz,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,ランダム配布,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,3900,"FC枠　ランダム配布
+上乗せで早渡し可能　中相場買取可能
+
+複数名義所持しているため同時入場後、チケットを1度回収し再集合の際にランダムにてチケットを配布させて...",False,ne0na1bplz,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC枠　ランダム配布
+上乗せで早渡し可能　中相場買取可能
+
+複数名義所持しているため同時入場後、チケットを1度回収し再集合の際にランダムにてチケットを配布させて...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+dvyostadjf,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,ランダム配布 同時入場,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,4500,"ランダム配布/エラー歴なし
+
+・当日は会場付近に指定した時間.場所に集合していただきます。開場時間には入場することを考えております。(開場時間より前の集合になり...",False,dvyostadjf,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布/エラー歴なし
+
+・当日は会場付近に指定した時間.場所に集合していただきます。開場時間には入場することを考えております。(開場時間より前の集合になり...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+ukgy527y7e,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,ランダム配布(開演30分前までにお渡し),,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,7000,"⭐️6組で同時入場後、ランダム配布
+⭐️全名義FC初期当選・Pay-easy支払い
+
+・同時入場でチケット発券後一度全て回収し、こちらで先に座席を選ばせていただ...",False,ukgy527y7e,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️6組で同時入場後、ランダム配布
+⭐️全名義FC初期当選・Pay-easy支払い
+
+・同時入場でチケット発券後一度全て回収し、こちらで先に座席を選ばせていただ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ojbqv3f7ds,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,none,公演前日QRコード共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,23000,"・FC先行、初期当選、有効期限内
+・下3桁提示可、重複なし、すり替えなし
+・過去エラーなし、発送物戻りなし
+・QRごとお譲りし、公演前日にQRコードを共有します...",False,ojbqv3f7ds,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"・FC先行、初期当選、有効期限内
+・下3桁提示可、重複なし、すり替えなし
+・過去エラーなし、発送物戻りなし
+・QRごとお譲りし、公演前日にQRコードを共有します...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+jls8gygn1w,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,4000,"⭐️少人数ランダム⭐️
+初心者の方大歓迎 ご相談ください。
+公演当日、開場時間の15-20分前までに集合して同時入場して頂きます。入場後はチケットを回収、解散後...",False,jls8gygn1w,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️少人数ランダム⭐️
+初心者の方大歓迎 ご相談ください。
+公演当日、開場時間の15-20分前までに集合して同時入場して頂きます。入場後はチケットを回収、解散後...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+qs1j8uybvl,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行、ランダム配布,,,,QR / 同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10500,"【ランダム配布/開演15分前までにお渡し予定】
+
+公演日当日、開場時間20分前に会場付近でお待ち合わせになります。詳しいお待ち合わせ場所等は公演日前日までにご連...",False,qs1j8uybvl,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【ランダム配布/開演15分前までにお渡し予定】
+
+公演日当日、開場時間20分前に会場付近でお待ち合わせになります。詳しいお待ち合わせ場所等は公演日前日までにご連...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+kjddmn34ai,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",False,kjddmn34ai,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+akepc9esrz,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,8000,"ランダム配布
+当日開場30-40分前に会場付近にて集合、同時入場して頂きます。集合時間は目安のため変更となる可能性があります。入場時、QR表示にご協力頂く場合が...",False,akepc9esrz,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布
+当日開場30-40分前に会場付近にて集合、同時入場して頂きます。集合時間は目安のため変更となる可能性があります。入場時、QR表示にご協力頂く場合が...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+1fqtm1beta,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同時入場,,,,番手 / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,26000,"3名義中2番手/すり替えなし/全て有効期限内/同一クレカ支払いなし/発送物戻り名義なし/前回スタンド×3名義 / 下3桁提示可/サイチェン可
+
+こちら3名義中2...",False,1fqtm1beta,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中2番手/すり替えなし/全て有効期限内/同一クレカ支払いなし/発送物戻り名義なし/前回スタンド×3名義 / 下3桁提示可/サイチェン可
+
+こちら3名義中2...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+copjskzluh,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,13000,"3名義中3番手 復活当選 すり替えなし 会員番号下3桁提示可能 Pay-easy決済
+
+・公演当日に会場付近で待ち合わせし、同時入場していただきます。詳しい待ち...",False,copjskzluh,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中3番手 復活当選 すり替えなし 会員番号下3桁提示可能 Pay-easy決済
+
+・公演当日に会場付近で待ち合わせし、同時入場していただきます。詳しい待ち...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+xruurduc8o,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,35000,"初期当選/FC先行/有効期限内/重複なし/すり替えなし/下3桁提示可/サイチェン可
+
+*  当日は開場15分前を目安に会場付近にてお集まりいただきます。必ずお時...",False,xruurduc8o,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/FC先行/有効期限内/重複なし/すり替えなし/下3桁提示可/サイチェン可
+
+*  当日は開場15分前を目安に会場付近にてお集まりいただきます。必ずお時...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+vin2izc8p2,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,none,同時入場,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,21000,"3名義中2番手/全て初期当選/有効期限内/すり替えなし/会員番号下3桁提示可
+プラベル移行可能な場合、19500円/枚にてお譲りします。
+
+・16:00頃に集合...",False,vin2izc8p2,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中2番手/全て初期当選/有効期限内/すり替えなし/会員番号下3桁提示可
+プラベル移行可能な場合、19500円/枚にてお譲りします。
+
+・16:00頃に集合...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5e2d\u7a2e\u672a\u5b9a""}",2026-12
+iavx2qxzq5,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,40000,"２名義中1番手/下3桁提示可/重複すり替えなし/有効期限内/初期当選
+
+公演当日、会場付近で待ち合わせをし同時入場していただきます。
+詳しい待ち合わせ時間、場所...",False,iavx2qxzq5,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"２名義中1番手/下3桁提示可/重複すり替えなし/有効期限内/初期当選
+
+公演当日、会場付近で待ち合わせをし同時入場していただきます。
+詳しい待ち合わせ時間、場所...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+nhw5saitke,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,none,同行,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,8000,ランダム配布です。複数名義所持の為、発券後一度チケットを回収し選ばせていただきます。座席券はこちらで決めてお渡しします。座席をお選びするのにお時間頂戴する場合が...,False,nhw5saitke,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,ランダム配布です。複数名義所持の為、発券後一度チケットを回収し選ばせていただきます。座席券はこちらで決めてお渡しします。座席をお選びするのにお時間頂戴する場合が...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+cjrixbgvg8,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同時入場,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,3999,"重複当選してしまったので同時入場が条件です。
+QRコードで当日発券の為、当日まで座席は不明です。
+
+※非公開、特別出品に変更してからのお取引お願いしたいので購入...",False,cjrixbgvg8,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"重複当選してしまったので同時入場が条件です。
+QRコードで当日発券の為、当日まで座席は不明です。
+
+※非公開、特別出品に変更してからのお取引お願いしたいので購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+hj7xjj9voh,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,25000,"当方と同行(山田担)  山田担不可
+初期当選/下3桁提示可/すり替えなし/前回スタンド名義
+
+一部チケテン通し＋残り当日手渡しなど対応できますので、購入希望の方...",False,hj7xjj9voh,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"当方と同行(山田担)  山田担不可
+初期当選/下3桁提示可/すり替えなし/前回スタンド名義
+
+一部チケテン通し＋残り当日手渡しなど対応できますので、購入希望の方...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+ptiwaeatku,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,⭐️3名義以下のランダム⭐️,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"⭐️少数ランダム⭐️ 上乗せで早渡し可能、メッセージください  FC先行 初期当選 有効期限内 全てPay-easy決済 サイチェン可能 
+
+入場まで座席は不明...",False,ptiwaeatku,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️少数ランダム⭐️ 上乗せで早渡し可能、メッセージください  FC先行 初期当選 有効期限内 全てPay-easy決済 サイチェン可能 
+
+入場まで座席は不明...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+0nymgeuuo1,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,公演日24時間前までにQRコード共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,39000,"QR毎/すり替え重複なし/下3桁提示可/有効期限内/同行者登録可/サイチェン可
+公演前日にログイン情報をお伝えします。
+同行者登録は買い手様ご自身でお願いいたし...",False,0nymgeuuo1,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"QR毎/すり替え重複なし/下3桁提示可/有効期限内/同行者登録可/サイチェン可
+公演前日にログイン情報をお伝えします。
+同行者登録は買い手様ご自身でお願いいたし...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+1tgzv5krfg,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,10000,"1名義入場のランダム配布。ランダムに理解ない方購入ご遠慮ください。
+スムーズなお取引と同行者登録のため、購入後電話番号とお名前（仮名可）をメッセージにてお伝えく...",False,1tgzv5krfg,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"1名義入場のランダム配布。ランダムに理解ない方購入ご遠慮ください。
+スムーズなお取引と同行者登録のため、購入後電話番号とお名前（仮名可）をメッセージにてお伝えく...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+0ihfp64xzq,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-29,17:00,東京ドーム,electronic,female,QR毎,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,31500,"QRごと / 重複すり替えなし /有効期限内 /下3桁提示可能 
+
+※初当選名義ではありませんが、過去の座席はお答えいたしかねます
+
+今の金額は即決額になります...",False,0ihfp64xzq,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"QRごと / 重複すり替えなし /有効期限内 /下3桁提示可能 
+
+※初当選名義ではありませんが、過去の座席はお答えいたしかねます
+
+今の金額は即決額になります...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+5cfxfg54zd,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,当日,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"2名義中2番手となります。すり替えなしです。
+会員番号下3桁提示可能です。
+公演当日会場付近にて待ち合わせし、同時入場していただきます。
+詳しい待ち合わせ場所等...",False,5cfxfg54zd,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手となります。すり替えなしです。
+会員番号下3桁提示可能です。
+公演当日会場付近にて待ち合わせし、同時入場していただきます。
+詳しい待ち合わせ場所等...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u672a\u5b9a""}",2026-12
+83ea31sp64,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"2連 3名義中3番手
+初期当選/郵送物戻りなし/重複すり替えなし/下3桁提示可
+
+・下3桁については、お取引確定後に提示いたします。
+
+・万が一はぐれた場合など...",False,83ea31sp64,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2連 3名義中3番手
+初期当選/郵送物戻りなし/重複すり替えなし/下3桁提示可
+
+・下3桁については、お取引確定後に提示いたします。
+
+・万が一はぐれた場合など...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+fwoe922fqd,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,22000,"初期当選/2名義中2番手/すり替えなし/有効期限内/ランエラ歴なし
+
+ご覧いただきありがとうございます。購入に際しては、下記条件に全て目を通していただき、同意い...",False,fwoe922fqd,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/2名義中2番手/すり替えなし/有効期限内/ランエラ歴なし
+
+ご覧いただきありがとうございます。購入に際しては、下記条件に全て目を通していただき、同意い...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ogljw7u2iu,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,同行,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,16000,"💝入場後15分以内にチケットお渡し💝
+すり替えなしランダム配布 条件あり 公演中止以外の返金不可
+
+複数名義所持しているため、チケットはすり替えなしのランダ...",False,ogljw7u2iu,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"💝入場後15分以内にチケットお渡し💝
+すり替えなしランダム配布 条件あり 公演中止以外の返金不可
+
+複数名義所持しているため、チケットはすり替えなしのランダ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+3hb22v2sii,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,公演日前日にログイン情報共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,23000,"QRごと  / 着ブロ指定なし /  過去エラーなし /  有効期限内/同行者登録可能
+
+公演前日にログイン情報をお伝えします。
+代表者の同意チェック及びQR表...",False,3hb22v2sii,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"QRごと  / 着ブロ指定なし /  過去エラーなし /  有効期限内/同行者登録可能
+
+公演前日にログイン情報をお伝えします。
+代表者の同意チェック及びQR表...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+3yhew280ju,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,🌟5名義中4番手🌟すり替えなし下3桁提示,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,18000,"同時入場／すり替えなし／会員番号下3桁提示可／有効期限内／過去エラーなし
+
+⬇️お取引方法について
+プラベルを通してのお取引をお願いしております。専用URLを作...",False,3yhew280ju,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"同時入場／すり替えなし／会員番号下3桁提示可／有効期限内／過去エラーなし
+
+⬇️お取引方法について
+プラベルを通してのお取引をお願いしております。専用URLを作...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+z3qfoyyqez,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,40000,"初期当選/FC先行/2名義中1番手/有効期限内/すり替えなし/下3桁提示可/サイチェン可
+
+*  当日は開場15分前を目安に会場付近にてお集まりいただきます。必...",False,z3qfoyyqez,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/FC先行/2名義中1番手/有効期限内/すり替えなし/下3桁提示可/サイチェン可
+
+*  当日は開場15分前を目安に会場付近にてお集まりいただきます。必...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+r5pra6zrw0,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,8500,"複数名義所持しておりますので、こちらで座席を選んだ後ランダムにチケットをお渡しします。
+
+公演当日は開場20分前(14時40分)に集合予定です。
+当日のお待ち合...",False,r5pra6zrw0,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"複数名義所持しておりますので、こちらで座席を選んだ後ランダムにチケットをお渡しします。
+
+公演当日は開場20分前(14時40分)に集合予定です。
+当日のお待ち合...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+kjl6z4cyyt,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",False,kjl6z4cyyt,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+arti74yyq5,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,18500,"2名義中2番手のチケットです。
+すり替えなし/下3桁提示可
+
+・当日は会場付近に指定した時間と場所に集合していただきます。詳細は連絡ボードにてお伝えします。
+・...",False,arti74yyq5,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手のチケットです。
+すり替えなし/下3桁提示可
+
+・当日は会場付近に指定した時間と場所に集合していただきます。詳細は連絡ボードにてお伝えします。
+・...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+yb5kiuhlw4,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,🌟5名義中3番手🌟下3桁提示すり替えなし,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,23000,"同時入場／すり替えなし／会員番号下3桁提示可／有効期限内／過去エラーなし
+
+⬇️お取引方法について
+プラベルを通してのお取引をお願いしております。専用URLを作...",False,yb5kiuhlw4,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"同時入場／すり替えなし／会員番号下3桁提示可／有効期限内／過去エラーなし
+
+⬇️お取引方法について
+プラベルを通してのお取引をお願いしております。専用URLを作...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+346msan4we,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,4900,複数名義所持の為同時入場後、チケットを回収させていただき一度解散し、こちらが指定する場所に再度お集まりいただきこちらで座席選択後のチケットをランダムでお渡しさせ...,False,346msan4we,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,複数名義所持の為同時入場後、チケットを回収させていただき一度解散し、こちらが指定する場所に再度お集まりいただきこちらで座席選択後のチケットをランダムでお渡しさせ...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+uon3ps5oat,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,入金後24時間以内にログイン情報開示します,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,30000,"当選歴なし 初当選 / 初期当選/ QRごと/ 会員番号下3桁提示可能/ 公演迄有効期限内名義/ 
+コンビニ払い/ 発送物戻り無し/ 着ブロ希望なし/ 他FC含...",False,uon3ps5oat,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"当選歴なし 初当選 / 初期当選/ QRごと/ 会員番号下3桁提示可能/ 公演迄有効期限内名義/ 
+コンビニ払い/ 発送物戻り無し/ 着ブロ希望なし/ 他FC含...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+nlan5noso5,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,⭐️3名義以下の少数ランダム⭐️,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"⭐️少数ランダム⭐️ 上乗せで早渡し可能、メッセージください  FC先行 初期当選 有効期限内 全てPay-easy決済 サイチェン可能 
+
+入場まで座席は不明...",False,nlan5noso5,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️少数ランダム⭐️ 上乗せで早渡し可能、メッセージください  FC先行 初期当選 有効期限内 全てPay-easy決済 サイチェン可能 
+
+入場まで座席は不明...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+gxb9tagyiw,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,当日,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,16000,"･3名義中3番手、1枚のみです。
+･同時入場後1度解散し、当方及び2番手の方が選択後、チケットをお渡し致します。座席選択にお時間をいただく場合がございますが、ご...",False,gxb9tagyiw,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"･3名義中3番手、1枚のみです。
+･同時入場後1度解散し、当方及び2番手の方が選択後、チケットをお渡し致します。座席選択にお時間をいただく場合がございますが、ご...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+gr3dudtebh,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,同行、9名義中6番手、すり替えなし,,,,QR / 同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"9名義中6番手のお渡しになります。
+
+お取引方法はプラベルへの変更も可能ですのでお気軽にご相談ください。
+
+取引慣れていない方も丁寧に説明いたしますのでお気軽に...",False,gr3dudtebh,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"9名義中6番手のお渡しになります。
+
+お取引方法はプラベルへの変更も可能ですのでお気軽にご相談ください。
+
+取引慣れていない方も丁寧に説明いたしますのでお気軽に...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+jxywwlegd0,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,none,前日にログイン情報共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,0,初期当選/重複すり替えなし/2連QR毎/有効期限内/下三桁提示可/同行者登録可/発送物戻り無し/#チケホルあり/前回スタンド名義(東京ドーム2階16列最後列でし...,False,jxywwlegd0,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,True,on_request,,初期当選/重複すり替えなし/2連QR毎/有効期限内/下三桁提示可/同行者登録可/発送物戻り無し/#チケホルあり/前回スタンド名義(東京ドーム2階16列最後列でし...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+v1f354d3wz,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,同時入場,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,5000,"重複当選してしまったので同時入場が条件です。
+QRコードで当日発券の為、当日まで座席は不明です。
+
+※非公開、特別出品に変更してからのお取引お願いしたいので購入...",False,v1f354d3wz,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"重複当選してしまったので同時入場が条件です。
+QRコードで当日発券の為、当日まで座席は不明です。
+
+※非公開、特別出品に変更してからのお取引お願いしたいので購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+oin992q9s6,,hey-say-jump-dome-tour-2026-2027-juliet,2026-12-30,17:00,東京ドーム,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"2連 3名義中2番手のお譲り
+初期当選/郵送物戻りなし/重複すり替えなし/下3桁提示可/同行登録可
+
+・下3桁については、お取引確定後に提示いたします。
+
+・本...",False,oin992q9s6,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2連 3名義中2番手のお譲り
+初期当選/郵送物戻りなし/重複すり替えなし/下3桁提示可/同行登録可
+
+・下3桁については、お取引確定後に提示いたします。
+
+・本...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+rgfa093jfz,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,none,ランダム配布,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11800,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",False,rgfa093jfz,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+juwcqhbvp5,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,番手同行,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"4名義中3番手 2枚連番
+FC先行 / 初期当選 / すり替えなし / 有効期限内 / 下3桁提示可
+
+会場付近で集合し、同時入場をお願いいたします。集合時間や...",False,juwcqhbvp5,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"4名義中3番手 2枚連番
+FC先行 / 初期当選 / すり替えなし / 有効期限内 / 下3桁提示可
+
+会場付近で集合し、同時入場をお願いいたします。集合時間や...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+gg9v3fs104,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",False,gg9v3fs104,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+76fj9knokf,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,none,公演日1日前にQRコード共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,5000,"QRごと / 着ブロ指定/ 下3桁提示不可 / 過去エラーなし / 有効期限内 / 当選歴回答不可 / 同行者登録可
+
+公演1日前になりましたら、ログイン情報を...",False,76fj9knokf,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"QRごと / 着ブロ指定/ 下3桁提示不可 / 過去エラーなし / 有効期限内 / 当選歴回答不可 / 同行者登録可
+
+公演1日前になりましたら、ログイン情報を...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+f5x2c5lw7w,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,paper,female,手渡し,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,16000,"3名義中5番手 すり替えなし 下3桁掲示可
+有効期限内 エラー歴なし
+
+・複数名義所持の為、同時入場後チケットを回収させていただき一度解散し、15時ごろこちらが...",False,f5x2c5lw7w,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中5番手 すり替えなし 下3桁掲示可
+有効期限内 エラー歴なし
+
+・複数名義所持の為、同時入場後チケットを回収させていただき一度解散し、15時ごろこちらが...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+y1w8t37mvz,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"🌟2名義2番手🌟
+初期当選/すり替えなし/下3桁提示可
+
+開場30分前に会場周辺に集合し、同時入場させていただきます。座席確認後こちらが選ばなかった方をお渡...",False,y1w8t37mvz,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"🌟2名義2番手🌟
+初期当選/すり替えなし/下3桁提示可
+
+開場30分前に会場周辺に集合し、同時入場させていただきます。座席確認後こちらが選ばなかった方をお渡...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+9x1lz2zlhx,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,13000,"ファンクラブ先行／コンビニ決剤／3名義中3番手/座席未定／下3桁提示可能／有効期限内名義／初期当選×2 復活当選×1／着ブロ指定なし
+
+以下の詳細全てご理解いた...",False,9x1lz2zlhx,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ファンクラブ先行／コンビニ決剤／3名義中3番手/座席未定／下3桁提示可能／有効期限内名義／初期当選×2 復活当選×1／着ブロ指定なし
+
+以下の詳細全てご理解いた...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+779i9m1h9b,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,同行,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,9000,"少人数ランダム配布
+会場付近で集合し、同時入場をお願いいたします。集合時間や場所の詳細は後日ご連絡いたします。
+入場後にチケットを回収し、開演15分〜30分前ま...",False,779i9m1h9b,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"少人数ランダム配布
+会場付近で集合し、同時入場をお願いいたします。集合時間や場所の詳細は後日ご連絡いたします。
+入場後にチケットを回収し、開演15分〜30分前ま...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+g1p10oqn1r,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,paper,female,手渡し,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,17000,"3名義中5番手 すり替えなし 下3桁掲示可
+有効期限内 エラー歴なし
+
+・複数名義所持の為、同時入場後チケットを回収させていただき一度解散し、15時ごろこちらが...",False,g1p10oqn1r,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中5番手 すり替えなし 下3桁掲示可
+有効期限内 エラー歴なし
+
+・複数名義所持の為、同時入場後チケットを回収させていただき一度解散し、15時ごろこちらが...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+yqk7v4nhry,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,6名義中5番手 同時入場,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,19000,"6名義中5番手/すり替えなし/有効期限内/エラー歴なし/下3桁提示可/全て2連での初期当選のみ
+
+・当日は会場付近に指定した時間.場所に集合していただきます。開...",False,yqk7v4nhry,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"6名義中5番手/すり替えなし/有効期限内/エラー歴なし/下3桁提示可/全て2連での初期当選のみ
+
+・当日は会場付近に指定した時間.場所に集合していただきます。開...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+xxmbqiu2gh,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,6名義中6番手 同時入場,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,14000,"6名義中6番手/すり替えなし/有効期限内/エラー歴なし/下3桁提示可/全て2連での初期当選のみ
+
+・当日は会場付近に指定した時間.場所に集合していただきます。開...",False,xxmbqiu2gh,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"6名義中6番手/すり替えなし/有効期限内/エラー歴なし/下3桁提示可/全て2連での初期当選のみ
+
+・当日は会場付近に指定した時間.場所に集合していただきます。開...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+w0pwgxuwiy,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,指定の時間に指定の場所に集合していただきます,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"2名義中2番手 / 全て初期当選 / すり替えなし / 下3桁提示可能
+
+公演中止の場合のみ各種手数料を差し引いた全額をご返金いたします。
+",False,w0pwgxuwiy,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手 / 全て初期当選 / すり替えなし / 下3桁提示可能
+
+公演中止の場合のみ各種手数料を差し引いた全額をご返金いたします。
+",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+3be3yol6mw,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,paper,female,手渡し,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"4名義中5番手 すり替えなし 下3桁掲示可
+有効期限内 エラー歴なし
+
+・複数名義所持の為、同時入場後チケットを回収させていただき一度解散し、15時ごろこちらが...",False,3be3yol6mw,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"4名義中5番手 すり替えなし 下3桁掲示可
+有効期限内 エラー歴なし
+
+・複数名義所持の為、同時入場後チケットを回収させていただき一度解散し、15時ごろこちらが...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+5od8o8z9d5,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,2名義中2番手,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"2名義中2番手/下3桁提示可/有効期限内/初期当選
+購入希望の場合は、プラベ出品に切り替えますためメッセージをください。
+指定した待ち合わせ場所に、開場1時間前...",False,5od8o8z9d5,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手/下3桁提示可/有効期限内/初期当選
+購入希望の場合は、プラベ出品に切り替えますためメッセージをください。
+指定した待ち合わせ場所に、開場1時間前...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+qwmj711oqc,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,同時入場,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,3333,"重複当選してしまったので同時入場が条件です。
+QRコードで当日発券の為、当日まで座席は不明です。
+
+※非公開、特別出品に変更してからのお取引お願いしたいので購入...",False,qwmj711oqc,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"重複当選してしまったので同時入場が条件です。
+QRコードで当日発券の為、当日まで座席は不明です。
+
+※非公開、特別出品に変更してからのお取引お願いしたいので購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+b10u2qygy1,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,同行,,,,QR / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"入場後即渡し
+入場後15分以内にチケットをランダム(すり替えあり)にお渡しいたします。
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていた...",False,b10u2qygy1,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"入場後即渡し
+入場後15分以内にチケットをランダム(すり替えあり)にお渡しいたします。
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていた...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ui5fxpx5iu,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,none,💛アリーナ/下段確約ランダム💛,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,22000,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",False,ui5fxpx5iu,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+8dtkrwxyi2,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,ランダム配布 同時入場,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,5000,"ランダム配布/エラー歴なし
+
+上乗せで時間指定早渡し可能ですので、コメント・メッセージにてご連絡お願い致します。
+
+・当日は会場付近に指定した時間.場所に集合し...",False,8dtkrwxyi2,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布/エラー歴なし
+
+上乗せで時間指定早渡し可能ですので、コメント・メッセージにてご連絡お願い致します。
+
+・当日は会場付近に指定した時間.場所に集合し...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+o45am212vq,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,25000,"ご覧いただきありがとうございます。FC先行の初期当選で、有効期限内の名義です。重複・すり替えなしで、当方との同行となります。下3桁提示可能です。
+
+集合の詳細は...",False,o45am212vq,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ご覧いただきありがとうございます。FC先行の初期当選で、有効期限内の名義です。重複・すり替えなしで、当方との同行となります。下3桁提示可能です。
+
+集合の詳細は...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+6nytm32ilc,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,同行、ランダム配布,,,,QR / 同行 / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10500,"【ランダム配布/開演15分前までにお渡し予定】
+
+公演日当日、開場時間20分前に会場付近でお待ち合わせになります。詳しいお待ち合わせ場所等は公演日前日までにご連...",False,6nytm32ilc,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【ランダム配布/開演15分前までにお渡し予定】
+
+公演日当日、開場時間20分前に会場付近でお待ち合わせになります。詳しいお待ち合わせ場所等は公演日前日までにご連...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+73qyxjyydu,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,38000,"FC先行 座席未定/初期当選/コンビニ支払い/有効期限内/重複すり替えなし/下3桁提示可/1名義のみ同行募集/本人確認可/同行者登録可/有岡担不可
+
+会場付近に...",False,73qyxjyydu,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行 座席未定/初期当選/コンビニ支払い/有効期限内/重複すり替えなし/下3桁提示可/1名義のみ同行募集/本人確認可/同行者登録可/有岡担不可
+
+会場付近に...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7yg8wusky2,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,14000,"2名義中2番手/初期当選/プラベル移行可/有効期限内名義/すり替えなし/発送物戻りなし/下3桁掲示可
+
+こちら当方(山田担)との連番となります。
+当日は会場付近...",False,7yg8wusky2,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手/初期当選/プラベル移行可/有効期限内名義/すり替えなし/発送物戻りなし/下3桁掲示可
+
+こちら当方(山田担)との連番となります。
+当日は会場付近...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+1nrl60g0f5,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,4名中4番手/下3桁提示可/すり替えなし,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"4名義中4番手/下3桁提示可/すり替えなし
+早くお渡しできる可能性有
+・当日、開場時間前には待ち合わせをし同時入場していただきます。詳しい時間は連絡ボードにて案...",False,1nrl60g0f5,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"4名義中4番手/下3桁提示可/すり替えなし
+早くお渡しできる可能性有
+・当日、開場時間前には待ち合わせをし同時入場していただきます。詳しい時間は連絡ボードにて案...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+yth4g1usgl,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,🌟6名義中6番手🌟,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11000,"初期当選のみ/前回アリーナ名義無し/全て有効期限内諸々不備無し/重複すり替え無し下3桁提示可能
+公演当日、開場時間の20分前迄に集合して同時入場して頂きます。入...",False,yth4g1usgl,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選のみ/前回アリーナ名義無し/全て有効期限内諸々不備無し/重複すり替え無し下3桁提示可能
+公演当日、開場時間の20分前迄に集合して同時入場して頂きます。入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+6k1zirasuy,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,none,6名義中6番手/すり替えなし,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11800,"⭐️プラベルご希望の方はコメントください⭐️
+
+・同時入場後、チケットを一度回収し、こちらが座席選択した後、6番目にチケットをお渡しいたします。
+
+・座席選択の...",False,6k1zirasuy,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️プラベルご希望の方はコメントください⭐️
+
+・同時入場後、チケットを一度回収し、こちらが座席選択した後、6番目にチケットをお渡しいたします。
+
+・座席選択の...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+njnmdnt402,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,4名義中3番手,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,17000,"4名義中3番手 / 2連番でのお渡し / 初期当選のみ / すり替えなし
+
+＊当日15時頃を目安に会場付近で待ち合わせし、同時入場していただきます。
+詳しい場所...",False,njnmdnt402,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"4名義中3番手 / 2連番でのお渡し / 初期当選のみ / すり替えなし
+
+＊当日15時頃を目安に会場付近で待ち合わせし、同時入場していただきます。
+詳しい場所...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+yeao7yz7sd,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-01,17:00,東京ドーム,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,21000,"2連中の1枚/すり替えなし/会員番号下3桁提示可/初期当選/有効期限内/
+
+・開演1時間前頃に集合予定。当日会場付近で集合し同時入場していただきます。
+※集合場...",False,yeao7yz7sd,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2連中の1枚/すり替えなし/会員番号下3桁提示可/初期当選/有効期限内/
+
+・開演1時間前頃に集合予定。当日会場付近で集合し同時入場していただきます。
+※集合場...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+v41u7h3qyd,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",False,v41u7h3qyd,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+zk2uw9z7ym,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,入金後24時間以内にQRコード共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,0,"QR毎 2枚 のお譲り
+初期当選/すり替えなし/有効期限内/発送物戻り無/下3桁提示可/初期当選/
+
+下記条件守れる方のみご購入お願いいたします。
+・公演日前日...",False,zk2uw9z7ym,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,True,on_request,,"QR毎 2枚 のお譲り
+初期当選/すり替えなし/有効期限内/発送物戻り無/下3桁提示可/初期当選/
+
+下記条件守れる方のみご購入お願いいたします。
+・公演日前日...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+jqecxodw71,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,55000,"5名義中2番手/すり替えなし/下3桁提示可能
+・2連を5名義所持しております為、座席選択後に残った4名義からお好きな2連をお選びいただきます。座席のクレームは一...",False,jqecxodw71,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"5名義中2番手/すり替えなし/下3桁提示可能
+・2連を5名義所持しております為、座席選択後に残った4名義からお好きな2連をお選びいただきます。座席のクレームは一...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+eyefgiw0xi,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,11000,"複数名義所持しているためこちらで座席選択後ご購入者様にチケットをお渡し致します。
+
+ランダム配布の為ご購入者様に座席選択権はございません。
+全て当日発券のチケッ...",False,eyefgiw0xi,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"複数名義所持しているためこちらで座席選択後ご購入者様にチケットをお渡し致します。
+
+ランダム配布の為ご購入者様に座席選択権はございません。
+全て当日発券のチケッ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+8j1f4rxrlj,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,ランダム,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,11000,"【条件あり】
+発券後、一度チケットを回収し選ばせていただきます。座席を選ぶのにお時間いただく場合がございます。開演時間までにはチケットお渡し致しますので催促、ク...",False,8j1f4rxrlj,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【条件あり】
+発券後、一度チケットを回収し選ばせていただきます。座席を選ぶのにお時間いただく場合がございます。開演時間までにはチケットお渡し致しますので催促、ク...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+n4znucb7cm,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,公演前日夜までにログイン情報お伝えします,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,29000,"※過去の当選歴はお教えできません。
+・公演前日夜までにログイン情報をお伝えしますので、ご自身でログインの上ご入場下さい。
+・同行者登録はご自身でお願いします。...",False,n4znucb7cm,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"※過去の当選歴はお教えできません。
+・公演前日夜までにログイン情報をお伝えしますので、ご自身でログインの上ご入場下さい。
+・同行者登録はご自身でお願いします。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+rzns4blkcx,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,QR / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"入場後即渡し
+入場後15分以内にチケットをランダム(すり替えあり)にお渡しいたします。
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていた...",False,rzns4blkcx,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"入場後即渡し
+入場後15分以内にチケットをランダム(すり替えあり)にお渡しいたします。
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていた...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+5j88rimdlt,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11500,"複数名義所持しているためこちらで座席選択後ご購入者様にチケットをお渡し致します。
+
+ランダム配布の為ご購入者様に座席選択権はございません。
+全て当日発券のチケッ...",False,5j88rimdlt,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"複数名義所持しているためこちらで座席選択後ご購入者様にチケットをお渡し致します。
+
+ランダム配布の為ご購入者様に座席選択権はございません。
+全て当日発券のチケッ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+342lur0x92,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,30000,"同行/2連中1枚 / すり替えなし/本確対応可/初期当選/下3桁提示可/着ブロ指定なし/やまたか担
+⚠️プラベルでのお取引になります⚠️
+
+・取引成立後、URL...",False,342lur0x92,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"同行/2連中1枚 / すり替えなし/本確対応可/初期当選/下3桁提示可/着ブロ指定なし/やまたか担
+⚠️プラベルでのお取引になります⚠️
+
+・取引成立後、URL...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+2g7jvz2rno,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,公演日前日までにQRコード共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,34000,"ファンクラブ先行/座席未定/QRごとのお譲り/重複なし/着ブロ希望なし/初期当選/有効期限内名義/下3桁提示可能
+
+公演前日にQRコード表示に必要なログイン情報...",False,2g7jvz2rno,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ファンクラブ先行/座席未定/QRごとのお譲り/重複なし/着ブロ希望なし/初期当選/有効期限内名義/下3桁提示可能
+
+公演前日にQRコード表示に必要なログイン情報...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+3syx0fuoud,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,【アリーナ、下段スタンドをお渡しします】 ファンクラブ先行当選 全て初期当選※有効期限内名義。復活当選、制作開放席、一般などは含みません。※Pay-easyでの支払い(クレカ払いなし),,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,28000,"【掲載内容を必ずご確認下さい。】
+重複当選のため、同時入場後にこちらが選択したチケットをお渡しします。必ずアリーナまたは下段スタンド表記31列以内（着席ブロック...",False,3syx0fuoud,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【掲載内容を必ずご確認下さい。】
+重複当選のため、同時入場後にこちらが選択したチケットをお渡しします。必ずアリーナまたは下段スタンド表記31列以内（着席ブロック...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+iqs3qcyk4c,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,none,同行、ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"FC先行 座席未定 初期当選 有効期限内 ランダム配布
+エラーや発送物戻りなどの過去なし
+【下記注意事項全て確認の上、ご購入をお願いいたします。】
+・重複当選の...",False,iqs3qcyk4c,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行 座席未定 初期当選 有効期限内 ランダム配布
+エラーや発送物戻りなどの過去なし
+【下記注意事項全て確認の上、ご購入をお願いいたします。】
+・重複当選の...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+v55b2hoo9b,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"5名義中4番手/すり替えなし/下3桁提示可能
+・2連を5名義所持しております為、座席選択後に残った2名義の中から2連をお選びいただきます。座席のクレームは一切お...",False,v55b2hoo9b,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"5名義中4番手/すり替えなし/下3桁提示可能
+・2連を5名義所持しております為、座席選択後に残った2名義の中から2連をお選びいただきます。座席のクレームは一切お...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+qqk2z4bw56,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,4000,"・複数名義所持しております。ランダムにてお渡しいたします。名義に関することは一切お伝え出来かねます。
+全てPay-easy、コンビニ支払い
+・当日は開場時間前(...",False,qqk2z4bw56,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"・複数名義所持しております。ランダムにてお渡しいたします。名義に関することは一切お伝え出来かねます。
+全てPay-easy、コンビニ支払い
+・当日は開場時間前(...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7o1rax2cct,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,none,同時入場のうえランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,5800,公演日当日は開場20分前を目安に会場付近で待ち合わせし、同時入場していただきます。遅れた場合は先に入場しますが、必ず受取評価をしていただきます。また、スーツケー...,False,7o1rax2cct,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,公演日当日は開場20分前を目安に会場付近で待ち合わせし、同時入場していただきます。遅れた場合は先に入場しますが、必ず受取評価をしていただきます。また、スーツケー...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+id64r5b2dz,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,25000,"当方（髙木担）との重複なし同行
+初期当選、有効期限内、重複・すり替えなし
+・着ブロ指定なし、会員番号下3桁提示可
+・会場付近で待ち合わせ、同時入場後にチケットを...",False,id64r5b2dz,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"当方（髙木担）との重複なし同行
+初期当選、有効期限内、重複・すり替えなし
+・着ブロ指定なし、会員番号下3桁提示可
+・会場付近で待ち合わせ、同時入場後にチケットを...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+gemdnm9ehk,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"3名義中3番手／すり替えなし/価格交渉⭕️即購入⭕️/下3桁提示可/有効期限内/着ブロ、復活当選、制作開放なし
+
+・3名義中3番手すり替えなしでお渡しします。入...",False,gemdnm9ehk,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中3番手／すり替えなし/価格交渉⭕️即購入⭕️/下3桁提示可/有効期限内/着ブロ、復活当選、制作開放なし
+
+・3名義中3番手すり替えなしでお渡しします。入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+b6q5mx5n2i,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,ランダム配布 同時入場,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,6000,"ランダム配布/エラー歴なし
+
+上乗せで時間指定早渡し可能ですので、コメント・メッセージにてご連絡お願い致します。
+
+・当日は会場付近に指定した時間.場所に集合し...",False,b6q5mx5n2i,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布/エラー歴なし
+
+上乗せで時間指定早渡し可能ですので、コメント・メッセージにてご連絡お願い致します。
+
+・当日は会場付近に指定した時間.場所に集合し...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+p74bzwwp8m,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,14999,"三名義中三番手
+
+すり替えなし/復活あり/サイチェン不可
+
+指定の時間に集合していただき、同時入場。その際に同行者登録をお願いする可能性があります。
+
+こちらが...",False,p74bzwwp8m,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"三名義中三番手
+
+すり替えなし/復活あり/サイチェン不可
+
+指定の時間に集合していただき、同時入場。その際に同行者登録をお願いする可能性があります。
+
+こちらが...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u672a\u5b9a""}",2026-12
+8zllr0ab4z,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11500,"複数名義所持しているためこちらで座席選択後ご購入者様にチケットをお渡し致します。
+
+ランダム配布の為ご購入者様に座席選択権はございません。
+全て当日発券のチケッ...",False,8zllr0ab4z,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"複数名義所持しているためこちらで座席選択後ご購入者様にチケットをお渡し致します。
+
+ランダム配布の為ご購入者様に座席選択権はございません。
+全て当日発券のチケッ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+alplpak7m4,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-10,17:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"5名義中3番手/すり替えなし/下3桁提示可能
+・2連を5名義所持しております為、座席選択後に残った3名義からお好きな2連をお選びいただきます。座席のクレームは一...",False,alplpak7m4,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"5名義中3番手/すり替えなし/下3桁提示可能
+・2連を5名義所持しております為、座席選択後に残った3名義からお好きな2連をお選びいただきます。座席のクレームは一...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+0ltulrn5um,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,ランダム配布  同時入場,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,6000,"ランダム配布/エラー歴なし
+
+上乗せで時間指定早渡し可能ですので、コメント・メッセージにてご連絡お願い致します。
+
+・当日は会場付近に指定した時間.場所に集合し...",False,0ltulrn5um,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布/エラー歴なし
+
+上乗せで時間指定早渡し可能ですので、コメント・メッセージにてご連絡お願い致します。
+
+・当日は会場付近に指定した時間.場所に集合し...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+e9xmetqpsl,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,QR / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"入場後即渡し
+入場後15分以内にチケットをランダム(すり替えあり)にお渡しいたします。
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていた...",False,e9xmetqpsl,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"入場後即渡し
+入場後15分以内にチケットをランダム(すり替えあり)にお渡しいたします。
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていた...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7rxxhlqbjd,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"6名義中5番手/すり替えなし/下3桁提示可能
+・2連を6名義所持しております為、座席選択後に残った2名義からお好きな2連をお選びいただきます。座席のクレームは一...",False,7rxxhlqbjd,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"6名義中5番手/すり替えなし/下3桁提示可能
+・2連を6名義所持しております為、座席選択後に残った2名義からお好きな2連をお選びいただきます。座席のクレームは一...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+y1mz66xnv9,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,QR / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,18000,"2名義中2番手のお譲りになります。
+初期当選/すり替えなし/下3桁提示可/有効期限内/該当名義/
+
+・当日は当方が指定するお時間に集合していただき、同時入場して...",False,y1mz66xnv9,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手のお譲りになります。
+初期当選/すり替えなし/下3桁提示可/有効期限内/該当名義/
+
+・当日は当方が指定するお時間に集合していただき、同時入場して...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+gz127us6ix,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,none,💛アリーナ/下段確約ランダム💛,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,22000,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",False,gz127us6ix,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️プラベルご希望の方はコメントください⭐️
+
+・複数名義所持している為、同時入場後、チケットを一度回収し再度集合のうえチケットをお渡しいたします。
+
+・座席選...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+e5amxf4gpd,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"プラベル希望の方はお申し付けください。
+2名義中2番手/初期当選/有効期限内/クレカ決済なし
+
+会場付近は電波が悪い可能性がございますので購入後に電話番号のご提...",False,e5amxf4gpd,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"プラベル希望の方はお申し付けください。
+2名義中2番手/初期当選/有効期限内/クレカ決済なし
+
+会場付近は電波が悪い可能性がございますので購入後に電話番号のご提...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+73dng8a6i2,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"6名義中4番手/すり替えなし/下3桁提示可能
+・2連を6名義所持しております為、座席選択後に残った3名義からお好きな2連をお選びいただきます。座席のクレームは一...",False,73dng8a6i2,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"6名義中4番手/すり替えなし/下3桁提示可能
+・2連を6名義所持しております為、座席選択後に残った3名義からお好きな2連をお選びいただきます。座席のクレームは一...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+nlas7vce4x,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,30000,"6名義中3番手/すり替えなし/下3桁提示可能
+・2連を6名義所持しております為、座席選択後に残った4名義からお好きな2連をお選びいただきます。座席のクレームは一...",False,nlas7vce4x,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"6名義中3番手/すり替えなし/下3桁提示可能
+・2連を6名義所持しております為、座席選択後に残った4名義からお好きな2連をお選びいただきます。座席のクレームは一...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+yb1kkd5z6h,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,27000,"3名義中2番手／すり替えなし／下3桁提示可
+公演当日、開場15分前に指定する場所にて集合をお願い致します。詳しい場所は当日お伝え致します。
+
+当日購入者様の端末...",False,yb1kkd5z6h,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中2番手／すり替えなし／下3桁提示可
+公演当日、開場15分前に指定する場所にて集合をお願い致します。詳しい場所は当日お伝え致します。
+
+当日購入者様の端末...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+bdl6y5q4w4,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,60000,"6名義中2番手/すり替えなし/下3桁提示可能
+・2連を6名義所持しております為、座席選択後に残った5名義からお好きな2連をお選びいただきます。座席のクレームは一...",False,bdl6y5q4w4,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"6名義中2番手/すり替えなし/下3桁提示可能
+・2連を6名義所持しております為、座席選択後に残った5名義からお好きな2連をお選びいただきます。座席のクレームは一...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+hkls0n72v6,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,🌟5名義中2番手🌟下3桁提示すり替えなし,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,33000,"同時入場／すり替えなし／会員番号下3桁提示可／有効期限内／過去エラーなし
+
+⬇️お取引方法について
+プラベルを通してのお取引をお願いしております。専用URLを作...",False,hkls0n72v6,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"同時入場／すり替えなし／会員番号下3桁提示可／有効期限内／過去エラーなし
+
+⬇️お取引方法について
+プラベルを通してのお取引をお願いしております。専用URLを作...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+8aenw71ssi,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,none,🌟5名義中3番手🌟すり替えなし下3桁提示,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"同時入場／すり替えなし／会員番号下3桁提示可／有効期限内／過去エラーなし
+
+⬇️お取引方法について
+プラベルを通してのお取引をお願いしております。専用URLを作...",False,8aenw71ssi,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"同時入場／すり替えなし／会員番号下3桁提示可／有効期限内／過去エラーなし
+
+⬇️お取引方法について
+プラベルを通してのお取引をお願いしております。専用URLを作...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+st9qovdq5l,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",False,st9qovdq5l,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+grq6jgyx1t,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,ランダム,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,11000,"【条件あり】
+発券後、一度チケットを回収し選ばせていただきます。座席を選ぶのにお時間いただく場合がございます。開演時間までにはチケットお渡し致しますので催促、ク...",False,grq6jgyx1t,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【条件あり】
+発券後、一度チケットを回収し選ばせていただきます。座席を選ぶのにお時間いただく場合がございます。開演時間までにはチケットお渡し致しますので催促、ク...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+jhs3ifty6c,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,番手 / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,17000,"2名義中2番手/すり替えなし(会員番号の下3桁提示可能)/変更ボタンあり/初期当選/着ブロなし/有効期限内/コンビニ決済
+
+公演当日は16:00に会場付近にて待...",False,jhs3ifty6c,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手/すり替えなし(会員番号の下3桁提示可能)/変更ボタンあり/初期当選/着ブロなし/有効期限内/コンビニ決済
+
+公演当日は16:00に会場付近にて待...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""2\u540d\u7fa9\u4e2d2\u756a\u624b""}",2026-12
+io29o6k2u7,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,11500,"複数名義所持しているためこちらで座席選択後ご購入者様にチケットをお渡し致します。
+
+ランダム配布の為ご購入者様に座席選択権はございません。
+全て当日発券のチケッ...",False,io29o6k2u7,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"複数名義所持しているためこちらで座席選択後ご購入者様にチケットをお渡し致します。
+
+ランダム配布の為ご購入者様に座席選択権はございません。
+全て当日発券のチケッ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+ca6t6tf965,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"6名義中6番手/すり替えなし/下3桁提示可能
+・2連を6名義所持しております為、座席選択後に残った2連をお渡しいたします。座席のクレームは一切お受け致しません。...",False,ca6t6tf965,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"6名義中6番手/すり替えなし/下3桁提示可能
+・2連を6名義所持しております為、座席選択後に残った2連をお渡しいたします。座席のクレームは一切お受け致しません。...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+f5e6yo6kjl,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,26000,"FC先行 / 初期当選 / すり替えなし/3名義中2番手
+有効期限内 / 過去エラーなし / 下3桁提示可能
+ゲート開示後に連絡 / 入場後30分以内にお渡し...",False,f5e6yo6kjl,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行 / 初期当選 / すり替えなし/3名義中2番手
+有効期限内 / 過去エラーなし / 下3桁提示可能
+ゲート開示後に連絡 / 入場後30分以内にお渡し...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5f53\u65e5\u307e\u3067\u672a\u5b9a""}",2026-12
+ei4wsoduih,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,21000,"3名義中3番手／すり替えなし／下3桁提示可
+
+公演当日、開場15分前に指定する場所にて集合をお願い致します。詳しい場所は当日お伝え致します。
+
+当日購入者様の端...",False,ei4wsoduih,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"3名義中3番手／すり替えなし／下3桁提示可
+
+公演当日、開場15分前に指定する場所にて集合をお願い致します。詳しい場所は当日お伝え致します。
+
+当日購入者様の端...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+3axh4y0upi,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,5300,複数名義所持の為同時入場後、チケットを回収させていただき一度解散し、こちらが指定する場所に再度お集まりいただきこちらで座席選択後のチケットをランダムでお渡しさせ...,False,3axh4y0upi,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,複数名義所持の為同時入場後、チケットを回収させていただき一度解散し、こちらが指定する場所に再度お集まりいただきこちらで座席選択後のチケットをランダムでお渡しさせ...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+gjkgala9m2,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-11,17:00,京セラドーム大阪,electronic,female,少人数ランダム,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,6000,"⭐️ランダム配布
+複数名義所持の為同時入場後、チケットを回収させていただき一度解散し、開演10分迄にこちらが指定する場所に再度お集まりいただきランダムでチケット...",False,gjkgala9m2,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️ランダム配布
+複数名義所持の為同時入場後、チケットを回収させていただき一度解散し、開演10分迄にこちらが指定する場所に再度お集まりいただきランダムでチケット...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+onujkved40,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,20000,"4名義中3番手／すり替えなし/価格交渉⭕️即購入⭕️/下3桁提示可/有効期限内/着ブロ、復活当選、制作開放なし
+
+・4名義中3番手すり替えなしでお渡しします。入...",False,onujkved40,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"4名義中3番手／すり替えなし/価格交渉⭕️即購入⭕️/下3桁提示可/有効期限内/着ブロ、復活当選、制作開放なし
+
+・4名義中3番手すり替えなしでお渡しします。入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+6q6ag2qvke,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,none,同時入場、少人数ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"FC先行、座席未定、少人数ランダム配布
+
+公演当日は開演2時間15分前に別途ご連絡致します場所に待ち合わせ頂き、同時入場して頂きます。
+
+・同時入場後、一度チケ...",False,6q6ag2qvke,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行、座席未定、少人数ランダム配布
+
+公演当日は開演2時間15分前に別途ご連絡致します場所に待ち合わせ頂き、同時入場して頂きます。
+
+・同時入場後、一度チケ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+dmkxm1wjp0,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,10000,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",False,dmkxm1wjp0,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布【開場15分前集合・開演時間までにお渡し】入場時ランダムエラー返金します
+
+⭐️ 同時入場後、全てのチケットを回収し一旦解散させていただきます。購入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7lzry71pfl,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,🌟7名義中4番手🌟すり替えなし下3桁提示,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,23000,"同時入場／すり替えなし／会員番号下3桁提示可／有効期限内／過去エラーなし
+
+⬇️お取引方法について
+プラベルを通してのお取引をお願いしております。専用URLを作...",False,7lzry71pfl,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"同時入場／すり替えなし／会員番号下3桁提示可／有効期限内／過去エラーなし
+
+⬇️お取引方法について
+プラベルを通してのお取引をお願いしております。専用URLを作...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+8h969g54pd,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,5400,複数名義所持の為同時入場後、チケットを回収させていただき一度解散し、こちらが指定する場所に再度お集まりいただきこちらで座席選択後のチケットをランダムでお渡しさせ...,False,8h969g54pd,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,複数名義所持の為同時入場後、チケットを回収させていただき一度解散し、こちらが指定する場所に再度お集まりいただきこちらで座席選択後のチケットをランダムでお渡しさせ...,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+fi3bv9elvh,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行,,,,ランダム / 番手 / 同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,3500,"⭐️ランダム配布⭐️
+複数名義所持の為同時入場後、チケットを回収させていただき一度解散し、こちらが指定する場所に再度お集まりいただきこちらで座席選択後のチケット...",False,fi3bv9elvh,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️ランダム配布⭐️
+複数名義所持の為同時入場後、チケットを回収させていただき一度解散し、こちらが指定する場所に再度お集まりいただきこちらで座席選択後のチケット...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+x8e7msmdco,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,公演前日にログイン情報のお渡し,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,45000,公演中止以外のキャンセル（ランエラ等）は受け付けておりません。,False,x8e7msmdco,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,公演中止以外のキャンセル（ランエラ等）は受け付けておりません。,event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+kyqblp8j2m,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,公演日7日前までにQRコード共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,32000,"・ファンクラブ初期先行当選（復活当選や制作開放当選分ではありません）
+・QRごとお譲り致します（条件なし）
+・ご入金後、速やかに下3桁提示致します（すり替えなし...",False,kyqblp8j2m,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"・ファンクラブ初期先行当選（復活当選や制作開放当選分ではありません）
+・QRごとお譲り致します（条件なし）
+・ご入金後、速やかに下3桁提示致します（すり替えなし...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+k34h11rszn,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,25000,"初期当選/4名義中3番手/すり替えなし/下3桁提示可/有効期限内
+
+プラベル移行も可能
+バラ売り希望の方コメントください。
+
+・4名義中3番手のお譲りになります...",False,k34h11rszn,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/4名義中3番手/すり替えなし/下3桁提示可/有効期限内
+
+プラベル移行も可能
+バラ売り希望の方コメントください。
+
+・4名義中3番手のお譲りになります...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+vdwkjgiqrq,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"4名義中4番手／すり替えなし/価格交渉⭕️即購入⭕️/下3桁提示可/有効期限内/着ブロ、復活当選、制作開放なし
+
+・4名義中4番手すり替えなしでお渡しします。入...",False,vdwkjgiqrq,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"4名義中4番手／すり替えなし/価格交渉⭕️即購入⭕️/下3桁提示可/有効期限内/着ブロ、復活当選、制作開放なし
+
+・4名義中4番手すり替えなしでお渡しします。入...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+r23tfk82p6,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,公演日7日前までにQRコード共有,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,50000,"ご購入前に必ずDMお願いします。
+QR毎/初期当選/有効期限内/発送物戻り無/ランエラ無/同行者登録可
+
+前回座席
+⭐️Ssay着ブロ
+
+入場後は速やかにログア...",False,r23tfk82p6,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ご購入前に必ずDMお願いします。
+QR毎/初期当選/有効期限内/発送物戻り無/ランエラ無/同行者登録可
+
+前回座席
+⭐️Ssay着ブロ
+
+入場後は速やかにログア...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+vfw9j396zj,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,none,ランダム,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,11800,"初期当選/ランダム/座席未定
+
+・公演当日、開場時間の30分前(前後する場合あり)にこちらが指定した場所に集まっていただきます。大幅に遅刻される場合は、先に入場...",False,vfw9j396zj,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/ランダム/座席未定
+
+・公演当日、開場時間の30分前(前後する場合あり)にこちらが指定した場所に集まっていただきます。大幅に遅刻される場合は、先に入場...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+m1xke2dzqg,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,当日手渡し,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"⭐️少数ランダム⭐️   FC先行  有効期限内 
+
+入場まで座席は不明のため、当日のクレーム等はご遠慮ください。クレーム返金対応は致しかねます。入場後、一旦チ...",False,m1xke2dzqg,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"⭐️少数ランダム⭐️   FC先行  有効期限内 
+
+入場まで座席は不明のため、当日のクレーム等はご遠慮ください。クレーム返金対応は致しかねます。入場後、一旦チ...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+qvb7umscgp,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行,,,,同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,22000,"2名義中2番手／すり替えなし／下3桁提示可
+
+公演当日、開場15分前に指定する場所にて集合をお願い致します。詳しい場所は当日お伝え致します。
+
+当日購入者様の端...",False,qvb7umscgp,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"2名義中2番手／すり替えなし／下3桁提示可
+
+公演当日、開場15分前に指定する場所にて集合をお願い致します。詳しい場所は当日お伝え致します。
+
+当日購入者様の端...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+h4svgrvupm,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行,,,,同行,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,20000,"初期当選/4名義中4番手/すり替えなし/下3桁提示可/有効期限内
+
+・4名義中4番手のお譲りになります。
+・入場時のみ同行者様と分かれて入場して頂く場合もござい...",False,h4svgrvupm,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"初期当選/4名義中4番手/すり替えなし/下3桁提示可/有効期限内
+
+・4名義中4番手のお譲りになります。
+・入場時のみ同行者様と分かれて入場して頂く場合もござい...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+e5kfpyvab2,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行,,,,番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,14000,"【4名義中4番手】⭐️プライベート出品またはプラベルに変更しますので、購入前にコメントお願いいたします。
+
+4名義中4番手／下3桁提示可能／すり替えなし
+
+・お...",False,e5kfpyvab2,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【4名義中4番手】⭐️プライベート出品またはプラベルに変更しますので、購入前にコメントお願いいたします。
+
+4名義中4番手／下3桁提示可能／すり替えなし
+
+・お...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+umhyrph0ee,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,male,公演日前日までにログイン情報をお渡し,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,40000,"QR毎でのお譲りです。
+
+座席未定／着席ブロックなし
+重複・すり替えなし
+会員有効期限内
+会員番号下3桁提示可能
+
+ログイン情報は公演日前日までにお伝えいたしま...",False,umhyrph0ee,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"QR毎でのお譲りです。
+
+座席未定／着席ブロックなし
+重複・すり替えなし
+会員有効期限内
+会員番号下3桁提示可能
+
+ログイン情報は公演日前日までにお伝えいたしま...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+nbk93kyeha,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,ランダム配布  同時入場,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,6000,"ランダム配布/エラー歴なし
+
+上乗せで時間指定早渡し可能ですので、コメント・メッセージにてご連絡お願い致します。
+
+・当日は会場付近に指定した時間.場所に集合し...",False,nbk93kyeha,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"ランダム配布/エラー歴なし
+
+上乗せで時間指定早渡し可能ですので、コメント・メッセージにてご連絡お願い致します。
+
+・当日は会場付近に指定した時間.場所に集合し...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+oktdcrfg8b,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行、ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,12000,"FC先行 座席未定 初期当選 有効期限内 ランダム
+【下記注意事項全て確認の上、ご購入をお願いいたします。】
+・重複当選のため、同時入場後チケットを回収し、こち...",False,oktdcrfg8b,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行 座席未定 初期当選 有効期限内 ランダム
+【下記注意事項全て確認の上、ご購入をお願いいたします。】
+・重複当選のため、同時入場後チケットを回収し、こち...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+93zfz8yl2w,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,公演前日にログイン情報お伝え致します,,,,QR,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,30000,"QR毎/初期当選/有効期限内名義/着ブロ指定無し
+公演前日に必要な情報等を連絡ボードにてお知らせ致します。
+公演当日入場後は速やかにログアウトして頂き、必ず開演...",False,93zfz8yl2w,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"QR毎/初期当選/有効期限内名義/着ブロ指定無し
+公演前日に必要な情報等を連絡ボードにてお知らせ致します。
+公演当日入場後は速やかにログアウトして頂き、必ず開演...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+7dhgvhcghx,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行、9名義中８番手,,,,QR / 同行 / 番手,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,17000,"9名義中8番手のお渡しになります。
+お取引方法はプラベルへの変更も可能ですのでお気軽にご相談ください。
+取引慣れていない方も丁寧に説明いたしますのでお気軽にお声...",False,7dhgvhcghx,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"9名義中8番手のお渡しになります。
+お取引方法はプラベルへの変更も可能ですのでお気軽にご相談ください。
+取引慣れていない方も丁寧に説明いたしますのでお気軽にお声...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+hn3k4malg2,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,ランダム,,,,,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,8000,"【条件あり】
+発券後、一度チケットを回収し選ばせていただきます。座席を選ぶのにお時間いただく場合がございます。開演時間までにはチケットお渡し致しますので催促、ク...",False,hn3k4malg2,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"【条件あり】
+発券後、一度チケットを回収し選ばせていただきます。座席を選ぶのにお時間いただく場合がございます。開演時間までにはチケットお渡し致しますので催促、ク...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+kq1796hl7p,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行,,,,QR / ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,2,15000,"入場後即渡し
+入場後15分以内にチケットをランダム(すり替えあり)にお渡しいたします。
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていた...",False,kq1796hl7p,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"入場後即渡し
+入場後15分以内にチケットをランダム(すり替えあり)にお渡しいたします。
+購入者様は座席をお選びいただけません。
+発券後速やかにログアウトしていた...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12
+70vrbo673k,,hey-say-jump-dome-tour-2026-2027-juliet,2027-01-12,16:00,京セラドーム大阪,electronic,female,同行、ランダム配布,,,,ランダム,2026-12-01 01:02:46,scrape_observed,2026-12-01 01:02:46,,,listing,1,12000,"FC先行 座席未定 初期当選 有効期限内 少人数ランダム
+【下記注意事項全て確認の上、ご購入をお願いいたします。】
+・重複当選のため、同時入場後チケットを回収し...",False,70vrbo673k,2026-12-01 01:02:46,active,2026-12-01 01:02:46,,event_api,,event_api,,"FC先行 座席未定 初期当選 有効期限内 少人数ランダム
+【下記注意事項全て確認の上、ご購入をお願いいたします。】
+・重複当選のため、同時入場後チケットを回収し...",event_api_preview,,False,,HTP1K88DtYMpVTaRrAcj,,2026-12

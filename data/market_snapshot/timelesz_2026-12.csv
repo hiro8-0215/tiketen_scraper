@@ -1,2 +1,11 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2026-12,onechan-no-midorikun-eve-stage-greeting,2026-12-04,19:40,大阪ステーションシティシネマ,1,1,1,1,1,0,0,8000.0,8000,8000,0,0,8000.0,8000,8000
+2026-12,endless-shock-memories-continue,2026-12-18,18:00,仙台銀行ホール イズミティ21 大ホール,1,1,1,1,1,0,0,25000.0,25000,25000,0,0,25000.0,25000,25000
+2026-12,endless-shock-memories-continue,2026-12-27,18:00,サントミューゼ（上田市交流文化芸術センター） 大ホール,2,2,2,2,2,0,0,35000.0,30000,40000,0,0,35000.0,30000,40000
+2026-12,endless-shock-memories-continue,2027-01-08,15:00,梅田芸術劇場メインホール,1,1,1,1,1,0,0,70000.0,70000,70000,0,0,70000.0,70000,70000
+2026-12,endless-shock-memories-continue,2027-01-10,13:00,梅田芸術劇場メインホール,1,1,1,2,1,0,0,52000.0,52000,52000,0,0,52000.0,52000,52000
+2026-12,onechan-no-midorikun-eve-stage-greeting,2026-12-03,18:25,ユナイテッド・シネマ豊洲,1,1,1,2,1,0,0,15000.0,15000,15000,0,0,15000.0,15000,15000
+2026-12,onechan-no-midorikun-eve-stage-greeting,2026-12-04,16:25,大阪ステーションシティシネマ,9,9,9,12,9,0,0,19944.444444444445,6000,75000,0,0,19944.444444444445,6000,75000
+2026-12,onechan-no-midorikun-eve-stage-greeting,2026-12-04,19:40,大阪ステーションシティシネマ,14,13,13,17,14,1,0,18538.46153846154,4500,40000,0,0,17785.714285714286,4500,40000
+2026-12,onechan-no-midorikun-eve-stage-greeting,2026-12-05,08:50,MOVIX八尾,7,7,7,12,7,0,0,11071.42857142857,7500,14000,0,0,11071.42857142857,7500,14000
+2026-12,onechan-no-midorikun-eve-stage-greeting,2026-12-05,15:05,丸の内ピカデリー,2,2,2,2,2,0,0,66500.0,23000,110000,0,0,66500.0,23000,110000
+2026-12,onechan-no-midorikun-eve-stage-greeting,2026-12-05,18:25,丸の内ピカデリー,8,8,8,10,8,0,0,14125.0,8000,22000,0,0,14125.0,8000,22000
