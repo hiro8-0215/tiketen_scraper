@@ -1,7 +1,7 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
 2026-12,snowman-dome-tour-2026-2027-all-suite,2026-12-04,17:00,みずほPayPayドーム福岡,66,55,55,90,59,2,0,36732.981132075474,18000,75000,3,4,37646.0625,18000,75000
 2026-12,snowman-dome-tour-2026-2027-all-suite,2026-12-05,17:00,みずほPayPayドーム福岡,30,21,21,30,25,2,0,53080.0,100,80000,2,3,50262.06896551724,100,80000
-2026-12,snowman-dome-tour-2026-2027-all-suite,2026-12-06,16:00,みずほPayPayドーム福岡,76,64,64,94,71,3,0,47647.703125,100,90000,1,4,47058.56578947369,100,100000
+2026-12,snowman-dome-tour-2026-2027-all-suite,2026-12-06,16:00,みずほPayPayドーム福岡,77,65,65,96,72,3,0,47930.04615384615,100,90000,1,4,47304.55844155844,100,100000
 2026-12,snowman-dome-tour-2026-2027-all-suite,2026-12-23,17:00,東京ドーム,71,63,63,90,65,2,0,64721.311475409835,27000,120000,3,3,63224.637681159424,27000,120000
 2026-12,snowman-dome-tour-2026-2027-all-suite,2026-12-24,17:00,東京ドーム,118,114,114,181,115,0,0,64808.71681415929,30000,200000,3,0,64413.54700854701,30000,200000
 2026-12,snowman-dome-tour-2026-2027-all-suite,2026-12-25,17:00,東京ドーム,96,94,94,135,96,1,0,71811.79569892473,29999,200000,0,0,71715.75789473685,29999,200000
