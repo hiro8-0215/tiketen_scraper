@@ -1,7 +1,7 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
 2026-12,bokunodoragon-gohan-tabenai,2026-12-02,13:00,サンケイホールブリーゼ,8,0,0,0,4,0,3,0.0,0,0,4,0,7062.5,2000,25000
-2026-12,bokunodoragon-gohan-tabenai,2026-12-02,18:00,サンケイホールブリーゼ,34,9,9,9,24,13,0,5633.333333333333,100,18000,7,3,6235.294117647059,100,19000
-2026-12,bokunodoragon-gohan-tabenai,2026-12-03,18:00,サンケイホールブリーゼ,20,9,9,12,17,8,0,9277.777777777777,2000,19500,2,1,11775.0,2000,30000
+2026-12,bokunodoragon-gohan-tabenai,2026-12-02,18:00,サンケイホールブリーゼ,34,0,0,0,24,22,0,0.0,0,0,7,3,6235.294117647059,100,19000
+2026-12,bokunodoragon-gohan-tabenai,2026-12-03,18:00,サンケイホールブリーゼ,20,8,8,11,17,9,0,9312.5,2000,19500,2,1,11650.0,2000,30000
 2026-12,bokunodoragon-gohan-tabenai,2026-12-04,18:00,サンケイホールブリーゼ,31,15,15,18,30,15,0,8166.666666666667,2500,15000,0,1,8193.548387096775,2500,15000
 2026-12,bokunodoragon-gohan-tabenai,2026-12-05,12:00,サンケイホールブリーゼ,39,18,18,23,37,19,0,7861.111111111111,1500,24000,0,2,7705.128205128205,1500,24000
 2026-12,bokunodoragon-gohan-tabenai,2026-12-05,17:00,サンケイホールブリーゼ,70,30,30,37,65,35,0,7626.666666666667,1500,19000,2,3,7465.714285714285,1500,19000
