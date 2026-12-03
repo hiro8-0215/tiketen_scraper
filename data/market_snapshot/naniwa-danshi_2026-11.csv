@@ -1,5 +1,5 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2026-11,asia-artist-awards-2026-kaohsiung,2026-12-05,17:00,高雄国家体育場（台湾・高雄市）,6,1,1,2,1,0,40,29500.0,29500,29500,2,3,42416.666666666664,20000,80000
+2026-11,asia-artist-awards-2026-kaohsiung,2026-12-05,17:00,高雄国家体育場（台湾・高雄市）,6,1,1,2,1,0,40,29000.0,29000,29000,2,3,42333.333333333336,20000,80000
 2026-11,asia-artist-awards-2026-kaohsiung,2026-12-06,17:00,高雄国家体育場（台湾・高雄市）,2,0,0,0,0,0,0,0.0,0,0,1,1,48500.0,37000,60000
 2026-11,jinsei-wo-kaeta-conte-preview,2026-12-03,18:30,,0,0,0,0,0,0,5,0.0,0,0,0,0,0.0,0,0
 2026-11,jo-no-nichijo-2,2027-01-24,17:00,東京グローブ座,31,0,0,0,29,27,82,0.0,0,0,1,1,73245.16129032258,15600,102000
