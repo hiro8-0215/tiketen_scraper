@@ -1,6 +1,6 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2026-12,acchikocchi-ae-kanshasai,2027-01-28,14:00,大阪国際会議場グランキューブ大阪 メインホール,13,10,10,12,13,3,14,121199.9,82000,200000,0,0,122461.46153846153,82000,200000
+2026-12,acchikocchi-ae-kanshasai,2027-01-28,14:00,大阪国際会議場グランキューブ大阪 メインホール,12,10,10,12,12,2,15,121199.9,82000,200000,0,0,121833.25,82000,200000
 2026-12,acchikocchi-ae-kanshasai,2027-01-28,18:00,大阪国際会議場グランキューブ大阪 メインホール,16,8,8,10,16,8,8,141250.0,100000,250000,0,0,143125.0,100000,250000
-2026-12,mentor-longrun-director-cast-talk-2026,2026-12-05,17:30,TOHOシネマズ錦糸町 楽天地,31,7,7,9,18,5,17,65642.85714285714,36500,150000,2,11,67112.32258064517,22000,170000
-2026-12,mentor-longrun-director-cast-talk-2026,2026-12-08,18:30,TOHOシネマズ 新宿,9,9,9,10,9,0,0,6188.777777777777,2999,10000,0,0,6188.777777777777,2999,10000
-2026-12,mentor-longrun-director-cast-talk-2026,2026-12-09,17:20,TOHOシネマズ 新宿,3,3,3,3,3,0,0,19333.333333333332,5000,28000,0,0,19333.333333333332,5000,28000
+2026-12,mentor-longrun-director-cast-talk-2026,2026-12-05,17:30,TOHOシネマズ錦糸町 楽天地,30,8,8,10,17,4,18,67925.0,36500,150000,2,11,67849.4,22000,170000
+2026-12,mentor-longrun-director-cast-talk-2026,2026-12-08,18:30,TOHOシネマズ 新宿,10,10,10,11,10,0,0,5639.9,2700,10000,0,0,5639.9,2700,10000
+2026-12,mentor-longrun-director-cast-talk-2026,2026-12-09,17:20,TOHOシネマズ 新宿,5,5,5,5,5,0,0,9900.0,3500,25000,0,0,9900.0,3500,25000
