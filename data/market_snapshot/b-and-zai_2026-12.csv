@@ -1,32 +1,32 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
 2026-12,bokunodoragon-gohan-tabenai,2026-12-02,13:00,サンケイホールブリーゼ,8,0,0,0,4,0,3,0.0,0,0,4,0,7062.5,2000,25000
 2026-12,bokunodoragon-gohan-tabenai,2026-12-02,18:00,サンケイホールブリーゼ,22,0,0,0,12,0,13,0.0,0,0,7,3,5768.181818181818,100,18000
-2026-12,bokunodoragon-gohan-tabenai,2026-12-03,18:00,サンケイホールブリーゼ,14,6,6,9,6,0,8,8666.666666666666,1000,13000,5,3,9092.857142857143,800,30000
-2026-12,bokunodoragon-gohan-tabenai,2026-12-04,18:00,サンケイホールブリーゼ,17,15,15,18,15,0,15,7433.333333333333,2000,15000,0,2,7441.176470588235,2000,15000
-2026-12,bokunodoragon-gohan-tabenai,2026-12-05,12:00,サンケイホールブリーゼ,27,17,17,20,25,6,13,8441.176470588236,1500,24000,0,2,7944.444444444444,1500,24000
-2026-12,bokunodoragon-gohan-tabenai,2026-12-05,17:00,サンケイホールブリーゼ,59,27,27,32,52,23,12,7585.185185185185,1500,19000,2,5,7637.28813559322,1500,19000
-2026-12,bokunodoragon-gohan-tabenai,2026-12-06,12:00,サンケイホールブリーゼ,69,38,38,48,66,28,10,14074.684210526315,480,65000,3,0,14247.115942028986,480,65000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-18,18:30,[東京都] THEATER MILANO-Za,6,5,5,6,6,0,4,32600.0,6000,50000,0,0,28000.0,5000,50000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-20,13:00,[東京都] THEATER MILANO-Za,6,6,6,6,6,0,6,10750.0,9000,12000,0,0,10750.0,9000,12000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-20,18:30,[東京都] THEATER MILANO-Za,3,3,3,3,3,0,3,21333.333333333332,8000,40000,0,0,21333.333333333332,8000,40000
+2026-12,bokunodoragon-gohan-tabenai,2026-12-03,18:00,サンケイホールブリーゼ,17,6,6,9,9,3,9,8500.0,1000,12000,5,3,8429.411764705883,800,30000
+2026-12,bokunodoragon-gohan-tabenai,2026-12-04,18:00,サンケイホールブリーゼ,23,14,14,17,21,7,15,7821.428571428572,2000,15000,0,2,7608.695652173913,2000,15000
+2026-12,bokunodoragon-gohan-tabenai,2026-12-05,12:00,サンケイホールブリーゼ,34,17,17,20,32,13,13,8441.176470588236,1500,24000,0,2,7985.294117647059,1500,24000
+2026-12,bokunodoragon-gohan-tabenai,2026-12-05,17:00,サンケイホールブリーゼ,69,27,27,32,62,33,12,7585.185185185185,1500,19000,2,5,7530.434782608696,1500,19000
+2026-12,bokunodoragon-gohan-tabenai,2026-12-06,12:00,サンケイホールブリーゼ,81,37,37,47,78,41,10,14184.81081081081,480,65000,3,0,14290.506172839507,480,65000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-18,18:30,[東京都] THEATER MILANO-Za,8,5,5,6,8,2,5,32600.0,6000,50000,0,0,28000.0,5000,50000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-20,13:00,[東京都] THEATER MILANO-Za,12,6,6,6,12,6,6,10750.0,9000,12000,0,0,10750.0,9000,12000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-20,18:30,[東京都] THEATER MILANO-Za,5,3,3,3,5,2,3,21333.333333333332,8000,40000,0,0,17600.0,8000,40000
 2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-21,13:00,[東京都] THEATER MILANO-Za,1,0,0,0,1,0,0,0.0,0,0,0,0,1000.0,1000,1000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-22,13:00,[東京都] THEATER MILANO-Za,1,1,1,1,1,0,1,12000.0,12000,12000,0,0,12000.0,12000,12000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-22,18:30,[東京都] THEATER MILANO-Za,1,1,1,1,1,0,1,12000.0,12000,12000,0,0,12000.0,12000,12000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-23,12:00,[東京都] THEATER MILANO-Za,2,2,2,3,2,0,1,31250.0,12500,50000,0,0,31250.0,12500,50000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-23,17:00,[東京都] THEATER MILANO-Za,2,2,2,2,2,0,2,16500.0,8000,25000,0,0,16500.0,8000,25000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-22,13:00,[東京都] THEATER MILANO-Za,2,1,1,1,2,1,1,12000.0,12000,12000,0,0,12000.0,12000,12000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-22,18:30,[東京都] THEATER MILANO-Za,2,1,1,1,2,1,1,12000.0,12000,12000,0,0,12000.0,12000,12000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-23,12:00,[東京都] THEATER MILANO-Za,4,2,2,3,4,2,1,31250.0,12500,50000,0,0,31250.0,12500,50000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-23,17:00,[東京都] THEATER MILANO-Za,4,2,2,2,4,2,2,16500.0,8000,25000,0,0,16500.0,8000,25000
 2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-24,17:00,[東京都] THEATER MILANO-Za,2,0,0,0,2,0,0,0.0,0,0,0,0,1500.0,1000,2000
 2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-26,13:00,[東京都] THEATER MILANO-Za,2,1,1,1,2,0,1,25000.0,25000,25000,0,0,13000.0,1000,25000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-27,13:00,[東京都] THEATER MILANO-Za,7,6,6,6,7,0,7,9433.333333333334,7000,16500,0,0,8228.57142857143,1000,16500
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-27,18:30,[東京都] THEATER MILANO-Za,3,3,3,3,3,0,3,9000.0,8000,11000,0,0,9000.0,8000,11000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-28,13:00,[東京都] THEATER MILANO-Za,1,1,1,1,1,0,1,8000.0,8000,8000,0,0,8000.0,8000,8000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-29,13:00,[東京都] THEATER MILANO-Za,2,1,1,1,2,0,2,8000.0,8000,8000,0,0,4500.0,1000,8000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-29,18:30,[東京都] THEATER MILANO-Za,6,5,5,6,6,0,6,15800.0,8000,30000,0,0,13333.333333333334,1000,30000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-30,12:00,[東京都] THEATER MILANO-Za,2,2,2,4,2,0,2,10250.0,8000,12500,0,0,10250.0,8000,12500
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-27,13:00,[東京都] THEATER MILANO-Za,13,6,6,6,13,6,7,9433.333333333334,7000,16500,0,0,8784.615384615385,1000,16500
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-27,18:30,[東京都] THEATER MILANO-Za,6,3,3,3,6,3,3,9000.0,8000,11000,0,0,9000.0,8000,11000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-28,13:00,[東京都] THEATER MILANO-Za,2,1,1,1,2,1,1,8000.0,8000,8000,0,0,8000.0,8000,8000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-29,13:00,[東京都] THEATER MILANO-Za,3,1,1,1,3,1,2,8000.0,8000,8000,0,0,5666.666666666667,1000,8000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-29,18:30,[東京都] THEATER MILANO-Za,10,5,5,6,10,4,6,15800.0,8000,30000,0,0,12900.0,1000,30000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-30,12:00,[東京都] THEATER MILANO-Za,4,2,2,4,4,2,2,10250.0,8000,12500,0,0,10250.0,8000,12500
 2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-30,17:00,[東京都] THEATER MILANO-Za,2,0,0,0,0,0,0,0.0,0,0,0,2,12500.0,12000,13000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-31,12:00,[東京都] THEATER MILANO-Za,2,2,2,2,2,0,2,9000.0,5000,13000,0,0,9000.0,5000,13000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-31,17:00,[東京都] THEATER MILANO-Za,3,2,2,3,3,0,3,13750.0,12500,15000,0,0,9500.0,1000,15000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-03,13:00,[東京都] THEATER MILANO-Za,1,1,1,1,1,0,1,13000.0,13000,13000,0,0,13000.0,13000,13000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-05,13:00,[東京都] THEATER MILANO-Za,3,3,3,3,3,0,3,20666.666666666668,11000,40000,0,0,20666.666666666668,11000,40000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-06,12:00,[東京都] THEATER MILANO-Za,4,3,3,5,3,0,3,19000.0,15000,25000,1,0,19750.0,15000,25000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-06,17:00,[東京都] THEATER MILANO-Za,5,5,5,9,5,0,5,19600.0,17000,22000,0,0,19600.0,17000,22000
-2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-07,12:00,[東京都] THEATER MILANO-Za,3,3,3,4,3,0,3,48617.666666666664,25853,70000,0,0,48617.666666666664,25853,70000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-31,12:00,[東京都] THEATER MILANO-Za,4,2,2,2,4,2,2,9000.0,5000,13000,0,0,9000.0,5000,13000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-31,17:00,[東京都] THEATER MILANO-Za,5,2,2,3,5,2,3,13750.0,12500,15000,0,0,11200.0,1000,15000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-03,13:00,[東京都] THEATER MILANO-Za,2,1,1,1,2,1,1,13000.0,13000,13000,0,0,13000.0,13000,13000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-05,13:00,[東京都] THEATER MILANO-Za,5,3,3,3,5,2,3,20666.666666666668,11000,40000,0,0,16800.0,11000,40000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-06,12:00,[東京都] THEATER MILANO-Za,7,3,3,5,6,3,3,19000.0,15000,25000,1,0,19428.571428571428,15000,25000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-06,17:00,[東京都] THEATER MILANO-Za,10,5,5,9,10,5,5,19600.0,17000,22000,0,0,19600.0,17000,22000
+2026-12,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-02-07,12:00,[東京都] THEATER MILANO-Za,5,3,3,4,5,2,3,48617.666666666664,25853,70000,0,0,44341.2,25853,70000
