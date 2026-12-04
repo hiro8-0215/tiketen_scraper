@@ -1,46 +1,54 @@
 ﻿ticket_id,created_at_unix,event_id,perf_date,perf_time,venue,ticket_type,name_type,delivery_method,seller_name,seller_rating,order_num,ticket_tags,first_observed_at,first_observed_source,last_observed_at,sold_at,sold_at_source,status,quantity,price,raw_description,details_fetched,canonical_ticket_id,identity_first_observed_at,observation_state,state_checked_at,absence_first_observed_at,status_source,is_price_on_request,price_source,public_ticket_status,api_description,description_source,description_checked_at,description_is_full,content_checked_at,public_event_id,seat_type,year_month
-fy96ho91lm,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,20000,"ランダム配布
+fy96ho91lm,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,20000,"ランダム配布
 
 少人数ランダム配布
 
 複数名義を所持しておりますので、同時入場後にチケットを一度お預かりし、開演5分前までにお渡しいたします。
-座席の指定や下3...",False,fy96ho91lm,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"ランダム配布
+座席の指定や下3...",False,fy96ho91lm,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布
 
 少人数ランダム配布
 
 複数名義を所持しておりますので、同時入場後にチケットを一度お預かりし、開演5分前までにお渡しいたします。
 座席の指定や下3...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-w54p1vrq0z,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,同行,,,,同行,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,9800,"同行募集【条件有り】少人数ランダム 
+w54p1vrq0z,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,同行,,,,同行,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,9800,"同行募集【条件有り】少人数ランダム 
 ☆初心者の人でも最後まで丁寧なお取引努めます☆
 
-・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",False,w54p1vrq0z,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"同行募集【条件有り】少人数ランダム 
+・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",False,w54p1vrq0z,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"同行募集【条件有り】少人数ランダム 
 ☆初心者の人でも最後まで丁寧なお取引努めます☆
 
 ・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u30e9\u30f3\u30c0\u30e0\u914d\u5e03 \u5ea7\u5e2d\u672a\u5b9a""}",2026-12
-flzt6qqfnl,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,番手,,,,番手,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,2,18000,"4名義中1番手/初期当選/有効期限内/すり替えなし/下3桁提示可
+flzt6qqfnl,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,番手,だお,5.0,,番手,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:04:52,,,deleted,2,18000,"4名義中1番手/初期当選/有効期限内/すり替えなし/下3桁提示可
 
 開場20分前を目安に会場付近にて集合し、同時入場をします。
-その際買い手様の端末をお借りしま...",False,flzt6qqfnl,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"4名義中1番手/初期当選/有効期限内/すり替えなし/下3桁提示可
+その際買い手様の端末をお借りします。ご了承ください。
+
+同時入場後は一度チケットを回収・解散し、こちらで座席選択をしたあとチケットをお渡しします。その時に必ず受け取り評価お願いします。
+
+クレームは一切お受け致しません。
+トラブル防止の為、代理でのお取引不可。
+日本人女性の方、取引経験のある方のみ。
+
+公演中止以外の如何なる理由でも返金は一切致しません。ランダムエラー、メンバー不在、交通機関の乱れを含む遅刻等で入場が出来なかった場合も必ず受け取り連絡をお願い致します。",True,flzt6qqfnl,2026-12-04 05:02:19,deleted_confirmed,2026-12-04 07:04:52,2026-12-04 07:03:12,public_detail,False,public_detail,cancelled,"4名義中1番手/初期当選/有効期限内/すり替えなし/下3桁提示可
 
 開場20分前を目安に会場付近にて集合し、同時入場をします。
-その際買い手様の端末をお借りしま...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u672a\u5b9a""}",2026-12
-dfuwlb5plo,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,20000,"ランダム配布
+その際買い手様の端末をお借りしま...",public_detail,2026-12-04 07:04:52,True,2026-12-04 07:04:52,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u672a\u5b9a""}",2026-12
+dfuwlb5plo,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,20000,"ランダム配布
 
 少人数ランダム配布
 
 複数名義を所持しておりますので、同時入場後にチケットを一度お預かりし、開演5分前までにお渡しいたします。
-座席の指定や下3...",False,dfuwlb5plo,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"ランダム配布
+座席の指定や下3...",False,dfuwlb5plo,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布
 
 少人数ランダム配布
 
 複数名義を所持しておりますので、同時入場後にチケットを一度お預かりし、開演5分前までにお渡しいたします。
 座席の指定や下3...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-f2nsaljulm,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,公演日1日前までにQRコード共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,0,"FC先行/初期当選/有効期限内Lilかんさい該当名義/QR毎のお譲り/変更ボタンあり/郵送物戻りなし/着ブロ指定なし/下3桁提示可能/座席未定
+f2nsaljulm,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,公演日1日前までにQRコード共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,0,"FC先行/初期当選/有効期限内Lilかんさい該当名義/QR毎のお譲り/変更ボタンあり/郵送物戻りなし/着ブロ指定なし/下3桁提示可能/座席未定
 
-（好きなタレン...",False,f2nsaljulm,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,True,on_request,,"FC先行/初期当選/有効期限内Lilかんさい該当名義/QR毎のお譲り/変更ボタンあり/郵送物戻りなし/着ブロ指定なし/下3桁提示可能/座席未定
+（好きなタレン...",False,f2nsaljulm,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,True,on_request,,"FC先行/初期当選/有効期限内Lilかんさい該当名義/QR毎のお譲り/変更ボタンあり/郵送物戻りなし/着ブロ指定なし/下3桁提示可能/座席未定
 
 （好きなタレン...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-tvehlwlq7b,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,公演日前日にログイン情報共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,60000,"QR毎/重複すり替え無し
+tvehlwlq7b,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,公演日前日にログイン情報共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,50000,"QR毎/重複すり替え無し
 
 プラベル移行可なのでコメント・メッセージください。
 
@@ -48,7 +56,7 @@ tvehlwlq7b,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,
 初期当選/下3桁提示可/有効期限内/該当名義
 
 
-公演日前日になったらログイ...",False,tvehlwlq7b,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"QR毎/重複すり替え無し
+公演日前日になったらログイ...",False,tvehlwlq7b,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"QR毎/重複すり替え無し
 
 プラベル移行可なのでコメント・メッセージください。
 
@@ -57,11 +65,11 @@ tvehlwlq7b,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,
 
 
 公演日前日になったらログイ...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-fox41m0nqc,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,同行,,,,同行,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,50000,,False,fox41m0nqc,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,,,,,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-szkhqko539,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演前日にQR表示に必要な情報を提示します,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,49000,"単番当選QRごとのお譲りです。ランダムエラー等公演中止以外の返金不可。
-初期当選/関西ジュニア名義/有効期限内/下3桁提示可",False,szkhqko539,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"単番当選QRごとのお譲りです。ランダムエラー等公演中止以外の返金不可。
+fox41m0nqc,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,同行,,,,同行,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,50000,,False,fox41m0nqc,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,,,,,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+szkhqko539,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演前日にQR表示に必要な情報を提示します,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,49000,"単番当選QRごとのお譲りです。ランダムエラー等公演中止以外の返金不可。
+初期当選/関西ジュニア名義/有効期限内/下3桁提示可",False,szkhqko539,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"単番当選QRごとのお譲りです。ランダムエラー等公演中止以外の返金不可。
 初期当選/関西ジュニア名義/有効期限内/下3桁提示可",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-sznkn4r44b,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,同行,,,,同行 / ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,19000,・複数名義所持しておりますので、同時入場後チケットを一旦回収し解散した後、座席選択後にランダムでチケットをお渡しします。買い手様は座席をお選び頂けません。座席選...,False,sznkn4r44b,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,・複数名義所持しておりますので、同時入場後チケットを一旦回収し解散した後、座席選択後にランダムでチケットをお渡しします。買い手様は座席をお選び頂けません。座席選...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+sznkn4r44b,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,同行,,,,同行 / ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,19000,・複数名義所持しておりますので、同時入場後チケットを一旦回収し解散した後、座席選択後にランダムでチケットをお渡しします。買い手様は座席をお選び頂けません。座席選...,False,sznkn4r44b,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,・複数名義所持しておりますので、同時入場後チケットを一旦回収し解散した後、座席選択後にランダムでチケットをお渡しします。買い手様は座席をお選び頂けません。座席選...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
 5ichluf7c5,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,同行,ぶん,5.0,,同行,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:04:14,2026-12-04 06:04:14,transition_observed,sold,1,15550,"初期当選
 下3桁提示可能
 1部手渡し可能です⭕️
@@ -71,47 +79,47 @@ sznkn4r44b,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,
 1部手渡し可能です⭕️
 即2.5です。
 ",public_detail,2026-12-04 06:04:14,True,2026-12-04 06:04:14,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": false, ""value"": """"}",2026-12
-0lpnj8wd4l,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演前日にログイン情報を提示します,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,55000,"初期当選/有効期限内/下3桁提示可/関ジュ名義
+0lpnj8wd4l,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演前日にログイン情報を提示します,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,55000,"初期当選/有効期限内/下3桁提示可/関ジュ名義
 
 10月に作成した新規名義、初当選となります。
 公演前日にログイン情報をご提示させていただきます。
-主催者側から...",False,0lpnj8wd4l,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"初期当選/有効期限内/下3桁提示可/関ジュ名義
+主催者側から...",False,0lpnj8wd4l,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"初期当選/有効期限内/下3桁提示可/関ジュ名義
 
 10月に作成した新規名義、初当選となります。
 公演前日にログイン情報をご提示させていただきます。
 主催者側から...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-ssx7dl9fjy,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,20000,"ランダム配布
+ssx7dl9fjy,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,20000,"ランダム配布
 
 少人数ランダム配布
 ＋上乗せで連番🉑
 
-複数名義を所持しておりますので、同時入場後にチケットを一度お預かりし、開演5分前までにお渡しいたします...",False,ssx7dl9fjy,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"ランダム配布
+複数名義を所持しておりますので、同時入場後にチケットを一度お預かりし、開演5分前までにお渡しいたします...",False,ssx7dl9fjy,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布
 
 少人数ランダム配布
 ＋上乗せで連番🉑
 
 複数名義を所持しておりますので、同時入場後にチケットを一度お預かりし、開演5分前までにお渡しいたします...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-4fta4p1bho,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演日前日までにQRコード共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,48000,"初期当選/QR毎/下3桁提示可能/アンビ名義/有効期限内/郵送物戻りなし/ランエラ歴なし/サイチェン可/プラベル以降可
+4fta4p1bho,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演日前日までにQRコード共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,45000,"初期当選/QR毎/下3桁提示可能/アンビ名義/有効期限内/郵送物戻りなし/ランエラ歴なし/サイチェン可/プラベル以降可
 
-QR毎でのお譲りとなります。公演日前日...",False,4fta4p1bho,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,False,event_api,,"初期当選/QR毎/下3桁提示可能/アンビ名義/有効期限内/郵送物戻りなし/ランエラ歴なし/サイチェン可/プラベル以降可
+QR毎でのお譲りとなります。公演日前日...",False,4fta4p1bho,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,False,event_api,,"初期当選/QR毎/下3桁提示可能/アンビ名義/有効期限内/郵送物戻りなし/ランエラ歴なし/サイチェン可/プラベル以降可
 
 QR毎でのお譲りとなります。公演日前日...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-1p6qmaiixx,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,前日に情報を共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,2,60000,"QRのため座席未定/下3桁提示可能/すり替えなし/重複なし/該当担名義
+1p6qmaiixx,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,前日に情報を共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,2,60000,"QRのため座席未定/下3桁提示可能/すり替えなし/重複なし/該当担名義
 
-公演日前日になったらログインに必要な情報をお伝えしますのでご自身の端末で入場をお願いし...",False,1p6qmaiixx,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"QRのため座席未定/下3桁提示可能/すり替えなし/重複なし/該当担名義
+公演日前日になったらログインに必要な情報をお伝えしますのでご自身の端末で入場をお願いし...",False,1p6qmaiixx,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"QRのため座席未定/下3桁提示可能/すり替えなし/重複なし/該当担名義
 
 公演日前日になったらログインに必要な情報をお伝えしますのでご自身の端末で入場をお願いし...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-qg0svzpevz,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,2,30000,"FC先行/2名義中2番手/初期当選/すり替えなし/下3桁提示可能/着ブロ含む/有効期限内/該当名義/コンビニ支払
+qg0svzpevz,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,2,30000,"FC先行/2名義中2番手/初期当選/すり替えなし/下3桁提示可能/着ブロ含む/有効期限内/該当名義/コンビニ支払
 
-・お取引のキャンセルはいかなる場合でも不可で...",False,qg0svzpevz,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"FC先行/2名義中2番手/初期当選/すり替えなし/下3桁提示可能/着ブロ含む/有効期限内/該当名義/コンビニ支払
+・プライベート出品に切り替えてのお譲りにりま...",False,qg0svzpevz,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"FC先行/2名義中2番手/初期当選/すり替えなし/下3桁提示可能/着ブロ含む/有効期限内/該当名義/コンビニ支払
 
-・お取引のキャンセルはいかなる場合でも不可で...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-1nz8sbm4zd,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演日前日にログイン情報共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,2,55000,"QRごと/情報局先行/元りとる名義/初期当選/すり替えなし/下三桁提示可能/代表者・同行者ともに元Lil名義(変更ボタンあり)/着ブロ希望なし
+・プライベート出品に切り替えてのお譲りにりま...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+1nz8sbm4zd,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演日前日にログイン情報共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,2,55000,"QRごと/情報局先行/元りとる名義/初期当選/すり替えなし/下三桁提示可能/代表者・同行者ともに元Lil名義(変更ボタンあり)/着ブロ希望なし
 
-購入申請を確認...",False,1nz8sbm4zd,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"QRごと/情報局先行/元りとる名義/初期当選/すり替えなし/下三桁提示可能/代表者・同行者ともに元Lil名義(変更ボタンあり)/着ブロ希望なし
+購入申請を確認...",False,1nz8sbm4zd,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"QRごと/情報局先行/元りとる名義/初期当選/すり替えなし/下三桁提示可能/代表者・同行者ともに元Lil名義(変更ボタンあり)/着ブロ希望なし
 
 購入申請を確認...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-6ym802hdir,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,25000,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,False,6ym802hdir,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+6ym802hdir,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,25000,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,False,6ym802hdir,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
 leiuma3dih,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,M,4.8,,ランダム / 同行,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:04:27,2026-12-04 06:04:27,transition_observed,sold,1,9800,"同行募集【条件有り】少人数ランダム 
 ☆初心者の人でも最後まで丁寧なお取引努めます☆
 
@@ -130,19 +138,11 @@ leiuma3dih,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,
 ☆初心者の人でも最後まで丁寧なお取引努めます☆
 
 ・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",public_detail,2026-12-04 06:04:27,True,2026-12-04 06:04:27,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a \u30e9\u30f3\u30c0\u30e0\u914d\u5e03""}",2026-12
-r1nrvc6afn,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演前日に入場に必要な情報をお送りします。,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,70000,"アンビ名義/QR/座席未定/下三桁提示可/すり替えなし/有効期限内/該当名義
+r1nrvc6afn,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演前日に入場に必要な情報をお送りします。,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,70000,FC先行 / 座席未定 / QR / 初期当選 / コンビニ決済 / 該当アンビ名義 / 重複・すり替えなし / 着ブロ希望なし / 有効期間内 / 下3桁提示...,False,r1nrvc6afn,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,FC先行 / 座席未定 / QR / 初期当選 / コンビニ決済 / 該当アンビ名義 / 重複・すり替えなし / 着ブロ希望なし / 有効期間内 / 下3桁提示...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+wqdgbkkfaz,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,male,公演前日に入場に必要な情報をお送りします。,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,2,50000,FC先行 / 座席未定 / QR / 初期当選 / コンビニ決済 / 該当名義（岡・大西） / 重複・すり替えなし / 着ブロ希望なし / 有効期間内 / 下3...,False,wqdgbkkfaz,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,FC先行 / 座席未定 / QR / 初期当選 / コンビニ決済 / 該当名義（岡・大西） / 重複・すり替えなし / 着ブロ希望なし / 有効期間内 / 下3...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+eksr91sm8k,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演日前日にログイン情報共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,2,55000,"QRごと/情報局先行/元りとる名義/初期当選/すり替えなし/下三桁提示可能/代表者・同行者ともに元Lil名義(変更ボタンあり)/着ブロ希望なし
 
-公演中止以外の本人確認、ランダムエラー、体調不良、その他エラー等キャンセルは出来...",False,r1nrvc6afn,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"アンビ名義/QR/座席未定/下三桁提示可/すり替えなし/有効期限内/該当名義
-
-公演中止以外の本人確認、ランダムエラー、体調不良、その他エラー等キャンセルは出来...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-wqdgbkkfaz,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,male,公演前日に入場に必要な情報をお送りします。,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,2,50000,"FC先行/QR/座席未定/下三桁提示可/すり替えなし/有効期限内/該当名義
-
-公演中止以外の本人確認、ランダムエラー、体調不良、その他エラー等キャンセルは出来ま...",False,wqdgbkkfaz,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"FC先行/QR/座席未定/下三桁提示可/すり替えなし/有効期限内/該当名義
-
-公演中止以外の本人確認、ランダムエラー、体調不良、その他エラー等キャンセルは出来ま...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-eksr91sm8k,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演日前日にログイン情報共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,2,55000,"QRごと/情報局先行/元りとる名義/初期当選/すり替えなし/下三桁提示可能/代表者・同行者ともに元Lil名義(変更ボタンあり)/着ブロ希望なし
-
-購入申請を確認...",False,eksr91sm8k,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"QRごと/情報局先行/元りとる名義/初期当選/すり替えなし/下三桁提示可能/代表者・同行者ともに元Lil名義(変更ボタンあり)/着ブロ希望なし
+購入申請を確認...",False,eksr91sm8k,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"QRごと/情報局先行/元りとる名義/初期当選/すり替えなし/下三桁提示可能/代表者・同行者ともに元Lil名義(変更ボタンあり)/着ブロ希望なし
 
 購入申請を確認...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
 r1fak9t4fl,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演前日にログイン情報共有,みかん,5.0,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 05:02:19,,,listing,2,38000,"QRごと　初期当選/代表同行共に該当名義(アンビボイビ)/下3桁提示可/変更ボタンあり
@@ -152,216 +152,495 @@ r1fak9t4fl,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,
 
 公演中止の際のみ返金いたします。
 (本人確認やエラー等での返金対応致しかねます。...",public_detail,2026-12-04 06:04:41,True,2026-12-04 06:04:41,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": false, ""value"": """"}",2026-12
-8nrfj7svqd,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,10000,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,False,8nrfj7svqd,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-3jcx41x8b6,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演日7日前までにQRコード共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,2,44000,"QR毎/アンビ名義/有効期限内/下3桁提示可/変更ボタンあり/返送物戻り、過去にエラー等なし
+8nrfj7svqd,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,10000,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,False,8nrfj7svqd,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+3jcx41x8b6,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演日7日前までにQRコード共有,,,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,2,44000,"QR毎/アンビ名義/有効期限内/下3桁提示可/変更ボタンあり/返送物戻り、過去にエラー等なし
 名義 2018～
-該当名義(アンビ)×該当名義(アンビ)での2連番...",False,3jcx41x8b6,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"QR毎/アンビ名義/有効期限内/下3桁提示可/変更ボタンあり/返送物戻り、過去にエラー等なし
+該当名義(アンビ)×該当名義(アンビ)での2連番...",False,3jcx41x8b6,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"QR毎/アンビ名義/有効期限内/下3桁提示可/変更ボタンあり/返送物戻り、過去にエラー等なし
 名義 2018～
 該当名義(アンビ)×該当名義(アンビ)での2連番...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-ux84s55fcp,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,19800,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,False,ux84s55fcp,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-3iybofc1qm,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,同行 / ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,9800,"同行募集【条件有り】少人数ランダム 
+ux84s55fcp,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,19800,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,False,ux84s55fcp,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+3iybofc1qm,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,同行 / ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,9800,"同行募集【条件有り】少人数ランダム 
 ☆初心者の人でも最後まで丁寧なお取引努めます☆
 
-・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",False,3iybofc1qm,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"同行募集【条件有り】少人数ランダム 
+・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",False,3iybofc1qm,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"同行募集【条件有り】少人数ランダム 
 ☆初心者の人でも最後まで丁寧なお取引努めます☆
 
 ・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u30e9\u30f3\u30c0\u30e0\u914d\u5e03 \u5ea7\u5e2d\u672a\u5b9a""}",2026-12
-90t4bstuhu,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,20000,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,False,90t4bstuhu,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+90t4bstuhu,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,20000,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,False,90t4bstuhu,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,座席の確認後、こちらで選んだ座席をお渡しいたします。入場し、チケットはお渡しの際に受け取り通知をしていただき、受け取り通知が確認出来次第チケットをお渡しいたしま...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
 a08izpfyea,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,公演前日にログイン情報共有,みかん,5.0,,QR,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:04:59,2026-12-04 06:04:59,transition_observed,sold,2,44000,"QR毎 初期当選/代表者同行者ともに該当名義(アンビボイビ)/変更ボタンあり/下3桁提示可
 
 公演中止の際のみ返金いたします。エラーや本人確認等での返金対応致しかねます。",True,a08izpfyea,2026-12-04 05:02:19,sold_confirmed,2026-12-04 06:04:59,2026-12-04 06:02:17,public_detail,False,public_detail,sold,"初期当選/代表者同行者ともに該当名義(アンビボイビ)/変更ボタンあり/下3桁提示可
 
 公演中止の際のみ返金いたします。エラーや本人確認等での返金対応致しかねます...",public_detail,2026-12-04 06:04:59,True,2026-12-04 06:04:59,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": false, ""value"": """"}",2026-12
-42p4fijabh,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,1,10000,・複数名義所持しておりますので、同時入場後チケットを一旦回収し解散した後、座席選択後にランダムでチケットをお渡しします。買い手様は座席をお選び頂けません。座席選...,False,42p4fijabh,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,・複数名義所持しておりますので、同時入場後チケットを一旦回収し解散した後、座席選択後にランダムでチケットをお渡しします。買い手様は座席をお選び頂けません。座席選...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
-nvvmir7dlw,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 05:02:19,scrape_observed,2026-12-04 06:02:17,,,listing,2,25000,"4名義中4番手(バラ売り可)
+42p4fijabh,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,1,10000,・複数名義所持しておりますので、同時入場後チケットを一旦回収し解散した後、座席選択後にランダムでチケットをお渡しします。買い手様は座席をお選び頂けません。座席選...,False,42p4fijabh,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,・複数名義所持しておりますので、同時入場後チケットを一旦回収し解散した後、座席選択後にランダムでチケットをお渡しします。買い手様は座席をお選び頂けません。座席選...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+nvvmir7dlw,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 05:02:19,scrape_observed,2026-12-04 07:03:12,,,listing,2,25000,"4名義中4番手(バラ売り可)
 ※プラベルもしくはプライベート出品しますので、購入希望の方は事前にご連絡ください。
 
 必ず最後までお読みください。
-ご購入頂いた時...",False,nvvmir7dlw,2026-12-04 05:02:19,active,2026-12-04 06:02:17,,event_api,,event_api,,"4名義中4番手(バラ売り可)
+ご購入頂いた時...",False,nvvmir7dlw,2026-12-04 05:02:19,active,2026-12-04 07:03:12,,event_api,,event_api,,"4名義中4番手(バラ売り可)
 ※プラベルもしくはプライベート出品しますので、購入希望の方は事前にご連絡ください。
 
 必ず最後までお読みください。
 ご購入頂いた時...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-lyr4vet9pl,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,開場15-30分前に集合し、同時入場,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,10000,"情報局先行/座席未定/ランダム配布/公演中止の際には、手数料を差し引いた全額を返金します。
+lyr4vet9pl,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,開場15-30分前に集合し、同時入場,H,5.0,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:04:57,2026-12-04 07:04:57,transition_observed,sold,1,10000,"情報局先行/座席未定/ランダム配布/公演中止の際には、手数料を差し引いた全額を返金します。
 
-公演当日、開場時間15〜30分前に会場付近で待ち合わせをし、同時入...",False,lyr4vet9pl,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"情報局先行/座席未定/ランダム配布/公演中止の際には、手数料を差し引いた全額を返金します。
+公演当日、開場時間15〜30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は、お日にちが近くなりましたら取引連絡にてご連絡いたします。
 
-公演当日、開場時間15〜30分前に会場付近で待ち合わせをし、同時入...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-0lj5ju70xn,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,公演前日QRコード共有,,,,,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,60000,"初期当選/有効期限内/下3桁提示可/該当名義(アンビ)/変更ボタン有
+同時入場後、当方が席を選んだ後に、お譲りするチケットをランダムにてお渡しします。
+
+座席選択にお時間をいただく場合がございます。開演前までにはチケットをお渡しします。
+チケットを受け取る際に必ずその場で受取連絡をお願いいたします。
+
+チケットお渡し後は好きにしていただいて構いません。
+
+当日の体調不良、公共交通機関の遅延、ランダムエラー、本人確認、出演者変更等如何なる理由でも返金不可。公演中止以外は受取通知をして頂きますので、ご了承いただける方のみご購入ください。
+
+チケットお渡しまで、必ず会場内で待機をお願いします。会場外に出られた場合、再入場できず、チケットがお渡しできません。この場合も自己責任となりますため、受取通知は行っていただきます。
+
+座席に関するクレームも一切お受けできません。どのお席になってもお楽しみいただける方のみ購入お願いします。
+
+会場内の電波の都合、スムーズな連絡のために当日電話番号をお聞きする場合がございます。
+
+名義数の質問にはお答えできかねます。",True,lyr4vet9pl,2026-12-04 06:02:17,sold_confirmed,2026-12-04 07:04:57,2026-12-04 07:03:12,public_detail,False,public_detail,sold,"情報局先行/座席未定/ランダム配布/公演中止の際には、手数料を差し引いた全額を返金します。
+
+公演当日、開場時間15〜30分前に会場付近で待ち合わせをし、同時入...",public_detail,2026-12-04 07:04:57,True,2026-12-04 07:04:57,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": false, ""value"": """"}",2026-12
+0lj5ju70xn,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,公演前日QRコード共有,,,,,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,60000,"初期当選/有効期限内/下3桁提示可/該当名義(アンビ)/変更ボタン有
 
 ・サイチェン可能ですが名義に傷がつく行為はお控えください。
 
-☆購入後のキャンセルは一切...",False,0lj5ju70xn,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"初期当選/有効期限内/下3桁提示可/該当名義(アンビ)/変更ボタン有
+☆購入後のキャンセルは一切...",False,0lj5ju70xn,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"初期当選/有効期限内/下3桁提示可/該当名義(アンビ)/変更ボタン有
 
 ・サイチェン可能ですが名義に傷がつく行為はお控えください。
 
 ☆購入後のキャンセルは一切...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-6jgfz0q3in,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,0,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+6jgfz0q3in,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,0,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,6jgfz0q3in,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,True,on_request,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
-
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-4s2sqo1zsp,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,番手 同時入場,,,,番手,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,2,50000,下記の注意事項をすべてご確認いただき、ご購入をお願いいたします。なお、ご購入いただいた時点で、記載内容すべてにご了承・ご同意いただいたものとさせていただきます。...,False,4s2sqo1zsp,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,下記の注意事項をすべてご確認いただき、ご購入をお願いいたします。なお、ご購入いただいた時点で、記載内容すべてにご了承・ご同意いただいたものとさせていただきます。...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-r1pfdora19,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,18000,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
-
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,r1pfdora19,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,6jgfz0q3in,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,True,on_request,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
 
 ★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-g6oklse7qv,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,前日にログイン情報をお教えいたします。,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,2,50000,"QRごとのお譲りとなります。初期当選/過去エラーなし/下3桁提示可/アンビ名義(変更ボタンあり)
+4s2sqo1zsp,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,番手 同時入場,,,,番手,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,2,50000,下記の注意事項をすべてご確認いただき、ご購入をお願いいたします。なお、ご購入いただいた時点で、記載内容すべてにご了承・ご同意いただいたものとさせていただきます。...,False,4s2sqo1zsp,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,下記の注意事項をすべてご確認いただき、ご購入をお願いいたします。なお、ご購入いただいた時点で、記載内容すべてにご了承・ご同意いただいたものとさせていただきます。...,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+r1pfdora19,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,14000,"ランダム配布(後列の場合即渡しできる可能性あり)/座席未定/初期当選有効期限内/該当名義での入場
 
-エラーなど如何なる場合でも返金は致しかねます。",False,g6oklse7qv,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"QRごとのお譲りとなります。初期当選/過去エラーなし/下3桁提示可/アンビ名義(変更ボタンあり)
+★プラベルもしくはプライベート出品へ切替する為購入希望の方は...",False,r1pfdora19,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布(後列の場合即渡しできる可能性あり)/座席未定/初期当選有効期限内/該当名義での入場
+
+★プラベルもしくはプライベート出品へ切替する為購入希望の方は...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+g6oklse7qv,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,前日にログイン情報をお教えいたします。,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,2,50000,"QRごとのお譲りとなります。初期当選/過去エラーなし/下3桁提示可/アンビ名義(変更ボタンあり)
+
+エラーなど如何なる場合でも返金は致しかねます。",False,g6oklse7qv,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"QRごとのお譲りとなります。初期当選/過去エラーなし/下3桁提示可/アンビ名義(変更ボタンあり)
 
 エラーなど如何なる場合でも返金は致しかねます。",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-5b8tf6q3na,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,公演日前日にログイン情報提示,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,42000,"QR毎/重複すり替え無し
+5b8tf6q3na,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,公演日前日にログイン情報提示,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,42000,"QR毎/重複すり替え無し
 初期当選/下3桁提示可/有効期限内/該当(アンビ)名義
 
 プラベル移行可なのでコメント・メッセージください。
 
 
-最終当選 オリ劇3階...",False,5b8tf6q3na,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"QR毎/重複すり替え無し
+最終当選 オリ劇3階...",False,5b8tf6q3na,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"QR毎/重複すり替え無し
 初期当選/下3桁提示可/有効期限内/該当(アンビ)名義
 
 プラベル移行可なのでコメント・メッセージください。
 
 
 最終当選 オリ劇3階...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-hpe0iadakr,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,20000,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+hpe0iadakr,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,15000,"ランダム配布(後列の場合即渡しできる可能性あり)/座席未定/初期当選有効期限内/該当名義での入場
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,hpe0iadakr,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+★プラベルもしくはプライベート出品へ切替する為購入希望の方は...",False,hpe0iadakr,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布(後列の場合即渡しできる可能性あり)/座席未定/初期当選有効期限内/該当名義での入場
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-ig9mghrtec,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,9800,"同行募集【条件有り】少人数ランダム 
+★プラベルもしくはプライベート出品へ切替する為購入希望の方は...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+ig9mghrtec,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,9800,"同行募集【条件有り】少人数ランダム 
 ☆初心者の人でも最後まで丁寧なお取引努めます☆
 
-・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",False,ig9mghrtec,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"同行募集【条件有り】少人数ランダム 
+・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",False,ig9mghrtec,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"同行募集【条件有り】少人数ランダム 
 ☆初心者の人でも最後まで丁寧なお取引努めます☆
 
 ・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u30e9\u30f3\u30c0\u30e0\u914d\u5e03 \u5ea7\u5e2d\u672a\u5b9a""}",2026-12
-xsixyilyqu,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,前日にQRコード共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,2,50000,"QR毎のお譲りになります。
-",False,xsixyilyqu,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"QR毎のお譲りになります。
-",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-2c1t8tmo33,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,公演前日にログイン情報共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,2,37000,"QR毎　該当名義(代表同行ともにアンビボイビ)変更ボタンあり 下3桁提示可能
+xsixyilyqu,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,前日にQRコード共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,2,50000,"QR毎のお譲りになります。QRごとのお譲りとなります。初期当選/過去エラーなし/下3桁提示可/アンビ名義(変更ボタンあり)
+
+エラーなど如何なる場合でも返金は致...",False,xsixyilyqu,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"QR毎のお譲りになります。QRごとのお譲りとなります。初期当選/過去エラーなし/下3桁提示可/アンビ名義(変更ボタンあり)
+
+エラーなど如何なる場合でも返金は致...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+2c1t8tmo33,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,公演前日にログイン情報共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,2,37000,"QR毎　該当名義(代表同行ともにアンビボイビ)変更ボタンあり 下3桁提示可能
 
 公演中止の際のみ、手数料を差し引いた全額を返金いたします。
-",False,2c1t8tmo33,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"QR毎　該当名義(代表同行ともにアンビボイビ)変更ボタンあり 下3桁提示可能
+",False,2c1t8tmo33,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"QR毎　該当名義(代表同行ともにアンビボイビ)変更ボタンあり 下3桁提示可能
 
 公演中止の際のみ、手数料を差し引いた全額を返金いたします。
 ",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-0ey7mgw44p,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,0,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+0ey7mgw44p,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,0,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,0ey7mgw44p,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,True,on_request,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
-
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-pe6pqy3mgr,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,0,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
-
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,pe6pqy3mgr,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,True,on_request,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,0ey7mgw44p,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,True,on_request,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
 
 ★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-9uz9qhy2vm,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,4番手中2番手,,,,番手,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,2,45000,"・4名義中2番手
+pe6pqy3mgr,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,0,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+
+★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,pe6pqy3mgr,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,True,on_request,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+
+★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+9uz9qhy2vm,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,4番手中2番手,,,,番手,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,2,45000,"・4名義中2番手
 ・初期当選/全て該当名義(変ボ有)/有効期限内/下3桁提示可
 ・公演前日までに連絡ボードにて、待ち合わせ場所と時間をお伝え致します。
-・入場後...",False,9uz9qhy2vm,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"・4名義中2番手
+・入場後...",False,9uz9qhy2vm,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"・4名義中2番手
 ・初期当選/全て該当名義(変ボ有)/有効期限内/下3桁提示可
 ・公演前日までに連絡ボードにて、待ち合わせ場所と時間をお伝え致します。
 ・入場後...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-2qn0eroqfg,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演前日にQRコード共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,2,55000,"QR毎・初期当選・有効期限内・重複すり替えなし・下3桁提示可・発送物戻りなし・過去エラー等なし、 アンビ名義
+2qn0eroqfg,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演前日にQRコード共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,2,55000,"QR毎・初期当選・有効期限内・重複すり替えなし・下3桁提示可・発送物戻りなし・過去エラー等なし、 アンビ名義
 
-公演前日にログイン情報共有いたしますのでご自身で...",False,2qn0eroqfg,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"QR毎・初期当選・有効期限内・重複すり替えなし・下3桁提示可・発送物戻りなし・過去エラー等なし、 アンビ名義
+公演前日にログイン情報共有いたしますのでご自身で...",False,2qn0eroqfg,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"QR毎・初期当選・有効期限内・重複すり替えなし・下3桁提示可・発送物戻りなし・過去エラー等なし、 アンビ名義
 
 公演前日にログイン情報共有いたしますのでご自身で...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-w3haehoopp,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,4番手中3番手,,,,番手,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,2,38000,"・4名義中3番手
+w3haehoopp,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,4番手中3番手,,,,番手,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,2,38000,"・4名義中3番手
 ・初期当選/全て該当名義(変ボ有)/有効期限内/下3桁提示可
 ・公演前日までに連絡ボードにて、待ち合わせ場所と時間をお伝え致します。
-・入場後...",False,w3haehoopp,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"・4名義中3番手
+・入場後...",False,w3haehoopp,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"・4名義中3番手
 ・初期当選/全て該当名義(変ボ有)/有効期限内/下3桁提示可
 ・公演前日までに連絡ボードにて、待ち合わせ場所と時間をお伝え致します。
 ・入場後...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-7r3uh6drnx,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演日前日にログイン情報のお渡し,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,50000,"QR毎/初期当選/該当名義/有効期限内/すり替えなし/下3桁提示可/着ブロ希望なし
+7r3uh6drnx,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演日前日にログイン情報のお渡し,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,50000,"QR毎/初期当選/該当名義/有効期限内/すり替えなし/下3桁提示可/着ブロ希望なし
 
 公演当日は、取引者様の端末でQRコードを表示しご入場ください。
 
-公演中止...",False,7r3uh6drnx,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"QR毎/初期当選/該当名義/有効期限内/すり替えなし/下3桁提示可/着ブロ希望なし
+公演中止...",False,7r3uh6drnx,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"QR毎/初期当選/該当名義/有効期限内/すり替えなし/下3桁提示可/着ブロ希望なし
 
 公演当日は、取引者様の端末でQRコードを表示しご入場ください。
 
 公演中止...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-t15xxb5unl,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演日前日にログイン情報提示します,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,48500,円滑にお取引きお願いします。,False,t15xxb5unl,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,円滑にお取引きお願いします。,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-44diek4chx,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,同行,,,,,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,50000,"2枚中1枚/同行/初期当選/該当名義/変更ボタンあり/下3桁提示可/すり替えなし/有効期限内/着ブロ希望なし
+t15xxb5unl,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演日前日にログイン情報提示します,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,48500,円滑にお取引きお願いします。,False,t15xxb5unl,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,円滑にお取引きお願いします。,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+44diek4chx,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,同行,,,,,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,50000,"2枚中1枚/同行/初期当選/該当名義/変更ボタンあり/下3桁提示可/すり替えなし/有効期限内/着ブロ希望なし
 
-・公演当日は開場10分前を目安に会場付近にて待ち...",False,44diek4chx,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"2枚中1枚/同行/初期当選/該当名義/変更ボタンあり/下3桁提示可/すり替えなし/有効期限内/着ブロ希望なし
+・公演当日は開場10分前を目安に会場付近にて待ち...",False,44diek4chx,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"2枚中1枚/同行/初期当選/該当名義/変更ボタンあり/下3桁提示可/すり替えなし/有効期限内/着ブロ希望なし
 
 ・公演当日は開場10分前を目安に会場付近にて待ち...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-yysum4gtjd,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,前日にログイン情報お伝え,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,35000,"QR毎/重複すり替えなし/該当名義/変更ボタンあり/有効期限内/下3桁提示可能/過去に返送物戻り、エラー等なし/着ブロ指定なし
+yysum4gtjd,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,前日にログイン情報お伝え,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,35000,"QR毎/重複すり替えなし/該当名義/変更ボタンあり/有効期限内/下3桁提示可能/過去に返送物戻り、エラー等なし/着ブロ指定なし
 
-ログイン情報は前日にお伝えいた...",False,yysum4gtjd,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"QR毎/重複すり替えなし/該当名義/変更ボタンあり/有効期限内/下3桁提示可能/過去に返送物戻り、エラー等なし/着ブロ指定なし
+ログイン情報は前日にお伝えいた...",False,yysum4gtjd,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"QR毎/重複すり替えなし/該当名義/変更ボタンあり/有効期限内/下3桁提示可能/過去に返送物戻り、エラー等なし/着ブロ指定なし
 
 ログイン情報は前日にお伝えいた...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-akxqeb8z19,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,4番手中4番手,,,,番手,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,2,28000,"・4名義中4番手
+akxqeb8z19,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,4番手中4番手,,,,番手,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,2,28000,"・4名義中4番手
 ・初期当選/全て該当名義(変ボ有)/有効期限内/下3桁提示可
 ・公演前日までに連絡ボードにて、待ち合わせ場所と時間をお伝え致します。
-・入場後...",False,akxqeb8z19,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"・4名義中4番手
+・入場後...",False,akxqeb8z19,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"・4名義中4番手
 ・初期当選/全て該当名義(変ボ有)/有効期限内/下3桁提示可
 ・公演前日までに連絡ボードにて、待ち合わせ場所と時間をお伝え致します。
 ・入場後...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-fseebkt2lu,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,18000,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+fseebkt2lu,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,15000,"ランダム配布(後列の場合即渡しできる可能性あり)/座席未定/初期当選有効期限内/該当名義での入場
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,fseebkt2lu,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+★プラベルもしくはプライベート出品へ切替する為購入希望の方は...",False,fseebkt2lu,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布(後列の場合即渡しできる可能性あり)/座席未定/初期当選有効期限内/該当名義での入場
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-o75kdmfedx,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演日の前日までにQRコード共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,48000,"情報局先行 座席未定 該当名義 重複すり替えなし QR毎のお譲り 有効期限内 下3桁提示可能 
+★プラベルもしくはプライベート出品へ切替する為購入希望の方は...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+o75kdmfedx,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演日の前日までにQRコード共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,48000,"情報局先行 座席未定 該当名義 重複すり替えなし QR毎のお譲り 有効期限内 下3桁提示可能 
 
-公演前日までに連絡ボードにて、ログインに必要な情報をお伝え致し...",False,o75kdmfedx,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"情報局先行 座席未定 該当名義 重複すり替えなし QR毎のお譲り 有効期限内 下3桁提示可能 
+公演前日までに連絡ボードにて、ログインに必要な情報をお伝え致し...",False,o75kdmfedx,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"情報局先行 座席未定 該当名義 重複すり替えなし QR毎のお譲り 有効期限内 下3桁提示可能 
 
 公演前日までに連絡ボードにて、ログインに必要な情報をお伝え致し...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-l2h3mle8pr,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演日前日QRコード共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,0,アンビ名義,False,l2h3mle8pr,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,True,on_request,,アンビ名義,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-mwbfc558ni,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,10000,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+l2h3mle8pr,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演日前日QRコード共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,0,アンビ名義,False,l2h3mle8pr,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,True,on_request,,アンビ名義,event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+mwbfc558ni,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,10000,"ランダム配布(後列の場合即渡しできる可能性あり)/座席未定/初期当選有効期限内/該当名義での入場
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,mwbfc558ni,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+★プラベルもしくはプライベート出品へ切替する為購入希望の方は...",False,mwbfc558ni,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布(後列の場合即渡しできる可能性あり)/座席未定/初期当選有効期限内/該当名義での入場
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-ed5azmqtuo,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,9800,"同行募集【条件有り】少人数ランダム 
+★プラベルもしくはプライベート出品へ切替する為購入希望の方は...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+ed5azmqtuo,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,9800,"同行募集【条件有り】少人数ランダム 
 ☆初心者の人でも最後まで丁寧なお取引努めます☆
 
-・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",False,ed5azmqtuo,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"同行募集【条件有り】少人数ランダム 
+・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",False,ed5azmqtuo,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"同行募集【条件有り】少人数ランダム 
 ☆初心者の人でも最後まで丁寧なお取引努めます☆
 
 ・当日は開場の30分前に会場付近の指定場所に集合して頂きます。前日までに...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a \u30e9\u30f3\u30c0\u30e0\u914d\u5e03""}",2026-12
-iwu7os1hhv,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,0,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+iwu7os1hhv,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,0,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,iwu7os1hhv,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,True,on_request,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
-
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-0043wvkx96,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,0,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
-
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,0043wvkx96,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,True,on_request,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,iwu7os1hhv,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,True,on_request,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
 
 ★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-xwbva7cw5s,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,公演日前日前までにQRコード共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,55000,"情報局先行 座席未定 該当名義 重複すり替えなし QR毎のお譲り 有効期限内 下3桁提示可能 
+0043wvkx96,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,0,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
 
-公演前日までに連絡ボードにて、ログインに必要な情報をお伝え致し...",False,xwbva7cw5s,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"情報局先行 座席未定 該当名義 重複すり替えなし QR毎のお譲り 有効期限内 下3桁提示可能 
+★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,0043wvkx96,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,True,on_request,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+
+★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+xwbva7cw5s,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,公演日前日前までにQRコード共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,55000,"情報局先行 座席未定 該当名義 重複すり替えなし QR毎のお譲り 有効期限内 下3桁提示可能 
+
+公演前日までに連絡ボードにて、ログインに必要な情報をお伝え致し...",False,xwbva7cw5s,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"情報局先行 座席未定 該当名義 重複すり替えなし QR毎のお譲り 有効期限内 下3桁提示可能 
 
 公演前日までに連絡ボードにて、ログインに必要な情報をお伝え致し...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-we0tjes918,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,15000,"条件あり/ランダム配布/全てペイジー決済
+we0tjes918,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,9500,"条件あり/ランダム配布/全てペイジー決済
 全て該当名義/有効期限内
 
-・当日は、開場20分前目安に付近にて待ち合わせし、同時入場お願い致します。
-・交通機関の乱...",False,we0tjes918,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"条件あり/ランダム配布/全てペイジー決済
+⭐️プラベル移行可能ですので希望でしたらメッセージお願いします。
+
+・当日は、開場20分前...",False,we0tjes918,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"条件あり/ランダム配布/全てペイジー決済
 全て該当名義/有効期限内
 
-・当日は、開場20分前目安に付近にて待ち合わせし、同時入場お願い致します。
-・交通機関の乱...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-qcj1s99be0,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,公演前日にログイン情報共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,2,44000,"QR毎 代表同行共に該当名義(アンビボイビ名義)変更ボタンあり
+⭐️プラベル移行可能ですので希望でしたらメッセージお願いします。
 
-公演中止の際のみ、手数料を差し引いた金額を返金対応致します。",False,qcj1s99be0,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"QR毎 代表同行共に該当名義(アンビボイビ名義)変更ボタンあり
+・当日は、開場20分前...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+qcj1s99be0,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,公演前日にログイン情報共有,みかん,5.0,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:05:42,2026-12-04 07:05:42,transition_observed,sold,2,44000,"QR毎 代表同行共に該当名義(アンビボイビ名義)変更ボタンあり
 
-公演中止の際のみ、手数料を差し引いた金額を返金対応致します。",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-3g6gz4wev9,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,10000,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+公演中止の際のみ、手数料を差し引いた金額を返金対応致します。",True,qcj1s99be0,2026-12-04 06:02:17,sold_confirmed,2026-12-04 07:05:42,2026-12-04 07:03:12,public_detail,False,public_detail,sold,"QR毎 代表同行共に該当名義(アンビボイビ名義)変更ボタンあり
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",False,3g6gz4wev9,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"ランダム配布(上乗せ早渡し検討可)/座席未定/初期当選有効期限内/該当名義での入場
+公演中止の際のみ、手数料を差し引いた金額を返金対応致します。",public_detail,2026-12-04 07:05:42,True,2026-12-04 07:05:42,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": false, ""value"": """"}",2026-12
+3g6gz4wev9,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,9500,"ランダム配布(後列の場合即渡しできる可能性あり)/座席未定/初期当選有効期限内/該当名義での入場
 
-★プラベルもしくはプライベート出品へ切替する為購入希望の方はメッセージお願...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
-iro5aa5ikj,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,3日前にログイン情報の共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 06:02:17,,,listing,1,60000,"単番/初期当選/該当名義(アンビ)/変更ボタンあり/下3桁提示可
+★プラベルもしくはプライベート出品へ切替する為購入希望の方は...",False,3g6gz4wev9,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布(後列の場合即渡しできる可能性あり)/座席未定/初期当選有効期限内/該当名義での入場
 
-入場後、チケットの写真の送付だけお願いいたします。その後はサイチェン等ご自由にしていただいて...",False,iro5aa5ikj,2026-12-04 06:02:17,active,2026-12-04 06:02:17,,event_api,,event_api,,"単番/初期当選/該当名義(アンビ)/変更ボタンあり/下3桁提示可
+★プラベルもしくはプライベート出品へ切替する為購入希望の方は...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+iro5aa5ikj,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,3日前にログイン情報の共有,,,,QR,2026-12-04 06:02:17,scrape_observed,2026-12-04 07:03:12,,,listing,1,60000,"単番/QR毎/初期当選/該当名義(アンビ)/変更ボタンあり/下3桁提示可
 
-入場後、チケットの写真の送付だけお願いいたします。その後はサイチェン等ご自由にしていただいて...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+入場後、チケットの写真の送付だけお願いいたします。その後はサイチェン等ご自由にしてい...",False,iro5aa5ikj,2026-12-04 06:02:17,active,2026-12-04 07:03:12,,event_api,,event_api,,"単番/QR毎/初期当選/該当名義(アンビ)/変更ボタンあり/下3桁提示可
+
+入場後、チケットの写真の送付だけお願いいたします。その後はサイチェン等ご自由にしてい...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+795hgnu4my,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,同行,,,,番手 / 同行,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,40000,"該当名義/単番/2名義中2番手/すり替えなし/下3桁提示可能
+
+公演中止以外のいかなる場合においても返金はいたしません。
+端末をお貸ししての入場となります。
+身...",False,795hgnu4my,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"該当名義/単番/2名義中2番手/すり替えなし/下3桁提示可能
+
+公演中止以外のいかなる場合においても返金はいたしません。
+端末をお貸ししての入場となります。
+身...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+zhctwwe9hy,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,開場15-30分前に集合し、同時入場,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,14000,"情報局先行/座席未定/ランダム配布/公演中止の際には、手数料を差し引いた全額を返金します。
+
+公演当日、開場時間15〜30分前に会場付近で待ち合わせをし、同時入...",False,zhctwwe9hy,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"情報局先行/座席未定/ランダム配布/公演中止の際には、手数料を差し引いた全額を返金します。
+
+公演当日、開場時間15〜30分前に会場付近で待ち合わせをし、同時入...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+oitxu3yflc,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,none,同時入場,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,9300,"ランダム配布(単番優先)
+
+プラベル移行可能な方優先(手数料分の差額値下げ可)
+初心者の方にも安心していただけるよう、最後まで丁寧なお取引を心がけます。
+
+・当...",False,oitxu3yflc,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布(単番優先)
+
+プラベル移行可能な方優先(手数料分の差額値下げ可)
+初心者の方にも安心していただけるよう、最後まで丁寧なお取引を心がけます。
+
+・当...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+qgtifn6j0z,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,25000,"5名義中4番手/下三桁提示可能/すり替えなし/有効期限内/初期当選/
+
+復活当選や制作開放等によって名義数が増えた場合も事前に必ずお伝えした会員番号の名義の中か...",False,qgtifn6j0z,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"5名義中4番手/下三桁提示可能/すり替えなし/有効期限内/初期当選/
+
+復活当選や制作開放等によって名義数が増えた場合も事前に必ずお伝えした会員番号の名義の中か...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+j253easxqf,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,少人数ランダム配布,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,15000,"⭐️少人数ランダム配布⭐️
+
+公演当日、30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は日にち近くなりましたら取引連絡に...",False,j253easxqf,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"⭐️少人数ランダム配布⭐️
+
+公演当日、30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は日にち近くなりましたら取引連絡に...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+7mc5xg5xpy,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,公演日前日までにQRコード共有,,,,QR,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,50000,"FC先行/初期当選/有効期限内Lilかんさい該当名義/QR毎のお譲り/変更ボタンあり/郵送物戻りなし/着ブロ指定なし/下3桁提示可能/座席未定
+
+公演前日夜まで...",False,7mc5xg5xpy,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"FC先行/初期当選/有効期限内Lilかんさい該当名義/QR毎のお譲り/変更ボタンあり/郵送物戻りなし/着ブロ指定なし/下3桁提示可能/座席未定
+
+公演前日夜まで...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+fdaqisv04b,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,公演日前日にログイン情報共有,,,,QR,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,60000,"単番QR/初期当選/大西名義/有効期限内/すり替えなし/下3桁提示可能
+
+当日の同意チェックは買い手様でお願いいたします。
+本人確認やランダムエラーなど公演中止...",False,fdaqisv04b,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"単番QR/初期当選/大西名義/有効期限内/すり替えなし/下3桁提示可能
+
+当日の同意チェックは買い手様でお願いいたします。
+本人確認やランダムエラーなど公演中止...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+mifz5iz26q,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,同時入場,,,,番手,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,43000,"2名義中2番手/該当名義/初期当選/有効期限内/すり替えなし/下3桁提示可/過去エラー等なし
+
+【当日の入場について】
+・18歳以上の日本人女性の方以外のご購入...",False,mifz5iz26q,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"2名義中2番手/該当名義/初期当選/有効期限内/すり替えなし/下3桁提示可/過去エラー等なし
+
+【当日の入場について】
+・18歳以上の日本人女性の方以外のご購入...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+10ujn9t38e,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,ランダム配布,,,,,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,15000,"2-3名義少人数ランダム配布
+
+ご購入後はこちらからの連絡を待たずに苗字（偽名可）とお電話番号のご連絡をお願いします。
+
+複数名義所持しているため、入場後チケッ...",False,10ujn9t38e,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"2-3名義少人数ランダム配布
+
+ご購入後はこちらからの連絡を待たずに苗字（偽名可）とお電話番号のご連絡をお願いします。
+
+複数名義所持しているため、入場後チケッ...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+z2167zcmng,,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,30000,"5名義中3番手/下三桁提示可能/すり替えなし/有効期限内/初期当選/
+
+復活当選や制作開放等によって名義数が増えた場合も事前に必ずお伝えした会員番号の名義の中か...",False,z2167zcmng,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"5名義中3番手/下三桁提示可能/すり替えなし/有効期限内/初期当選/
+
+復活当選や制作開放等によって名義数が増えた場合も事前に必ずお伝えした会員番号の名義の中か...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+8ywcom5grd,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,30000,"FC先行/2名義中2番手/初期当選/すり替えなし/下3桁提示可能/着ブロ含む/有効期限内/該当名義/コンビニ支払
+
+・プライベート出品に切り替えてのお譲りになり...",False,8ywcom5grd,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"FC先行/2名義中2番手/初期当選/すり替えなし/下3桁提示可能/着ブロ含む/有効期限内/該当名義/コンビニ支払
+
+・プライベート出品に切り替えてのお譲りになり...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+jbjhis9ir6,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,none,同行,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,9300,"ランダム配布(単番優先)
+
+プラベル移行可能な方優先(手数料分の差額値下げ可)
+初心者の方にも安心していただけるよう、最後まで丁寧なお取引を心がけます。
+
+・当...",False,jbjhis9ir6,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布(単番優先)
+
+プラベル移行可能な方優先(手数料分の差額値下げ可)
+初心者の方にも安心していただけるよう、最後まで丁寧なお取引を心がけます。
+
+・当...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+iecjv5bhde,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,少人数ランダム配布,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,15000,"⭐️少人数ランダム配布⭐️
+
+公演当日、30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は日にち近くなりましたら取引連絡に...",False,iecjv5bhde,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"⭐️少人数ランダム配布⭐️
+
+公演当日、30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は日にち近くなりましたら取引連絡に...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+gs81x9rirp,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,electronic,female,手渡し,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,17000,"⭐️購入希望の方はプライベートモードに切り替えますので気軽にメッセージ下さい⭐️
+
+・入場時間の30分〜1時間前までに会場付近に集合できる方でお願いします。複数...",False,gs81x9rirp,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"⭐️購入希望の方はプライベートモードに切り替えますので気軽にメッセージ下さい⭐️
+
+・入場時間の30分〜1時間前までに会場付近に集合できる方でお願いします。複数...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u2b50\ufe0f\u5c11\u4eba\u6570\u30e9\u30f3\u30c0\u30e0\u914d\u5e03\u2b50\ufe0f""}",2026-12
+gytb4qfcu0,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演日1日前までにQRコード共有,,,,QR,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,44000,"初期当選/QR毎/下3桁提示可能/有効期限内/着ブロ指定なし/
+
+・公演日前日にログイン情報をお伝えします。
+・同意チェックは入場時、ご購入者様ご自身でお願いい...",False,gytb4qfcu0,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"初期当選/QR毎/下3桁提示可能/有効期限内/着ブロ指定なし/
+
+・公演日前日にログイン情報をお伝えします。
+・同意チェックは入場時、ご購入者様ご自身でお願いい...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+0qhttkz8xh,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演2日前に入場に必要な情報をお送りいたします,,,,QR,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,45000,"FC先行/QR毎/座席未定/下三桁提示可/すり替えなし/有効期限内/該当名義
+公演中止以外の本人確認、ランダムエラー、体調不良、その他エラー等キャンセルは出来ま...",False,0qhttkz8xh,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"FC先行/QR毎/座席未定/下三桁提示可/すり替えなし/有効期限内/該当名義
+公演中止以外の本人確認、ランダムエラー、体調不良、その他エラー等キャンセルは出来ま...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+fsp9k0kpx8,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,25000,"FC先行/2名義中2番手/初期当選/すり替えなし/下3桁提示可能/有効期限内/該当名義/コンビニ支払
+
+・プライベート出品に切り替えてのお譲りになります。
+・お...",False,fsp9k0kpx8,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"FC先行/2名義中2番手/初期当選/すり替えなし/下3桁提示可能/有効期限内/該当名義/コンビニ支払
+
+・プライベート出品に切り替えてのお譲りになります。
+・お...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+zjzyu9exb1,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,手渡し,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,18000,"⭐️購入希望の方はプライベートモードに切り替えますので気軽にメッセージ下さい⭐️
+
+・入場時間の30分〜1時間前までに会場付近に集合できる方でお願いします。複数...",False,zjzyu9exb1,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"⭐️購入希望の方はプライベートモードに切り替えますので気軽にメッセージ下さい⭐️
+
+・入場時間の30分〜1時間前までに会場付近に集合できる方でお願いします。複数...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u6307\u5b9a\u5e2d\u306e\u307f""}",2026-12
+xrfbago9bt,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,公演2日前に入場に必要な情報をお送りいたします,,,,QR,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,45000,"FC先行/QR毎/座席未定/下三桁提示可/すり替えなし/有効期限内/該当名義
+公演中止以外の本人確認、ランダムエラー、体調不良、その他エラー等キャンセルは出来ま...",False,xrfbago9bt,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"FC先行/QR毎/座席未定/下三桁提示可/すり替えなし/有効期限内/該当名義
+公演中止以外の本人確認、ランダムエラー、体調不良、その他エラー等キャンセルは出来ま...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+367nzvj2ar,,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,electronic,female,少人数ランダム配布,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,15000,"⭐️少人数ランダム配布⭐️
+
+公演当日、30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は日にち近くなりましたら取引連絡に...",False,367nzvj2ar,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"⭐️少人数ランダム配布⭐️
+
+公演当日、30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は日にち近くなりましたら取引連絡に...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+90mpmh3b3p,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演前日までにログイン情報共有,,,,QR,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,55000,"QR毎、初期当選、有効期限内、すり替えなし、渡邉名義、変更ボタンあり、下3桁提示可
+公演前日にログイン情報を共有いたします。同意チェックはご購入者様が行い、ご自...",False,90mpmh3b3p,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"QR毎、初期当選、有効期限内、すり替えなし、渡邉名義、変更ボタンあり、下3桁提示可
+公演前日にログイン情報を共有いたします。同意チェックはご購入者様が行い、ご自...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+aygoxlmaxd,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,少人数ランダム配布,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,15000,"⭐️少人数ランダム配布⭐️
+
+公演当日、30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は日にち近くなりましたら取引連絡に...",False,aygoxlmaxd,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"⭐️少人数ランダム配布⭐️
+
+公演当日、30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は日にち近くなりましたら取引連絡に...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+r7i1qn6k1z,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,8900,"少人数ランダム配布
+
+公演当日、開場30分前に当方が指定した集合場所に集合し、同時入場をして頂きます。待ち合わせ時間、場所の詳細は、日付が近くなりましたらご連絡...",False,r7i1qn6k1z,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"少人数ランダム配布
+
+公演当日、開場30分前に当方が指定した集合場所に集合し、同時入場をして頂きます。待ち合わせ時間、場所の詳細は、日付が近くなりましたらご連絡...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+5xh8b1p1bk,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,none,同時入場,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,9300,"ランダム配布(単番優先)
+
+プラベル移行可能な方優先(手数料分の差額値下げ可)
+初心者の方にも安心していただけるよう、最後まで丁寧なお取引を心がけます。
+
+・当...",False,5xh8b1p1bk,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布(単番優先)
+
+プラベル移行可能な方優先(手数料分の差額値下げ可)
+初心者の方にも安心していただけるよう、最後まで丁寧なお取引を心がけます。
+
+・当...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+65r2qswmsx,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,8900,"少人数ランダム配布
+
+公演当日、開場30分前に当方が指定した集合場所に集合し、同時入場をして頂きます。待ち合わせ時間、場所の詳細は、日付が近くなりましたらご連絡...",False,65r2qswmsx,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"少人数ランダム配布
+
+公演当日、開場30分前に当方が指定した集合場所に集合し、同時入場をして頂きます。待ち合わせ時間、場所の詳細は、日付が近くなりましたらご連絡...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+bdawdklvyn,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,公演2日前に入場に必要な情報をお送りいたします,,,,QR,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,45000,"FC先行/QR毎/座席未定/下三桁提示可/すり替えなし/有効期限内/該当名義
+公演中止以外の本人確認、ランダムエラー、体調不良、その他エラー等キャンセルは出来ま...",False,bdawdklvyn,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"FC先行/QR毎/座席未定/下三桁提示可/すり替えなし/有効期限内/該当名義
+公演中止以外の本人確認、ランダムエラー、体調不良、その他エラー等キャンセルは出来ま...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+e8ghib02wa,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,QRごと,,,,,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,60000,"QRのため座席未定/下3桁提示可能/すり替えなし/重複なし/大西名義変更ボタンあり
+
+公演日前日になったらログインに必要な情報をお伝えしますのでご自身の端末で入...",False,e8ghib02wa,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"QRのため座席未定/下3桁提示可能/すり替えなし/重複なし/大西名義変更ボタンあり
+
+公演日前日になったらログインに必要な情報をお伝えしますのでご自身の端末で入...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+m20ptsc21x,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,40000,"ご覧いただきありがとうございます。
+⭐️2名義中1番手同行⭐️
+初期当選/有効期限内/すり替えなし/郵便物戻りなし/下3桁の提示が可能
+
+当日は会場付近で待ち合...",False,m20ptsc21x,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"ご覧いただきありがとうございます。
+⭐️2名義中1番手同行⭐️
+初期当選/有効期限内/すり替えなし/郵便物戻りなし/下3桁の提示が可能
+
+当日は会場付近で待ち合...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+6gflxsixxn,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,35000,"ご覧いただきありがとうございます。
+⭐️2名義中2番手⭐️
+初期当選/有効期限内/すり替えなし/郵便物戻りなし/下3桁の提示が可能
+
+当日は会場付近で待ち合わせ...",False,6gflxsixxn,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"ご覧いただきありがとうございます。
+⭐️2名義中2番手⭐️
+初期当選/有効期限内/すり替えなし/郵便物戻りなし/下3桁の提示が可能
+
+当日は会場付近で待ち合わせ...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+3v38onqeff,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,electronic,none,ランダム配布,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,7500,"⭐️ランダム
+＊必ず下記ご一読お願い致します。
+*   日本語が問題なく使用可能でランダム配布が理解でき、こちらの指示に従って下さる方でしたら男性、未成年（高校...",False,3v38onqeff,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"⭐️ランダム
+＊必ず下記ご一読お願い致します。
+*   日本語が問題なく使用可能でランダム配布が理解でき、こちらの指示に従って下さる方でしたら男性、未成年（高校...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+i0hr6y8fwg,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,43000,"初期当選/期限内/下3桁提示可/いずれも該当名義/過去エラーなし
+
+以下の内容をご了承頂ける方のみ購入お願い致します。
+
+  ・2名義中2番手でのお譲りになりま...",False,i0hr6y8fwg,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"初期当選/期限内/下3桁提示可/いずれも該当名義/過去エラーなし
+
+以下の内容をご了承頂ける方のみ購入お願い致します。
+
+  ・2名義中2番手でのお譲りになりま...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+x8vkn8tu19,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,同行,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,52000,"永岡担不可/同行 / 初期当選 / 該当名義 / 有効期限内 / すり替えなし
+会場付近で待ち合わせ / 集合詳細は取引後に連絡
+日本語の通じる女性のみ /代理...",False,x8vkn8tu19,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"永岡担不可/同行 / 初期当選 / 該当名義 / 有効期限内 / すり替えなし
+会場付近で待ち合わせ / 集合詳細は取引後に連絡
+日本語の通じる女性のみ /代理...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+3nilixp1an,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,25000,"FC先行/3名義中3番手/初期当選/すり替えなし/下3桁提示可能/有効期限内/該当名義/コンビニ支払
+
+・プライベート出品に切り替えてのお取引になります。
+・お...",False,3nilixp1an,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"FC先行/3名義中3番手/初期当選/すり替えなし/下3桁提示可能/有効期限内/該当名義/コンビニ支払
+
+・プライベート出品に切り替えてのお取引になります。
+・お...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+ncnhsnmoui,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,番手,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,32000,"FC先行/3名義中2番手/初期当選/すり替えなし/下3桁提示可能/有効期限内/該当名義/コンビニ支払
+
+・プライベート出品に切り替えてのお譲りになります。
+・お...",False,ncnhsnmoui,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"FC先行/3名義中2番手/初期当選/すり替えなし/下3桁提示可能/有効期限内/該当名義/コンビニ支払
+
+・プライベート出品に切り替えてのお譲りになります。
+・お...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+pr6kuopcz8,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同時入場,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,9300,"ランダム配布(単番優先)
+
+プラベル移行可能な方優先(手数料分の差額値下げ可)
+初心者の方にも安心していただけるよう、最後まで丁寧なお取引を心がけます。
+
+・当...",False,pr6kuopcz8,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"ランダム配布(単番優先)
+
+プラベル移行可能な方優先(手数料分の差額値下げ可)
+初心者の方にも安心していただけるよう、最後まで丁寧なお取引を心がけます。
+
+・当...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,"{""isSpecified"": true, ""value"": ""\u5ea7\u5e2d\u672a\u5b9a""}",2026-12
+gw09m0hvtg,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,少人数ランダム配布,,,,ランダム,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,15000,"⭐️少人数ランダム配布⭐️
+
+公演当日、30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は日にち近くなりましたら取引連絡に...",False,gw09m0hvtg,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"⭐️少人数ランダム配布⭐️
+
+公演当日、30分前に会場付近で待ち合わせをし、同時入場していただきます。
+集合場所や時間等の詳細は日にち近くなりましたら取引連絡に...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+pjitch9vc1,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,前日にログイン情報共有,,,,QR,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,52000,"情報局先行/座席未定/斗亜名義/重複すり替えなし/お取引成立後即下3桁提示可/過去エラーなし
+
+公演前日にログイン情報共有いたします。
+入場後は受け取り評価と速...",False,pjitch9vc1,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"情報局先行/座席未定/斗亜名義/重複すり替えなし/お取引成立後即下3桁提示可/過去エラーなし
+
+公演前日にログイン情報共有いたします。
+入場後は受け取り評価と速...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+6ldmkhby3w,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,公演日1日前までにQRコード共有,,,,QR,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,2,47000,"初期当選/QR毎/下3桁提示可能/有効期限内/着ブロ指定なし/
+
+・公演日前日にログイン情報をお伝えします。
+・同意チェックは入場時、ご購入者様ご自身でお願いい...",False,6ldmkhby3w,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"初期当選/QR毎/下3桁提示可能/有効期限内/着ブロ指定なし/
+
+・公演日前日にログイン情報をお伝えします。
+・同意チェックは入場時、ご購入者様ご自身でお願いい...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
+raq1wgahii,,uCrRWj0eq5CaX6pN4FJY,2027-01-05,17:00,大阪城ホール,electronic,female,同行,,,,同行,2026-12-04 07:03:12,scrape_observed,2026-12-04 07:03:12,,,listing,1,70000,"初期当選/該当名義(アンビ)/変更ボタンあり/下3桁提示可/同行/代表者本人確認対応可
+
+開演30分前に会場付近集合後入場その後はサイチェン等ご自由にしていただ...",False,raq1wgahii,2026-12-04 07:03:12,active,2026-12-04 07:03:12,,event_api,,event_api,,"初期当選/該当名義(アンビ)/変更ボタンあり/下3桁提示可/同行/代表者本人確認対応可
+
+開演30分前に会場付近集合後入場その後はサイチェン等ご自由にしていただ...",event_api_preview,,False,,uCrRWj0eq5CaX6pN4FJY,,2026-12
