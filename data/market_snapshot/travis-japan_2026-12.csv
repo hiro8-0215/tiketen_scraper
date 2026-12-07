@@ -1,5 +1,5 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2026-12,travis-japan-jewelry-basket,2027-01-04,18:00,横浜アリーナ,724,130,130,220,711,576,77,35453.3253968254,18000,100000,4,9,36265.78041958042,18000,100000
+2026-12,travis-japan-jewelry-basket,2027-01-04,18:00,横浜アリーナ,724,130,130,220,711,575,78,35453.3253968254,18000,100000,4,9,36265.78041958042,18000,100000
 2026-12,travis-japan-jewelry-basket,2027-01-05,13:00,横浜アリーナ,348,53,53,83,339,282,2,35705.882352941175,500,80000,1,8,35698.82352941176,500,80000
 2026-12,travis-japan-jewelry-basket,2027-01-05,18:00,横浜アリーナ,453,67,67,105,446,376,2,44352.74193548387,21800,100000,2,5,44921.49082568807,20000,100000
 2026-12,travis-japan-jewelry-basket,2027-01-06,18:00,横浜アリーナ,469,71,71,108,462,390,1,36450.94117647059,18000,80000,1,6,37181.95614035088,17000,80000
