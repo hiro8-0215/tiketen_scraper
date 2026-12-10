@@ -1,5 +1,5 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2026-12,endless-shock-memories-continue,2026-12-11,18:00,札幌文化芸術劇場 hitaru,10,1,1,1,8,6,6,6000.0,6000,6000,0,2,9050.0,6000,15000
+2026-12,endless-shock-memories-continue,2026-12-11,18:00,札幌文化芸術劇場 hitaru,10,0,0,0,7,6,6,0.0,0,0,1,2,9050.0,6000,15000
 2026-12,endless-shock-memories-continue,2026-12-12,13:00,札幌文化芸術劇場 hitaru,7,1,1,1,6,5,4,17500.0,17500,17500,0,1,16571.428571428572,11000,17500
 2026-12,endless-shock-memories-continue,2026-12-12,18:00,札幌文化芸術劇場 hitaru,9,1,1,1,7,6,11,14500.0,14500,14500,1,1,15833.333333333334,12000,18500
 2026-12,endless-shock-memories-continue,2026-12-18,18:00,仙台銀行ホール イズミティ21 大ホール,6,1,1,1,5,4,8,25000.0,25000,25000,0,1,25166.666666666668,25000,25500
