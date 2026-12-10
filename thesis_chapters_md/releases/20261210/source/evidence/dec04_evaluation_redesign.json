@@ -1,0 +1,486 @@
+{
+  "schema": "dec04_development_outcome_redesign_v1",
+  "scope": "same_archived_window_not_new_holdout",
+  "origin_jst": "2026-11-27T13:04:47+09:00",
+  "endpoint_jst": "2026-12-04T14:05:23+09:00",
+  "origin_commit": "60bd50661638fee4bf849cf6a485e42c1b75b8e4",
+  "endpoint_commit": "80d828529d582b7afd10550e6ee14415250d8521",
+  "reference_sha256": "872bf57385d1a478580efda8f3fe2830aea7ec2d13679c8c7b35c0df2161ecef",
+  "source_receipt_sha256": "4dfe0711fb84659378f9ec11da8ad5a00adfbe76df078068cdfc2dc705fcfaf2",
+  "reference_price_outcome_count_unchanged": 53,
+  "state_at_horizon": {
+    "1": {
+      "total": 5514,
+      "confirmed": 271,
+      "confirmed_rate": 0.049147624229234674,
+      "unknown": 5243,
+      "counts": {
+        "0": 148,
+        "1": 39,
+        "2": 84
+      },
+      "confirmed_events": 17,
+      "positive_events": 9
+    },
+    "3": {
+      "total": 5514,
+      "confirmed": 186,
+      "confirmed_rate": 0.03373231773667029,
+      "unknown": 5328,
+      "counts": {
+        "0": 95,
+        "1": 31,
+        "2": 60
+      },
+      "confirmed_events": 15,
+      "positive_events": 9
+    },
+    "5": {
+      "total": 5514,
+      "confirmed": 164,
+      "confirmed_rate": 0.02974247370330069,
+      "unknown": 5350,
+      "counts": {
+        "0": 70,
+        "1": 31,
+        "2": 63
+      },
+      "confirmed_events": 15,
+      "positive_events": 9
+    },
+    "7": {
+      "total": 5514,
+      "confirmed": 105,
+      "confirmed_rate": 0.019042437431991296,
+      "unknown": 5409,
+      "counts": {
+        "0": 19,
+        "1": 25,
+        "2": 61
+      },
+      "confirmed_events": 14,
+      "positive_events": 8
+    }
+  },
+  "sale_before_show": {
+    "1": {
+      "total": 5514,
+      "confirmed": 333,
+      "confirmed_rate": 0.06039173014145811,
+      "unknown": 5181,
+      "counts": {
+        "0": 287,
+        "1": 46,
+        "2": 0
+      },
+      "confirmed_events": 17,
+      "positive_events": 9,
+      "reasons": {
+        "no_verified_terminal_or_active_at_cutoff": 5181,
+        "same_active_listing_witness_at_or_after_cutoff": 182,
+        "confirmed_withdrawal_as_competing_outcome": 105,
+        "sale_confirmed_before_show_and_by_horizon": 46
+      },
+      "sold_before_early_performance": 7
+    },
+    "3": {
+      "total": 5514,
+      "confirmed": 317,
+      "confirmed_rate": 0.05749002538991658,
+      "unknown": 5197,
+      "counts": {
+        "0": 262,
+        "1": 55,
+        "2": 0
+      },
+      "confirmed_events": 17,
+      "positive_events": 11,
+      "reasons": {
+        "no_verified_terminal_or_active_at_cutoff": 5197,
+        "same_active_listing_witness_at_or_after_cutoff": 135,
+        "confirmed_withdrawal_as_competing_outcome": 127,
+        "sale_confirmed_before_show_and_by_horizon": 55
+      },
+      "sold_before_early_performance": 24
+    },
+    "5": {
+      "total": 5514,
+      "confirmed": 300,
+      "confirmed_rate": 0.0544069640914037,
+      "unknown": 5214,
+      "counts": {
+        "0": 244,
+        "1": 56,
+        "2": 0
+      },
+      "confirmed_events": 17,
+      "positive_events": 11,
+      "reasons": {
+        "no_verified_terminal_or_active_at_cutoff": 5214,
+        "confirmed_withdrawal_as_competing_outcome": 134,
+        "same_active_listing_witness_at_or_after_cutoff": 110,
+        "sale_confirmed_before_show_and_by_horizon": 56
+      },
+      "sold_before_early_performance": 25
+    },
+    "7": {
+      "total": 5514,
+      "confirmed": 253,
+      "confirmed_rate": 0.04588320638375045,
+      "unknown": 5261,
+      "counts": {
+        "0": 197,
+        "1": 56,
+        "2": 0
+      },
+      "confirmed_events": 17,
+      "positive_events": 11,
+      "reasons": {
+        "no_verified_terminal_or_active_at_cutoff": 5261,
+        "confirmed_withdrawal_as_competing_outcome": 137,
+        "same_active_listing_witness_at_or_after_cutoff": 60,
+        "sale_confirmed_before_show_and_by_horizon": 56
+      },
+      "sold_before_early_performance": 31
+    }
+  },
+  "alternative": {
+    "strict": {
+      "horizons": {
+        "1": {
+          "total": 5514,
+          "confirmed": 5,
+          "confirmed_rate": 0.0009067827348567283,
+          "unknown": 5509,
+          "counts": {
+            "0": 5,
+            "1": 0,
+            "2": 0
+          },
+          "confirmed_events": 2,
+          "positive_events": 0
+        },
+        "3": {
+          "total": 5514,
+          "confirmed": 4,
+          "confirmed_rate": 0.0007254261878853826,
+          "unknown": 5510,
+          "counts": {
+            "0": 4,
+            "1": 0,
+            "2": 0
+          },
+          "confirmed_events": 2,
+          "positive_events": 0
+        },
+        "5": {
+          "total": 5514,
+          "confirmed": 2,
+          "confirmed_rate": 0.0003627130939426913,
+          "unknown": 5512,
+          "counts": {
+            "0": 2,
+            "1": 0,
+            "2": 0
+          },
+          "confirmed_events": 2,
+          "positive_events": 0
+        },
+        "7": {
+          "total": 5514,
+          "confirmed": 2,
+          "confirmed_rate": 0.0003627130939426913,
+          "unknown": 5512,
+          "counts": {
+            "0": 2,
+            "1": 0,
+            "2": 0
+          },
+          "confirmed_events": 2,
+          "positive_events": 0
+        }
+      },
+      "reasons": {
+        "1": {
+          "source_price_or_conditions_unverified": 5319,
+          "unresolved_potentially_cheaper_arrival": 75,
+          "performance_not_after_horizon": 115,
+          "covered_no_matching_offer": 5
+        },
+        "3": {
+          "source_price_or_conditions_unverified": 5055,
+          "unresolved_potentially_cheaper_arrival": 38,
+          "performance_not_after_horizon": 417,
+          "covered_no_matching_offer": 4
+        },
+        "5": {
+          "source_price_or_conditions_unverified": 5015,
+          "unresolved_potentially_cheaper_arrival": 40,
+          "performance_not_after_horizon": 457,
+          "covered_no_matching_offer": 2
+        },
+        "7": {
+          "source_price_or_conditions_unverified": 4954,
+          "unresolved_potentially_cheaper_arrival": 38,
+          "performance_not_after_horizon": 520,
+          "covered_no_matching_offer": 2
+        }
+      },
+      "required_conditions": [
+        "event",
+        "performance_date_time_venue",
+        "quantity",
+        "seat_tier",
+        "handover_channel",
+        "handover_timing"
+      ]
+    },
+    "public_show": {
+      "horizons": {
+        "1": {
+          "total": 5514,
+          "confirmed": 109,
+          "confirmed_rate": 0.019767863619876678,
+          "unknown": 5405,
+          "counts": {
+            "0": 109,
+            "1": 0,
+            "2": 0
+          },
+          "confirmed_events": 14,
+          "positive_events": 0
+        },
+        "3": {
+          "total": 5514,
+          "confirmed": 93,
+          "confirmed_rate": 0.016866158868335146,
+          "unknown": 5421,
+          "counts": {
+            "0": 93,
+            "1": 0,
+            "2": 0
+          },
+          "confirmed_events": 12,
+          "positive_events": 0
+        },
+        "5": {
+          "total": 5514,
+          "confirmed": 84,
+          "confirmed_rate": 0.015233949945593036,
+          "unknown": 5430,
+          "counts": {
+            "0": 84,
+            "1": 0,
+            "2": 0
+          },
+          "confirmed_events": 12,
+          "positive_events": 0
+        },
+        "7": {
+          "total": 5514,
+          "confirmed": 77,
+          "confirmed_rate": 0.013964454116793616,
+          "unknown": 5437,
+          "counts": {
+            "0": 77,
+            "1": 0,
+            "2": 0
+          },
+          "confirmed_events": 11,
+          "positive_events": 0
+        }
+      },
+      "reasons": {
+        "1": {
+          "unresolved_potentially_cheaper_arrival": 5160,
+          "source_price_or_conditions_unverified": 130,
+          "covered_no_matching_offer": 109,
+          "performance_not_after_horizon": 115
+        },
+        "3": {
+          "unresolved_potentially_cheaper_arrival": 4876,
+          "source_price_or_conditions_unverified": 128,
+          "covered_no_matching_offer": 93,
+          "performance_not_after_horizon": 417
+        },
+        "5": {
+          "unresolved_potentially_cheaper_arrival": 4847,
+          "source_price_or_conditions_unverified": 126,
+          "covered_no_matching_offer": 84,
+          "performance_not_after_horizon": 457
+        },
+        "7": {
+          "unresolved_potentially_cheaper_arrival": 4792,
+          "source_price_or_conditions_unverified": 125,
+          "covered_no_matching_offer": 77,
+          "performance_not_after_horizon": 520
+        }
+      },
+      "required_conditions": [
+        "event",
+        "quantity",
+        "performance"
+      ]
+    },
+    "public_event_series": {
+      "horizons": {
+        "1": {
+          "total": 5514,
+          "confirmed": 5168,
+          "confirmed_rate": 0.9372506347479144,
+          "unknown": 346,
+          "counts": {
+            "0": 113,
+            "1": 5055,
+            "2": 0
+          },
+          "confirmed_events": 17,
+          "positive_events": 14
+        },
+        "3": {
+          "total": 5514,
+          "confirmed": 4925,
+          "confirmed_rate": 0.8931809938338774,
+          "unknown": 589,
+          "counts": {
+            "0": 96,
+            "1": 4829,
+            "2": 0
+          },
+          "confirmed_events": 16,
+          "positive_events": 13
+        },
+        "5": {
+          "total": 5514,
+          "confirmed": 4929,
+          "confirmed_rate": 0.8939064200217628,
+          "unknown": 585,
+          "counts": {
+            "0": 87,
+            "1": 4842,
+            "2": 0
+          },
+          "confirmed_events": 16,
+          "positive_events": 13
+        },
+        "7": {
+          "total": 5514,
+          "confirmed": 4866,
+          "confirmed_rate": 0.8824809575625681,
+          "unknown": 648,
+          "counts": {
+            "0": 80,
+            "1": 4786,
+            "2": 0
+          },
+          "confirmed_events": 15,
+          "positive_events": 13
+        }
+      },
+      "reasons": {
+        "1": {
+          "proven_cheaper_match": 5055,
+          "source_price_or_conditions_unverified": 126,
+          "covered_no_matching_offer": 113,
+          "unresolved_potentially_cheaper_arrival": 105,
+          "performance_not_after_horizon": 115
+        },
+        "3": {
+          "proven_cheaper_match": 4829,
+          "source_price_or_conditions_unverified": 125,
+          "covered_no_matching_offer": 96,
+          "performance_not_after_horizon": 417,
+          "unresolved_potentially_cheaper_arrival": 47
+        },
+        "5": {
+          "proven_cheaper_match": 4842,
+          "source_price_or_conditions_unverified": 123,
+          "covered_no_matching_offer": 87,
+          "performance_not_after_horizon": 457,
+          "unresolved_potentially_cheaper_arrival": 5
+        },
+        "7": {
+          "proven_cheaper_match": 4786,
+          "source_price_or_conditions_unverified": 122,
+          "covered_no_matching_offer": 80,
+          "performance_not_after_horizon": 520,
+          "unresolved_potentially_cheaper_arrival": 6
+        }
+      },
+      "required_conditions": [
+        "event",
+        "quantity"
+      ]
+    }
+  },
+  "strict_joint_buy_proxy": {
+    "1": {
+      "total": 5514,
+      "joint_confirmed": 1,
+      "offer_confirmed": 0,
+      "events": 1,
+      "illustrative_balanced_baselines_only": {
+        "0.5": {
+          "always_buy_proxy_loss_yen": 0.0,
+          "always_wait_proxy_loss_yen": 0.0
+        },
+        "0.75": {
+          "always_buy_proxy_loss_yen": 0.0,
+          "always_wait_proxy_loss_yen": 0.0
+        }
+      }
+    },
+    "3": {
+      "total": 5514,
+      "joint_confirmed": 1,
+      "offer_confirmed": 0,
+      "events": 1,
+      "illustrative_balanced_baselines_only": {
+        "0.5": {
+          "always_buy_proxy_loss_yen": 0.0,
+          "always_wait_proxy_loss_yen": 0.0
+        },
+        "0.75": {
+          "always_buy_proxy_loss_yen": 0.0,
+          "always_wait_proxy_loss_yen": 0.0
+        }
+      }
+    },
+    "5": {
+      "total": 5514,
+      "joint_confirmed": 1,
+      "offer_confirmed": 0,
+      "events": 1,
+      "illustrative_balanced_baselines_only": {
+        "0.5": {
+          "always_buy_proxy_loss_yen": 0.0,
+          "always_wait_proxy_loss_yen": 0.0
+        },
+        "0.75": {
+          "always_buy_proxy_loss_yen": 0.0,
+          "always_wait_proxy_loss_yen": 0.0
+        }
+      }
+    },
+    "7": {
+      "total": 5514,
+      "joint_confirmed": 1,
+      "offer_confirmed": 0,
+      "events": 1,
+      "illustrative_balanced_baselines_only": {
+        "0.5": {
+          "always_buy_proxy_loss_yen": 0.0,
+          "always_wait_proxy_loss_yen": 0.0
+        },
+        "0.75": {
+          "always_buy_proxy_loss_yen": 0.0,
+          "always_wait_proxy_loss_yen": 0.0
+        }
+      }
+    }
+  },
+  "new_task_model_accuracy_scored": false,
+  "real_purchase_outcomes_observed": false,
+  "trained_or_modified_existing_models": false,
+  "production_changes": false
+}

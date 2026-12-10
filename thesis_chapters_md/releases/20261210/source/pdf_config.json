@@ -1,0 +1,44 @@
+{
+  "title": "チケット二次流通市場における価格推定と購入判断支援",
+  "subtitle": "価格・需要状態・代替出品の段階別評価",
+  "author": "氏名：＿＿＿＿＿＿＿＿＿＿＿＿",
+  "affiliation": "所属：＿＿＿＿＿＿＿＿＿＿＿＿",
+  "supervisor": "＿＿＿＿＿＿＿＿＿＿＿＿",
+  "date": "2026年度　卒業研究論文",
+  "paper": "A4",
+  "margin_mm": {
+    "top": 25,
+    "bottom": 25,
+    "left": 26,
+    "right": 26
+  },
+  "body_font_size": 11,
+  "line_spacing": 1.5,
+  "show_toc": true,
+  "show_source_filenames": false,
+  "embedded_japanese_fonts": {
+    "regular": "C:/Windows/Fonts/msmincho.ttc",
+    "bold": "C:/Windows/Fonts/meiryob.ttc"
+  },
+  "input_files": [
+    "00_要旨.md",
+    "01_序論.md",
+    "02_研究背景.md",
+    "03_研究目的.md",
+    "04_研究方法.md",
+    "05_準備知識.md",
+    "06_研究内容.md",
+    "07_研究結果.md",
+    "08_考察.md",
+    "09_まとめと今後の展望.md",
+    "10_参考文献.md",
+    "11_付録.md"
+  ],
+  "output_directory": ".",
+  "output_filename": "卒業論文_章構成改訂版.pdf",
+  "toc_leading_scale": 0.89,
+  "paragraph_spacing_mm_by_file": {
+    "10_参考文献.md": 2.3
+  },
+  "keep_captioned_tables": true
+}
