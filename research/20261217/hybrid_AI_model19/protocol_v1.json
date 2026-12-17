@@ -1,0 +1,93 @@
+{
+  "id": "model19_prospective_v1",
+  "registered_on_jst": "2026-12-03",
+  "development_observations_through_jst": "2026-11-27T13:04:47+09:00",
+  "allowed_horizons_days": [1, 3, 5, 7],
+  "decision": "no automatic production promotion",
+  "final_design": {
+    "minimum_nonoverlapping_origins": 5,
+    "minimum_event_groups_pooled": 10,
+    "freeze_before_first_origin": true,
+    "same_eligible_keys_for_every_comparator": true,
+    "no_early_stop_on_positive_results": true,
+    "exclude_repeat_physical_id_and_text_group_between_development_and_test": true,
+    "block_bootstrap": {"block": "origin", "resamples": 10000, "confidence": 0.95, "seed": 20261203},
+    "sensitivity": ["leave_one_origin_out", "leave_one_event_out", "natural_cohort_coverage"]
+  },
+  "metrics": {
+    "reference_price": {
+      "comparators": ["frozen_model16", "frozen_model18", "prior_event_median"],
+      "primary": "mae_yen",
+      "minimum_confirmed_sales_pooled": 300,
+      "minimum_sales_per_origin": 30,
+      "minimum_cases_per_price_slice_pooled": 30,
+      "price_slices_yen": [5000, 50000],
+      "minimum_relative_mae_improvement_vs_model16": 0.05,
+      "minimum_absolute_mae_improvement_yen_vs_model16": 300,
+      "maximum_mape_worsening_points": 1.0,
+      "maximum_slice_mae_worsening_relative": 0.05,
+      "require_point_improvement_over_all_comparators": true,
+      "require_upper_uncertainty_bound_below_zero_vs_model16": true
+    },
+    "conditional_sale_price": {
+      "comparators": ["retain_initial_ask"],
+      "primary": "mae_yen",
+      "minimum_confirmed_sales_pooled": 300,
+      "minimum_sales_per_origin": 30,
+      "minimum_cases_per_price_slice_pooled": 30,
+      "price_slices_yen": [5000, 50000],
+      "minimum_relative_mae_improvement": 0.05,
+      "minimum_absolute_mae_improvement_yen": 200,
+      "maximum_mape_worsening_points": 1.0,
+      "maximum_slice_mae_worsening_relative": 0.05,
+      "require_upper_uncertainty_bound_below_zero": true
+    },
+    "demand": {
+      "comparators": ["archived_multiclass_recipe", "fixed_training_prior", "matching_candidate_without_price"],
+      "primary": "macro_horizon_multiclass_log_loss",
+      "minimum_pooled_count_each_confirmed_class_per_horizon": 100,
+      "minimum_known_per_origin_per_horizon": 100,
+      "minimum_relative_macro_improvement_vs_existing": 0.03,
+      "minimum_relative_macro_improvement_vs_no_price_for_adding_price": 0.02,
+      "maximum_any_horizon_log_loss_worsening": 0.02,
+      "maximum_any_horizon_brier_worsening": 0.01,
+      "maximum_any_horizon_sold_ap_drop": 0.02,
+      "require_upper_uncertainty_bound_below_zero": true
+    },
+    "alternative": {
+      "comparators": ["archived_independent_recipe", "fixed_training_prior", "matching_candidate_without_price"],
+      "primary": "macro_horizon_binary_log_loss",
+      "minimum_pooled_count_each_confirmed_class_per_horizon": 100,
+      "minimum_known_per_origin_per_horizon": 100,
+      "minimum_origins_with_each_class_per_horizon": 3,
+      "minimum_relative_macro_improvement_vs_existing": 0.03,
+      "minimum_relative_macro_improvement_vs_no_price_for_adding_price": 0.02,
+      "maximum_any_horizon_log_loss_worsening": 0.02,
+      "maximum_any_horizon_brier_worsening": 0.01,
+      "maximum_any_horizon_ap_drop": 0.02,
+      "require_upper_uncertainty_bound_below_zero": true
+    },
+    "buy_if_enabled": {
+      "comparators": ["always_wait", "always_buy", "fixed_price_only"],
+      "primary": "first_observed_offer_proxy_loss_yen",
+      "replacement_success_assumptions": [0.5, 0.75],
+      "minimum_confirmed_pooled_per_horizon": 500,
+      "minimum_confirmed_no_offer_per_horizon": 100,
+      "minimum_relative_gain_vs_best_baseline": 0.05,
+      "require_upper_uncertainty_bound_below_zero_against_all_baselines": true,
+      "requires_actual_purchase_outcomes_for_claims_about_real_purchasing": true
+    }
+  },
+  "operating_gate": {
+    "fresh_source_max_hours": 2,
+    "confirmed_no_offer_max_poll_gap_hours": 2,
+    "minimum_served_source_fraction": 0.8,
+    "max_ece_worsening": 0.02,
+    "reliability_bins": 10,
+    "max_p95_warm_seconds_per_1000_cached_listings": 5.0,
+    "separate_cold_and_semantic_latency": true,
+    "missing_critical_input_action": "abstain",
+    "unsupported_or_shifted_cohort_action": "abstain",
+    "fallback_results_reported_separately": true
+  }
+}
