@@ -1,7 +1,7 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
 2026-12,acchikocchi-ae-kanshasai,2027-01-28,14:00,大阪国際会議場グランキューブ大阪 メインホール,223,15,15,22,219,202,50,81142.71428571429,35000,200000,2,2,103637.99065420561,28000,300000
 2026-12,acchikocchi-ae-kanshasai,2027-01-28,18:00,大阪国際会議場グランキューブ大阪 メインホール,258,17,17,22,256,238,32,94588.23529411765,35000,250000,1,1,112490.234375,15000,250000
-2026-12,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,2358,443,443,619,2327,1872,0,76699.04849884527,25000,215000,11,20,75767.07806367204,10350,220000
+2026-12,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,2358,438,438,611,2326,1876,0,76772.6355140187,25000,215000,12,20,75750.50588748364,10350,220000
 2026-12,countdown-concert-2026-2027-starto-to-world,2026-12-31,22:15,東京ドーム,1087,0,0,0,1065,1060,0,0.0,0,0,12,10,76427.41926345609,5171,210000
 2026-12,mentor-longrun-director-cast-talk-2026,2026-12-05,17:30,TOHOシネマズ錦糸町 楽天地,29,0,0,0,8,0,30,0.0,0,0,6,15,64481.5,22000,170000
 2026-12,mentor-longrun-director-cast-talk-2026,2026-12-08,18:30,TOHOシネマズ 新宿,35,0,0,0,31,29,23,0.0,0,0,2,2,3657.1428571428573,1000,10000
