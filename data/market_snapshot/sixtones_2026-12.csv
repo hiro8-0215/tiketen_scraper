@@ -1,4 +1,4 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2026-12,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,3706,393,393,514,3643,3223,4,75644.1550387597,25000,210000,25,38,74917.20011086474,10341,220000
+2026-12,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,3708,393,393,515,3644,3223,4,75677.7700258398,25000,210000,26,38,74903.39529085872,10341,220000
 2026-12,countdown-concert-2026-2027-starto-to-world,2026-12-31,22:15,東京ドーム,1083,0,0,0,1061,1056,0,0.0,0,0,12,10,76458.42369668247,5171,210000
 2026-12,music-station-super-live-2026,2026-12-25,16:30,幕張イベントホール,14,0,0,0,11,8,2,0.0,0,0,0,3,151341.3,130000,180000
