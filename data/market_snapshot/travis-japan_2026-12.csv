@@ -1,5 +1,5 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2026-12,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,4124,352,352,451,4055,3671,5,77620.16426512969,27000,210000,30,39,74879.4961452375,10341,220000
+2026-12,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,4124,352,352,451,4055,3671,5,77617.28242074928,27000,210000,30,39,74879.24745088286,10341,220000
 2026-12,countdown-concert-2026-2027-starto-to-world,2026-12-31,22:15,東京ドーム,1085,0,0,0,1063,1058,0,0.0,0,0,12,10,76495.87228003785,5171,210000
 2026-12,music-station-super-live-2026,2026-12-25,16:30,幕張イベントホール,14,0,0,0,11,8,2,0.0,0,0,0,3,151341.3,130000,180000
 2026-12,travis-japan-jewelry-basket,2027-01-04,18:00,横浜アリーナ,3920,166,166,253,3891,3715,81,29325.555555555555,12500,75000,6,23,32980.347139528865,1350,180000
