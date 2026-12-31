@@ -42836,20 +42836,23 @@ lsg9j8mcgi,,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京�
 【Aぇ! group×2】
 
 公演当日、開場時間40分前...",event_api_preview,,False,,dots_35da54669dd4e91e3f35a59e65fa8a63,,2026-12
-vmmg5dmu7i,,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,electronic,female,公演当日QRコード共有,,,,QR,2026-12-31 02:02:59,scrape_observed,2026-12-31 13:03:03,,,listing,2,200000,"QR毎/ST名義/有効期限内/着ブロなし/郵送物戻りなし/過去エラー等なし/サイチェン可/下3桁提示可
+vmmg5dmu7i,,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,electronic,female,公演当日QRコード共有,,5.0,,QR,2026-12-31 02:02:59,scrape_observed,2026-12-31 13:03:03,,,listing,2,200000,"QR毎/ST名義/有効期限内/着ブロなし/郵送物戻りなし/過去エラー等なし/サイチェン可/下3桁提示可
 
 プライベート出品、プラベル通し優先
 
-公演当日になりま...",False,vmmg5dmu7i,2026-12-31 02:02:59,active,2026-12-31 13:03:03,,event_api,,event_api,,"QR毎/ST名義/有効期限内/着ブロなし/郵送物戻りなし/過去エラー等なし/サイチェン可/下3桁提示可
+公演当日になりましたらログイン情報お伝えいたします。入場後すぐに受け取り評価お願いいたします。
+公演中止以外ランダムエラー、交通機関の遅れ、出演者変更、公演途中中止等如何なる場合も返金不可になります。
+日本語での会話可能な方のみ
+購入された場合上記全て同意したものとさせていただきます。",True,vmmg5dmu7i,2026-12-31 02:02:59,expired,2026-12-31 14:05:44,2026-12-31 14:02:53,public_detail,False,public_detail,expired,"QR毎/ST名義/有効期限内/着ブロなし/郵送物戻りなし/過去エラー等なし/サイチェン可/下3桁提示可
 
 プライベート出品、プラベル通し優先
 
-公演当日になりま...",event_api_preview,,False,,dots_35da54669dd4e91e3f35a59e65fa8a63,,2026-12
+公演当日になりま...",public_detail,2026-12-31 14:05:44,True,2026-12-31 14:05:44,dots_35da54669dd4e91e3f35a59e65fa8a63,"{""isSpecified"": false, ""value"": """"}",2026-12
 np9oqu7sic,,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,electronic,female,公演日にQRコード共有,,,,QR,2026-12-31 02:02:59,scrape_observed,2026-12-31 13:03:03,,,listing,2,200000,"QR毎41ゲート/ST名義/有効期限内/着ブロなし/過去エラー等なし/サイチェン可/発送物戻りあり/下3桁提示可
 
 プライベート出品、プラベル優先
 
-公演当日に...",False,np9oqu7sic,2026-12-31 02:02:59,active,2026-12-31 13:03:03,,event_api,,event_api,,"QR毎41ゲート/ST名義/有効期限内/着ブロなし/過去エラー等なし/サイチェン可/発送物戻りあり/下3桁提示可
+公演当日に...",False,np9oqu7sic,2026-12-31 02:02:59,absent_unverified,2026-12-31 13:03:03,2026-12-31 14:02:53,event_api,,event_api,,"QR毎41ゲート/ST名義/有効期限内/着ブロなし/過去エラー等なし/サイチェン可/発送物戻りあり/下3桁提示可
 
 プライベート出品、プラベル優先
 
@@ -43610,10 +43613,10 @@ p9jpy6xkkf,,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京�
 初期当選枠の指定席になります。...",False,p9jpy6xkkf,2026-12-31 11:02:40,absent_unverified,2026-12-31 11:02:40,2026-12-31 12:03:16,event_api,,event_api,,"単番 ４1ゲート 指定席 初期当選枠 Kis-My-Ft2FC先行 1枚申し込み QRごとのお譲り 条件ございません 座席未定
 
 初期当選枠の指定席になります。...",event_api_preview,,False,,dots_35da54669dd4e91e3f35a59e65fa8a63,,2026-12
-qdtdkpfs7g,,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,paper,female,当日手渡し,,,,,2026-12-31 12:03:16,scrape_observed,2026-12-31 13:03:03,,,listing,1,0,"発券済のチケットです
+qdtdkpfs7g,,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,paper,female,当日手渡し,,,,,2026-12-31 12:03:16,scrape_observed,2026-12-31 14:02:53,,,listing,1,0,"発券済のチケットです
 座席交換希望です
 当方はどこの座席でも大丈夫です
-",False,qdtdkpfs7g,2026-12-31 12:03:16,active,2026-12-31 13:03:03,,event_api,True,on_request,,"発券済のチケットです
+",False,qdtdkpfs7g,2026-12-31 12:03:16,active,2026-12-31 14:02:53,,event_api,True,on_request,,"発券済のチケットです
 座席交換希望です
 当方はどこの座席でも大丈夫です
 ",event_api_preview,,False,,dots_35da54669dd4e91e3f35a59e65fa8a63,"{""isSpecified"": true, ""value"": ""2\u968e5\u5217""}",2026-12
