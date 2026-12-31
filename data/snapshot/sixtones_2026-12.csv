@@ -43616,7 +43616,7 @@ p9jpy6xkkf,,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京�
 qdtdkpfs7g,,countdown-concert-2026-2027-starto-to-world,2026-12-31,21:45,東京ドーム,paper,female,当日手渡し,,,,,2026-12-31 12:03:16,scrape_observed,2026-12-31 14:02:53,,,listing,1,0,"発券済のチケットです
 座席交換希望です
 当方はどこの座席でも大丈夫です
-",False,qdtdkpfs7g,2026-12-31 12:03:16,active,2026-12-31 14:02:53,,event_api,True,on_request,,"発券済のチケットです
+",False,qdtdkpfs7g,2026-12-31 12:03:16,absent_unverified,2026-12-31 14:02:53,2026-12-31 15:02:47,event_api,True,on_request,,"発券済のチケットです
 座席交換希望です
 当方はどこの座席でも大丈夫です
 ",event_api_preview,,False,,dots_35da54669dd4e91e3f35a59e65fa8a63,"{""isSpecified"": true, ""value"": ""2\u968e5\u5217""}",2026-12
