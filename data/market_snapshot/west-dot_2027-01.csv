@@ -1,4 +1,4 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2027-01,miss-saigon-japan-tour,2027-01-08,12:00,アクトシティ浜松 大ホール,1,1,1,1,1,0,0,20000.0,20000,20000,0,0,20000.0,20000,20000
+2027-01,miss-saigon-japan-tour,2027-01-08,12:00,アクトシティ浜松 大ホール,1,0,0,0,0,0,0,0.0,0,0,1,0,20000.0,20000,20000
 2027-01,miss-saigon-japan-tour,2027-01-22,13:00,札幌文化芸術劇場 hitaru,2,2,2,3,2,0,0,22000.0,19000,25000,0,0,22000.0,19000,25000
 2027-01,miss-saigon-japan-tour,2027-01-24,12:00,札幌文化芸術劇場 hitaru,3,3,3,4,3,0,0,20666.666666666668,18000,24000,0,0,20666.666666666668,18000,24000
