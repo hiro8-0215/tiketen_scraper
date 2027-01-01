@@ -1,0 +1,26 @@
+﻿ticket_id,created_at_unix,event_id,perf_date,perf_time,venue,ticket_type,name_type,delivery_method,seller_name,seller_rating,order_num,ticket_tags,first_observed_at,first_observed_source,last_observed_at,sold_at,sold_at_source,status,quantity,price,raw_description,details_fetched,canonical_ticket_id,identity_first_observed_at,observation_state,state_checked_at,absence_first_observed_at,status_source,is_price_on_request,price_source,public_ticket_status,api_description,description_source,description_checked_at,description_is_full,content_checked_at,public_event_id,seat_type,year_month
+jpyklgzqpg,,naniwadanshi-dome-live-nd5-plus,2027-01-01,18:00,京セラドーム大阪,electronic,female,同行,,,,同行,2027-01-01 00:04:39,scrape_observed,2027-01-01 00:04:39,,,listing,1,65000,"6ゲート/初期当選/2連中の1枚/有効期限内/すり替えなし
+
+公演当日、会場付近にて待ち合わせし、同時入場していただきます。詳しい待ち合わせ時間・場所等は、ご入...",False,jpyklgzqpg,2027-01-01 00:04:39,active,2027-01-01 00:04:39,,event_api,,event_api,,"6ゲート/初期当選/2連中の1枚/有効期限内/すり替えなし
+
+公演当日、会場付近にて待ち合わせし、同時入場していただきます。詳しい待ち合わせ時間・場所等は、ご入...",event_api_preview,,False,,JTfN6Zoui7mfMu9pyhPm,,2027-01
+o6b0vakroq,,naniwadanshi-dome-live-nd5-plus,2027-01-01,18:00,京セラドーム大阪,electronic,none,QRコードのため座席未定,,,,ランダム,2027-01-01 00:04:39,scrape_observed,2027-01-01 00:04:39,,,listing,1,12000,"🌟3名義以下、少人数ランダム
+【条件あり】ランダム配布です。以下の条件を了承された方のみご購入下さい。  
+
+【集合から受取まで】 
+・開演2時間40〜30分...",False,o6b0vakroq,2027-01-01 00:04:39,active,2027-01-01 00:04:39,,event_api,,event_api,,"🌟3名義以下、少人数ランダム
+【条件あり】ランダム配布です。以下の条件を了承された方のみご購入下さい。  
+
+【集合から受取まで】 
+・開演2時間40〜30分...",event_api_preview,,False,,JTfN6Zoui7mfMu9pyhPm,,2027-01
+c7abewtxs1,,naniwadanshi-dome-live-nd5-plus,2027-01-01,18:00,京セラドーム大阪,electronic,female,当日手渡し,,,,,2027-01-01 00:04:39,scrape_observed,2027-01-01 00:04:39,,,listing,1,100,"⚠️此方はライブチケットではございません。
+グッズ整理券代行となっております。🙇‍♀️
+
+13時半から14時迄のグッズ整理券を
+所持しております。
+⭐️当日お...",False,c7abewtxs1,2027-01-01 00:04:39,active,2027-01-01 00:04:39,,event_api,,event_api,,"⚠️此方はライブチケットではございません。
+グッズ整理券代行となっております。🙇‍♀️
+
+13時半から14時迄のグッズ整理券を
+所持しております。
+⭐️当日お...",event_api_preview,,False,,JTfN6Zoui7mfMu9pyhPm,,2027-01
