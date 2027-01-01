@@ -1,5 +1,5 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2027-01,endless-shock-memories-continue,2027-01-04,18:00,梅田芸術劇場メインホール,6,6,6,7,6,0,0,30620.166666666668,12222,52000,0,0,30620.166666666668,12222,52000
+2027-01,endless-shock-memories-continue,2027-01-04,18:00,梅田芸術劇場メインホール,6,6,6,7,6,0,0,30416.333333333332,11999,52000,0,0,30416.333333333332,11999,52000
 2027-01,endless-shock-memories-continue,2027-01-05,15:00,梅田芸術劇場メインホール,3,3,3,3,3,0,0,35333.333333333336,13000,75000,0,0,35333.333333333336,13000,75000
 2027-01,endless-shock-memories-continue,2027-01-06,13:00,梅田芸術劇場メインホール,2,2,2,2,2,0,0,23000.0,20000,26000,0,0,23000.0,20000,26000
 2027-01,endless-shock-memories-continue,2027-01-06,18:00,梅田芸術劇場メインホール,5,5,5,9,5,0,0,27300.0,19500,35000,0,0,27300.0,19500,35000
