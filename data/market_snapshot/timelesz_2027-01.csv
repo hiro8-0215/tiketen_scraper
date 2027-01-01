@@ -1,0 +1,15 @@
+﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
+2027-01,endless-shock-memories-continue,2027-01-04,18:00,梅田芸術劇場メインホール,2,2,2,2,2,0,0,49499.5,43999,55000,0,0,49499.5,43999,55000
+2027-01,endless-shock-memories-continue,2027-01-05,15:00,梅田芸術劇場メインホール,3,3,3,3,3,0,0,37000.0,13000,80000,0,0,37000.0,13000,80000
+2027-01,endless-shock-memories-continue,2027-01-06,13:00,梅田芸術劇場メインホール,1,1,1,1,1,0,0,26000.0,26000,26000,0,0,26000.0,26000,26000
+2027-01,endless-shock-memories-continue,2027-01-06,18:00,梅田芸術劇場メインホール,2,2,2,4,2,0,0,28500.0,26000,31000,0,0,28500.0,26000,31000
+2027-01,endless-shock-memories-continue,2027-01-07,15:00,梅田芸術劇場メインホール,1,1,1,2,1,0,0,42000.0,42000,42000,0,0,42000.0,42000,42000
+2027-01,endless-shock-memories-continue,2027-01-08,15:00,梅田芸術劇場メインホール,4,4,4,6,4,0,0,18875.0,13500,26000,0,0,18875.0,13500,26000
+2027-01,endless-shock-memories-continue,2027-01-09,18:00,梅田芸術劇場メインホール,1,1,1,1,1,0,0,33000.0,33000,33000,0,0,33000.0,33000,33000
+2027-01,endless-shock-memories-continue,2027-01-10,13:00,梅田芸術劇場メインホール,1,1,1,1,1,0,0,23000.0,23000,23000,0,0,23000.0,23000,23000
+2027-01,endless-shock-memories-continue,2027-01-16,18:00,Niterra日本特殊陶業市民会館 フォレストホール,1,1,1,1,1,0,0,40000.0,40000,40000,0,0,40000.0,40000,40000
+2027-01,endless-shock-memories-continue,2027-01-17,13:00,Niterra日本特殊陶業市民会館 フォレストホール,2,2,2,2,2,0,0,47500.0,38000,57000,0,0,47500.0,38000,57000
+2027-01,endless-shock-memories-continue,2027-01-21,18:00,広島上野学園ホール,1,1,1,2,1,0,0,23000.0,23000,23000,0,0,23000.0,23000,23000
+2027-01,endless-shock-memories-continue,2027-01-22,18:00,広島上野学園ホール,1,1,1,2,1,0,0,16800.0,16800,16800,0,0,16800.0,16800,16800
+2027-01,endless-shock-memories-continue,2027-02-18,18:00,東京国際フォーラム ホールA,1,1,1,1,1,0,0,65000.0,65000,65000,0,0,65000.0,65000,65000
+2027-01,endless-shock-memories-continue,2027-02-20,13:00,東京国際フォーラム ホールA,1,1,1,2,1,0,0,25000.0,25000,25000,0,0,25000.0,25000,25000

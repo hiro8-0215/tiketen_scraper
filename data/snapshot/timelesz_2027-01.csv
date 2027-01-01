@@ -1,0 +1,127 @@
+﻿ticket_id,created_at_unix,event_id,perf_date,perf_time,venue,ticket_type,name_type,delivery_method,seller_name,seller_rating,order_num,ticket_tags,first_observed_at,first_observed_source,last_observed_at,sold_at,sold_at_source,status,quantity,price,raw_description,details_fetched,canonical_ticket_id,identity_first_observed_at,observation_state,state_checked_at,absence_first_observed_at,status_source,is_price_on_request,price_source,public_ticket_status,api_description,description_source,description_checked_at,description_is_full,content_checked_at,public_event_id,seat_type,year_month
+fzbp3hf4yb,,endless-shock-memories-continue,2027-01-04,18:00,梅田芸術劇場メインホール,electronic,female,同行,,5.0,,,2027-01-01 01:02:17,public_alias_observed,2027-01-01 01:02:17,,,listing,1,43999,"当日は開場の20分前に集合して頂き、同時入場にご協力をお願いいたします。端末貸出でのお譲りとなりますので受け取り通知はお座席情報(スクショ)をお送りした際で大丈夫です。
+
+本人確認、ランダムエラー、その他購入者様都合によるキャンセルなど一切承れません。過度な遅刻をされた場合は、購入者様を待たずに入場させて頂く場合がありますのでご了承ください。また、その際の返金も致しかねます。",True,fzbp3hf4yb,2026-12-30 01:02:07,active,2027-01-01 01:05:41,,public_detail,False,public_detail,active,当日は開場の20分前に集合して頂き、同時入場にご協力をお願いいたします。端末貸出でのお譲りとなりますので受け取り通知はお座席情報(スクショ)をお送りした際で大丈...,public_detail,2027-01-01 01:05:41,True,2027-01-01 01:05:41,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e10\u521722\u301c48\u756a""}",2027-01
+l3uwn8rhdf,,endless-shock-memories-continue,2027-01-04,18:00,梅田芸術劇場メインホール,pickup_number,female,入金後2日以内に発券番号共有,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,55000,"ご入金後、マイページの取引連絡で発券に必要な情報をお知らせします。
+発券期間内に最寄りのコンビニで発券してください。
+
+発券できるコンビニ：セブンイレブン
+※コ...",False,l3uwn8rhdf,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"ご入金後、マイページの取引連絡で発券に必要な情報をお知らせします。
+発券期間内に最寄りのコンビニで発券してください。
+
+発券できるコンビニ：セブンイレブン
+※コ...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""\u30d7\u30ec\u30a4\u30ac\u30a4\u30c9 1\u968e 5\u301c7\u5217 15\uff5e55\u756a""}",2027-01
+a85226k00a,,endless-shock-memories-continue,2027-01-05,15:00,梅田芸術劇場メインホール,electronic,female,同行,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,18000,"ご覧いただきありがとうございます。
+
+当日は会場付近で集合し、端末をお貸しして同時入場いたします。集合の詳細は取引連絡でご案内いたしますので、時間厳守でお願いい...",False,a85226k00a,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"ご覧いただきありがとうございます。
+
+当日は会場付近で集合し、端末をお貸しして同時入場いたします。集合の詳細は取引連絡でご案内いたしますので、時間厳守でお願いい...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""2\u968e1\u301c2\u52172\u301c35\u756a""}",2027-01
+0ftj5gyg6m,,endless-shock-memories-continue,2027-01-05,15:00,梅田芸術劇場メインホール,electronic,female,入金後24時間以内にURL送付,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,13000,"
+
+中山優馬FC枠、
+
+取引成立後にチケットURL送付、
+
+プラベル移行いたします
+
+
+
+
+
+体調不良、ランダムエラー、本人確認いかなる理由でも公演中止以外の返...",False,0ftj5gyg6m,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"
+
+中山優馬FC枠、
+
+取引成立後にチケットURL送付、
+
+プラベル移行いたします
+
+
+
+
+
+体調不良、ランダムエラー、本人確認いかなる理由でも公演中止以外の返...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""3\u968e 2\u5217 26~43\u756a""}",2027-01
+dn3l63ceu4,,endless-shock-memories-continue,2027-01-05,15:00,梅田芸術劇場メインホール,paper,female,入金後24時間以内に郵送,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,80000,質問等お気軽にお問い合わせください。,False,dn3l63ceu4,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,質問等お気軽にお問い合わせください。,event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e4\u521724~46\u756a""}",2027-01
+2519gvn6te,,endless-shock-memories-continue,2027-01-06,13:00,梅田芸術劇場メインホール,pickup_number,female,入金後に発券番号共有,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,26000,"【1階 14列 26〜44番】
+
+※プライベート出品いたしますのでご購入前にコメントください
+
+発券番号でのお譲りです。ご購入後ご自身でセブンイレブンにて発券を...",False,2519gvn6te,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"【1階 14列 26〜44番】
+
+※プライベート出品いたしますのでご購入前にコメントください
+
+発券番号でのお譲りです。ご購入後ご自身でセブンイレブンにて発券を...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e 14\u5217 26\u301c44\u756a""}",2027-01
+705n5i053o,,endless-shock-memories-continue,2027-01-06,18:00,梅田芸術劇場メインホール,pickup_number,female,入金確認後、発券番号共有,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,2,31000,"ご覧いただきありがとうございます。
+入金確認後に発券番号を共有いたしますので、セブンイレブンにて発券をお願いいたします。発券後は受取通知を行い、速やかに受取評価...",False,705n5i053o,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"ご覧いただきありがとうございます。
+入金確認後に発券番号を共有いたしますので、セブンイレブンにて発券をお願いいたします。発券後は受取通知を行い、速やかに受取評価...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e 14\uff5e16\u5217 10\uff5e26\u756a \u300144\uff5e61\u756a""}",2027-01
+jbvsufv3fd,,endless-shock-memories-continue,2027-01-06,18:00,梅田芸術劇場メインホール,pickup_number,female,入金後に発券番号共有,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,2,26000,"【1階 14列 25〜45番】
+
+※プライベート出品いたしますのでご購入前にコメントください
+
+発券番号でのお譲りです。ご購入後ご自身でセブンイレブンにて発券を...",False,jbvsufv3fd,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"【1階 14列 25〜45番】
+
+※プライベート出品いたしますのでご購入前にコメントください
+
+発券番号でのお譲りです。ご購入後ご自身でセブンイレブンにて発券を...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e 14\u5217 25\u301c45\u756a""}",2027-01
+wdynx3jbam,,endless-shock-memories-continue,2027-01-07,15:00,梅田芸術劇場メインホール,paper,female,入金後48時間以内に郵送,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,2,42000,ご質問等あればDMよりお願いいたします。,False,wdynx3jbam,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,ご質問等あればDMよりお願いいたします。,event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e5\u301c8\u521720\u301c50\u756a""}",2027-01
+8sx9c3122z,,endless-shock-memories-continue,2027-01-08,15:00,梅田芸術劇場メインホール,paper,female,当日手渡し、事前手渡し,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,18000,"チケットは会場付近で手渡しいたします。事前手渡しも可能です。受け渡し時間はご相談いただけます。
+
+返金は公演中止時のみとなり、取引成立後の取消はお受けできません...",False,8sx9c3122z,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"チケットは会場付近で手渡しいたします。事前手渡しも可能です。受け渡し時間はご相談いただけます。
+
+返金は公演中止時のみとなり、取引成立後の取消はお受けできません...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e12\u301c16\u521710\u301c35\u756a""}",2027-01
+9c7xaxe9sp,,endless-shock-memories-continue,2027-01-08,15:00,梅田芸術劇場メインホール,paper,female,当日手渡し、公演中事前手渡し,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,18000,"チケットは会場付近で手渡しいたします。公演中の事前手渡しも可能です。お渡しする時間についてご希望がありましたら、ご相談ください。
+
+返金は公演中止の場合のみとな...",False,9c7xaxe9sp,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"チケットは会場付近で手渡しいたします。公演中の事前手渡しも可能です。お渡しする時間についてご希望がありましたら、ご相談ください。
+
+返金は公演中止の場合のみとな...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e12\u301c16\u521710\u301c35\u756a""}",2027-01
+9592xxulmk,,endless-shock-memories-continue,2027-01-08,15:00,梅田芸術劇場メインホール,pickup_number,female,入金後に発券番号共有,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,2,26000,"【1階 14列 25〜45番】
+
+※プライベート出品いたしますのでご購入前にコメントください
+
+発券番号でのお譲りです。ご購入後ご自身でセブンイレブンにて発券を...",False,9592xxulmk,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"【1階 14列 25〜45番】
+
+※プライベート出品いたしますのでご購入前にコメントください
+
+発券番号でのお譲りです。ご購入後ご自身でセブンイレブンにて発券を...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e 14\u5217 25\u301c45\u756a""}",2027-01
+w99qfs69wa,,endless-shock-memories-continue,2027-01-08,15:00,梅田芸術劇場メインホール,electronic,female,入金後24時間以内にURLコード共有,,,,QR,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,2,13500,中山優馬FC先行/入金確認後URLお送りします。,False,w99qfs69wa,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,中山優馬FC先行/入金確認後URLお送りします。,event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""3\u968e1\u5217\u300024\u301c44\u756a""}",2027-01
+rfo5m0t0im,,endless-shock-memories-continue,2027-01-09,18:00,梅田芸術劇場メインホール,electronic,female,同行,,,,同行,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,33000,"堂本光一FC枠／単番／端末貸出
+
+条件：
+・日本語が十分理解できる成人済みの方
+・電話番号をご提示いただける方（緊急用として）
+・身分証の預かりにご同意いただけ...",False,rfo5m0t0im,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"堂本光一FC枠／単番／端末貸出
+
+条件：
+・日本語が十分理解できる成人済みの方
+・電話番号をご提示いただける方（緊急用として）
+・身分証の預かりにご同意いただけ...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e 9\u301c11\u5217 20\u301c26\u756a""}",2027-01
+oc89dw13gs,,endless-shock-memories-continue,2027-01-10,13:00,梅田芸術劇場メインホール,pickup_number,female,入金後に発券番号共有,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,23000,"ぴあチケットになります。チケット代は支払い済みですので、セブンイレブンで発券いただければと思います。
+入金後、発券番号をお伝えいたします。発券しましたら受け取り...",False,oc89dw13gs,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"ぴあチケットになります。チケット代は支払い済みですので、セブンイレブンで発券いただければと思います。
+入金後、発券番号をお伝えいたします。発券しましたら受け取り...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e23\u521729\u301c40\u756a""}",2027-01
+k0pd1v4r1f,,endless-shock-memories-continue,2027-01-16,18:00,Niterra日本特殊陶業市民会館 フォレストホール,paper,female,入金後3日以内に郵送,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,40000,"別の現場が入ってしまった為、お譲りします。
+公演中止の際のみ、お取引キャンセル・返金とさせて頂きます。
+観劇マナーを守れる方でお願いいたします。",False,k0pd1v4r1f,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"別の現場が入ってしまった為、お譲りします。
+公演中止の際のみ、お取引キャンセル・返金とさせて頂きます。
+観劇マナーを守れる方でお願いいたします。",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""2\u968e1\u301c3\u521720-40\u756a""}",2027-01
+renxqul5l6,,endless-shock-memories-continue,2027-01-17,13:00,Niterra日本特殊陶業市民会館 フォレストホール,paper,female,入金後3日以内に郵送,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,38000,"FamiMall先行
+本人確認対応不可です。
+公式サイトより公演中止の発表があった場合に限り、送料・手数料を差し引いた金額を返金します。",False,renxqul5l6,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"FamiMall先行
+本人確認対応不可です。
+公式サイトより公演中止の発表があった場合に限り、送料・手数料を差し引いた金額を返金します。",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""2\u968e 1\u5217\u301c2\u5217 22\u756a\u301c37\u756a""}",2027-01
+onekvzj6rt,,endless-shock-memories-continue,2027-01-17,13:00,Niterra日本特殊陶業市民会館 フォレストホール,paper,female,入金後24時間以内に郵送,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,57000,レターパックプラスにて発送いたします。,False,onekvzj6rt,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,レターパックプラスにて発送いたします。,event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""3\u968e3\u5217""}",2027-01
+xsjx1frzb9,,endless-shock-memories-continue,2027-01-21,18:00,広島上野学園ホール,paper,female,公演日7日前までに郵送,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,2,23000,"・公演中止の場合のみ、チケットをご返送いただいた上で、手数料を差し引いて返金いたします。
+
+以上をご了承いただける方のみ、ご購入をお願いいたします。",False,xsjx1frzb9,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"・公演中止の場合のみ、チケットをご返送いただいた上で、手数料を差し引いて返金いたします。
+
+以上をご了承いただける方のみ、ご購入をお願いいたします。",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e 21\u5217 10-40\u756a""}",2027-01
+qvd5olpyqz,,endless-shock-memories-continue,2027-01-22,18:00,広島上野学園ホール,pickup_number,female,入金後2日以内に発券番号共有,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,2,16800,"ぴあチケットです。チケット代は支払い済みですので、セブンイレブンで発券をお願い致します。
+入金後、発券番号をお伝え致します。発券しましたら受け取り連絡と入場連絡...",False,qvd5olpyqz,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"ぴあチケットです。チケット代は支払い済みですので、セブンイレブンで発券をお願い致します。
+入金後、発券番号をお伝え致します。発券しましたら受け取り連絡と入場連絡...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""2\u968e7\u521710\uff5e30""}",2027-01
+bg4hub58q7,,endless-shock-memories-continue,2027-02-18,18:00,東京国際フォーラム ホールA,paper,female,当日手渡し,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,1,65000,"本人確認対応可能。要相談。
+座席に関するご希望やクレーム等には対応出来かねますのでご了承ください。
+
+※お待ち合わせの為に電話番号を交換可能の方でお願いします。...",False,bg4hub58q7,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,"本人確認対応可能。要相談。
+座席に関するご希望やクレーム等には対応出来かねますのでご了承ください。
+
+※お待ち合わせの為に電話番号を交換可能の方でお願いします。...",event_api_preview,,False,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""1\u968e10-12\u5217 10-25\u756a""}",2027-01
+nmi4skqxqi,,endless-shock-memories-continue,2027-02-20,13:00,東京国際フォーラム ホールA,pickup_number,female,入金後2日以内に発券番号共有,,,,,2027-01-01 01:02:17,scrape_observed,2027-01-01 01:02:17,,,listing,2,25000,,False,nmi4skqxqi,2027-01-01 01:02:17,active,2027-01-01 01:02:17,,event_api,,event_api,,,,,,,Y84HyBkEaApEz50hdnPt,"{""isSpecified"": true, ""value"": ""S\u5e2d\u30002\u968e\u300010-12\u5217\u300041-57\u756a""}",2027-01

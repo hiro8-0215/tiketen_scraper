@@ -1,2 +1,5 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2027-01,snowman-dome-tour-2026-2027-all-suite,2027-01-07,16:00,京セラドーム大阪,1,1,1,1,1,0,0,70000.0,70000,70000,0,0,70000.0,70000,70000
+2027-01,snowman-dome-tour-2026-2027-all-suite,2027-01-04,17:00,京セラドーム大阪,33,33,33,46,33,0,0,47677.41935483871,25500,85000,0,0,47677.41935483871,25500,85000
+2027-01,snowman-dome-tour-2026-2027-all-suite,2027-01-05,17:00,京セラドーム大阪,20,20,20,33,20,0,0,52350.0,26000,80000,0,0,52350.0,26000,80000
+2027-01,snowman-dome-tour-2026-2027-all-suite,2027-01-06,17:00,京セラドーム大阪,24,24,24,33,24,0,0,46833.333333333336,21000,78000,0,0,46833.333333333336,21000,78000
+2027-01,snowman-dome-tour-2026-2027-all-suite,2027-01-07,16:00,京セラドーム大阪,88,87,87,132,88,1,0,58533.72093023256,21000,140000,0,0,58665.51724137931,21000,140000
