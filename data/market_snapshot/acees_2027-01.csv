@@ -1,5 +1,5 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2027-01,acees-arena-tour-2027-i,2027-02-06,18:00,セキスイハイムスーパーアリーナ,177,89,89,148,176,87,0,23629.101123595505,6500,65000,1,0,23635.4802259887,6500,65000
+2027-01,acees-arena-tour-2027-i,2027-02-06,18:00,セキスイハイムスーパーアリーナ,177,87,87,145,175,88,0,23540.114942528737,6500,65000,1,1,23635.4802259887,6500,65000
 2027-01,acees-arena-tour-2027-i,2027-02-07,12:30,セキスイハイムスーパーアリーナ,161,80,80,120,161,81,0,22940.379746835442,2000,90000,0,0,22921.88679245283,2000,90000
 2027-01,acees-arena-tour-2027-i,2027-02-07,17:30,セキスイハイムスーパーアリーナ,190,94,94,151,189,95,0,22449.882978723403,2500,85000,1,0,22455.673684210527,2500,85000
 2027-01,acees-arena-tour-2027-i,2027-02-26,17:30,マリンメッセ福岡A館,181,88,88,146,181,92,0,22290.16091954023,4000,60000,0,0,21941.273743016758,4000,60000
