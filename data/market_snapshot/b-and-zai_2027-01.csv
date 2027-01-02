@@ -1,12 +1,12 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-18,18:30,[東京都] THEATER MILANO-Za,41,21,21,32,41,20,0,20952.380952380954,7500,62000,0,0,21146.341463414636,7500,62000
+2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-18,18:30,[東京都] THEATER MILANO-Za,41,21,21,32,41,20,0,20928.571428571428,7500,62000,0,0,21134.146341463416,7500,62000
 2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-20,13:00,[東京都] THEATER MILANO-Za,28,14,14,15,28,14,0,10985.714285714286,5000,30000,0,0,10994.82142857143,5000,30000
 2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-20,18:30,[東京都] THEATER MILANO-Za,10,5,5,5,10,5,0,17160.0,8000,30000,0,0,17160.0,8000,30000
 2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-21,13:00,[東京都] THEATER MILANO-Za,4,2,2,3,4,2,0,42500.0,35000,50000,0,0,42500.0,35000,50000
 2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-22,13:00,[東京都] THEATER MILANO-Za,9,5,5,6,9,4,0,24099.8,8500,70000,0,0,25444.222222222223,8500,70000
 2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-22,18:30,[東京都] THEATER MILANO-Za,11,6,6,6,11,5,0,17166.666666666668,5000,60000,0,0,13272.727272727272,5000,60000
 2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-23,12:00,[東京都] THEATER MILANO-Za,8,4,4,5,8,4,0,13000.0,8000,15000,0,0,13000.0,8000,15000
-2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-23,17:00,[東京都] THEATER MILANO-Za,14,7,7,9,14,7,0,20571.428571428572,10000,45000,0,0,20571.428571428572,10000,45000
+2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-23,17:00,[東京都] THEATER MILANO-Za,15,7,7,9,15,8,0,20285.714285714286,10000,45000,0,0,21200.0,10000,45000
 2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-24,12:00,[東京都] THEATER MILANO-Za,3,1,1,1,3,1,0,18000.0,18000,18000,0,0,16333.333333333334,13000,18000
 2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-24,17:00,[東京都] THEATER MILANO-Za,14,7,7,9,14,7,0,16671.428571428572,12700,25000,0,0,16671.428571428572,12700,25000
 2027-01,musical-jump-yoru-ga-ochite-kuru-sono-mae-ni,2027-01-26,13:00,[東京都] THEATER MILANO-Za,8,4,4,5,8,4,0,13680.5,11000,19000,0,0,14034.625,11000,19000

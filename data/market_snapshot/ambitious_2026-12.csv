@@ -1,5 +1,5 @@
 ﻿year_month,event_id,perf_date,perf_time,venue,total_tickets,active_tickets,current_active_tickets,current_active_quantity,historical_listing_rows,unknown_listing_tickets,alias_rows,current_avg_price,current_min_price,current_max_price,sold_tickets,deleted_tickets,avg_price,min_price,max_price
-2026-12,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,3099,1,1,1,3026,3002,13,27000.0,27000,27000,44,29,26006.46286644951,200,135000
+2026-12,uCrRWj0eq5CaX6pN4FJY,2027-01-03,17:30,大阪城ホール,3099,0,0,0,3026,3003,13,0.0,0,0,44,29,26006.46286644951,200,135000
 2026-12,uCrRWj0eq5CaX6pN4FJY,2027-01-04,12:30,大阪城ホール,2793,0,0,0,2745,2739,3,0.0,0,0,24,24,19902.20637219406,100,55000
 2026-12,uCrRWj0eq5CaX6pN4FJY,2027-01-04,17:00,大阪城ホール,3755,0,0,0,3703,3691,4,0.0,0,0,28,24,20177.838136277944,100,70000
 2026-12,uCrRWj0eq5CaX6pN4FJY,2027-01-05,12:30,大阪城ホール,3432,1,1,2,3399,3385,0,22000.0,22000,22000,23,10,21086.074084919474,100,70000
